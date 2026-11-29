@@ -27813,5 +27813,1057 @@
     "p25": 14000,
     "p50": 16500,
     "p75": 19000
+  },
+  "https://il.linkedin.com/jobs/view/junior-battery-data-analytics-algorithm-engineer-at-solaredge-technologies-4495503022": {
+    "link": "https://il.linkedin.com/jobs/view/junior-battery-data-analytics-algorithm-engineer-at-solaredge-technologies-4495503022",
+    "title": "Junior Battery Data Analytics & Algorithm Engineer",
+    "company": "SolarEdge Technologies",
+    "snippet": "Power the Future with us!\nAt SolarEdge (NASDAQ: SEDG), we're a global leader in smart energy technology, with over 3,000 employees, offices in 34 countries, and millions of installations worldwide.\nOur innovative solutions include solar inverters, battery storage, backup systems, EV charging, and AI-based energy management. We're committed to making clean, green energy the primary power source for homes, businesses, and beyond.\nWith the growing demand for electricity, the need for smart, clean energy sources is constantly rising. SolarEdge offers amazing opportunities to develop your skills in a multidisciplinary environment, covering everything from research and development to production and customer supply. Work with talented colleagues, tackle exciting challenges, and help create a sustainable future in an industry that's always evolving and innovating. Join us and be part of a company that values creativity, agility, and impactful work.\nWe are looking for a curious, analytical, and hands-on engineer to help us understand and improve how our batteries perform, both in the lab and in the field. You will design and run experiments, work with large sets of battery data, leverage AI and automation tools, and collaborate closely with algorithm, hardware, software, and system teams to turn insights into real product improvements.\nResponsibilities:\nDesign, own, and execute battery testing in the lab, from test planning and setup through data collection, analysis, and documentation.\nAnalyze experimental data and apply statistical methods to identify trends, anomalies, and actionable insights.\nLeverage AI tools to accelerate data analysis, automate repetitive tasks, and improve development efficiency.\nBuild and maintain dashboards that provide clear visibility into test progress, results, and battery performance.\nManage testing activities, priorities, and timelines in Jira, ensuring clear communication and alignment with relevant stakeholders.\nAnalyze field and fleet data from deployed batteries to identify trends, validate assumptions, and drive improvements in battery performance and algorithms.\nCollaborate with algorithm developers to develop and validate battery management algorithms, translating lab and field findings into algorithmic improvements.\nWork cross-functionally with hardware, software, systems, and algorithm teams to understand the broader product impact of test results.\nTroubleshoot technical issues, perform root cause analysis, and clearly document findings, test methodologies, and algorithm logic.\nRequirements:\nBSc in Industrial Engineering and Management, Electrical Engineering, Applied Mathematics, Exact Sciences, or a related quantitative/engineering field.\nHands-on experience using AI tools, such as LLM assistants or AI-assisted coding tools, as part of day-to-day technical work.\nExperience building and maintaining data dashboards.\nStrong analytical, problem-solving, and failure-analysis skills.\nHigh level of ownership, initiative, and ability to work independently while seeing the broader system and product picture.\nAbility to collaborate effectively in a multidisciplinary environment.\nStrong organizational skills and attention to high-quality technical documentation.\nStrong interpersonal and communication skills.\nNice to have:\nUnderstanding of battery technologies, battery management systems (BMS), or electrochemical systems.\nExperience with laboratory testing, test equipment, algorithm development, or data modeling.\nProgramming and data-analysis experience with Python and/or MATLAB.\nStrong Excel skills and experience working with SQL.",
+    "query": "(\"Apollo Power\" OR \"Airtouch Solar\" OR \"OPC Energy\" OR \"Dalia Power\" OR \"Edeltech\")",
+    "source": "LinkedIn",
+    "location": "ישראל",
+    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGbyZbX7V9zzg/company-logo_100_100/company-logo_100_100/0/1689147743960/solaredge_logo?e=2147483647&v=beta&t=6svQGAyGX4rPqxAtJex_eCP1aRxvyeSTLH7Bmx9sSjA",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "Power the Future with us!\nAt SolarEdge (NASDAQ: SEDG), we're a global leader in smart energy technology, with over 3,000 employees, offices in 34 countries, and millions of installations worldwide.\nOur innovative solutions include solar inverters, battery storage, backup systems, EV charging, and AI-based energy management. We're committed to making clean, green energy the primary power source for homes, businesses, and beyond.\nWith the growing demand for electricity, the need for smart, clean energy sources is constantly rising. SolarEdge offers amazing opportunities to develop your skills in a multidisciplinary environment, covering everything from research and development to production and customer supply. Work with talented colleagues, tackle exciting challenges, and help create a sustainable future in an industry that's always evolving and innovating. Join us and be part of a company that values creativity, agility, and impactful work.\nWe are looking for a curious, analytical, and hands-on engineer to help us understand and improve how our batteries perform, both in the lab and in the field. You will design and run experiments, work with large sets of battery data, leverage AI and automation tools, and collaborate closely with algorithm, hardware, software, and system teams to turn insights into real product improvements.\nResponsibilities:\nDesign, own, and execute battery testing in the lab, from test planning and setup through data collection, analysis, and documentation.\nAnalyze experimental data and apply statistical methods to identify trends, anomalies, and actionable insights.\nLeverage AI tools to accelerate data analysis, automate repetitive tasks, and improve development efficiency.\nBuild and maintain dashboards that provide clear visibility into test progress, results, and battery performance.\nManage testing activities, priorities, and timelines in Jira, ensuring clear communication and alignment with relevant stakeholders.\nAnalyze field and fleet data from deployed batteries to identify trends, validate assumptions, and drive improvements in battery performance and algorithms.\nCollaborate with algorithm developers to develop and validate battery management algorithms, translating lab and field findings into algorithmic improvements.\nWork cross-functionally with hardware, software, systems, and algorithm teams to understand the broader product impact of test results.\nTroubleshoot technical issues, perform root cause analysis, and clearly document findings, test methodologies, and algorithm logic.\nRequirements:\nBSc in Industrial Engineering and Management, Electrical Engineering, Applied Mathematics, Exact Sciences, or a related quantitative/engineering field.\nHands-on experience using AI tools, such as LLM assistants or AI-assisted coding tools, as part of day-to-day technical work.\nExperience building and maintaining data dashboards.\nStrong analytical, problem-solving, and failure-analysis skills.\nHigh level of ownership, initiative, and ability to work independently while seeing the broader system and product picture.\nAbility to collaborate effectively in a multidisciplinary environment.\nStrong organizational skills and attention to high-quality technical documentation.\nStrong interpersonal and communication skills.\nNice to have:\nUnderstanding of battery technologies, battery management systems (BMS), or electrochemical systems.\nExperience with laboratory testing, test equipment, algorithm development, or data modeling.\nProgramming and data-analysis experience with Python and/or MATLAB.\nStrong Excel skills and experience working with SQL.",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 98,
+    "concrete_matches_count": 5,
+    "reasoning": "התאמה גבוהה בזכות ניסיון באנרגיה, אוטומציה מבוססת AI וניתוח נתונים.",
+    "sector_key": "solar",
+    "sector": "אנרגיה סולארית ואגירת אנרגיה",
+    "company_domain_product": "SolarEdge Technologies - טכנולוגיות אנרגיה חכמה, ממירים סולאריים ואגירת אנרגיה",
+    "job_summary": "משרת מהנדס נתונים ואלגוריתמים לסוללות המשלבת ניסויי מעבדה, ניתוח נתונים, אוטומציה מבוססת כלי AI ועבודה רב-תחומית מול צוותי פיתוח.",
+    "experience_strengths": "רקע בהנדסאי מכונות, התמחות באנרגיה סולארית ואגירת אנרגיה (BESS), שליטה בכלי AI, פייתון ואוטומציה תהליכית.",
+    "key_highlights": "התאמה מצוינת לפרופיל המועמד הכולל שליטה ב-AI, ניתוח נתונים, רקע באנרגיה וסוללות, ויכולות הנדסיות מעשיות.",
+    "company_size": "חברה גלובלית (מעל 3,000 עובדים)",
+    "junior_openness": "משרה המותאמת למועמדים בעלי אוריינטציה אנליטית ויכולת עבודה עצמאית עם רקע הנדסי מתאים.",
+    "work_model": "היברידי / שגרתי בהתאם למדיניות החברה",
+    "company_requirements": "תואר ראשון בהנדסה או תחום כמותי, ניסיון בעבודה עם כלי AI, בניית לוחות בקרה, ויכולות ניתוח חזקות.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד בזכות רקע טכני חזק ויכולות AI מתקדמות.",
+    "requirement_assessments": [
+      {
+        "requirement": "BSc in Industrial Engineering and Management, Electrical Engineering, Applied Mathematics, Exact Sciences, or a related quantitative/engineering field.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "BSc in Industrial Engineering and Management, Electrical Engineering, Applied Mathematics, Exact Sciences, or a related quantitative/engineering field.",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד הינו הנדסאי מכונות מוסמך עם רקע מעשי מוכח באנרגיה, כאשר המשרה פתוחה לכישורים מעשיים אנליטיים מקבילים."
+      },
+      {
+        "requirement": "Hands-on experience using AI tools, such as LLM assistants or AI-assisted coding tools, as part of day-to-day technical work.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Hands-on experience using AI tools, such as LLM assistants or AI-assisted coding tools, as part of day-to-day technical work.",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש ניסיון מעשי מוכח בעבודה יומיומית עם כלי AI כגון Gemini ו-Copilot לאוטומציה וחישובים."
+      },
+      {
+        "requirement": "Experience building and maintaining data dashboards.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Experience building and maintaining data dashboards.",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "המועמד שולט במידול נתונים ובכלים אנליטיים (Excel, Python) התומכים ביצירת לוחות בקרה ותצוגת נתונים."
+      },
+      {
+        "requirement": "Understanding of battery technologies, battery management systems (BMS), or electrochemical systems.",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Understanding of battery technologies, battery management systems (BMS), or electrochemical systems.",
+          "source_field": "Nice to have"
+        },
+        "profile_evidence": {
+          "quote": "",
+          "source_field": "unverified"
+        },
+        "assessment": "unknown",
+        "explanation": "ציטוט המודעה לא אומת או חסרה ראיה מאומתת בפרופיל; נדרשת בדיקה."
+      },
+      {
+        "requirement": "Programming and data-analysis experience with Python and/or MATLAB.",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Programming and data-analysis experience with Python and/or MATLAB.",
+          "source_field": "Nice to have"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש ניסיון מעשי בתכנות וניתוח נתונים באמצעות פייתון (Python automation)."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 88,
+    "priority_bonus": 10,
+    "is_target_company": true,
+    "disqualification_reason": "",
+    "target_category": "solar_and_bess",
+    "target_tier": 1,
+    "evidence_status": "incomplete",
+    "salary_range": "13,000 - 16,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • משרת יום",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות).",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות)"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 13000,
+    "p50": 14500,
+    "p75": 16000
+  },
+  "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-%D7%A9%D7%98%D7%97-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%A8%D7%95%D7%91%D7%95%D7%98%D7%99%D7%A7%D7%94-at-one-robotix-4494270800": {
+    "link": "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-%D7%A9%D7%98%D7%97-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%A8%D7%95%D7%91%D7%95%D7%98%D7%99%D7%A7%D7%94-at-one-robotix-4494270800",
+    "title": "טכנאי/ת שטח בתחום הרובוטיקה",
+    "company": "ONE robotix",
+    "snippet": "טכנאי/ת שטח בתחום הרובוטיקה\nONE Robotix | משרה מלאה | פתח תקווה ועבודת שטח ברחבי הארץ\nעל החברה\nONE Robotix מתמחה באספקה, הטמעה ואינטגרציה של מערכות רובוטיות מתקדמות, בהן רובוטי ניקיון אוטונומיים, רובוטי שינוע והובלה ורובוטים מבוססי בינה מלאכותית.\nפתרונות החברה משולבים בבתי חולים, בתי אבות, מרכזים רפואיים, בתי מלון, מרכזים מסחריים, מפעלי תעשייה ומרכזים לוגיסטיים ברחבי הארץ.\nתיאור התפקיד\nמחפשים להיכנס לעולם הרובוטיקה והטכנולוגיה? אנחנו מחפשים טכנאי/ת שטח בעלי אוריינטציה טכנית, סקרנות טכנולוגית, רצון ללמוד ולהתפתח מקצועית.\nמדובר בתפקיד שטח מעשי ודינמי הכולל התקנה, הטמעה, תחזוקה וטיפול במערכות רובוטיות מתקדמות, תוך עבודה ישירה מול לקוחות, בדגש על סביבות רפואיות כגון בתי חולים ובתי אבות.\nהמשרה מתאימה למועמדים בתחילת דרכם המקצועית המעוניינים לרכוש ידע וניסיון מעשי בתחום הרובוטיקה והאוטומציה. אין צורך בניסיון מקצועי קודם.\nתחומי אחריות\nהתקנה, הגדרה והפעלה של רובוטים באתרי לקוחות.\nמיפוי סביבות עבודה והגדרת משימות לרובוטים אוטונומיים.\nאיתור וטיפול בתקלות חומרה, תוכנה ותקשורת.\nביצוע תיקונים ותחזוקה שוטפת של מערכות רובוטיות.\nהדרכת לקוחות וצוותים תפעוליים על השימוש ברובוטים.\nמתן שירות ותמיכה טכנית בשטח ומרחוק.\nעבודה מול יצרני רובוטיקה בינלאומיים.\nביצוע בדיקות ושיפור ביצועי הרובוטים בסביבת הלקוח.\nתיעוד פעילויות שירות, תקלות והתקנות.\nדרישות התפקיד\nאוריינטציה טכנית וטכנולוגית גבוהה.\nאהבה לטכנולוגיה ולעבודה מעשית.\nיכולת למידה עצמאית ומהירה.\nיכולת פתרון בעיות וחשיבה יצירתית.\nאנגלית ברמה המאפשרת ניהול שיחה וקריאת חומר טכני.\nתודעת שירות גבוהה ויחסי אנוש טובים.\nסבלנות ויכולת התנהלות מקצועית מול לקוחות וצוותים רפואיים.\nאחריות אישית, סדר ויכולת עבודה עצמאית.\nנכונות לעבודת שטח ולנסיעות ברחבי הארץ.\nיתרון, אך לא חובה\nידע בסיסי במחשבים וברשתות תקשורת.\nהיכרות עם מערכות מכניות או אלקטרוניות.\nניסיון בעבודה טכנית או במתן שירות ללקוחות.\nלמה להצטרף אלינו?\nהזדמנות להיכנס לעולם הרובוטיקה ללא ניסיון קודם.\nרכישת ידע וניסיון מעשי בטכנולוגיות מתקדמות.\nעבודה עם מגוון רחב של רובוטים ומערכות אוטונומיות.\nסביבת עבודה דינמית, מגוונת ומאתגרת.\nאפשרויות למידה והתפתחות מקצועית בתחום הרובוטיקה.\nהמשרה מיועדת לנשים ולגברים כאחד.",
+    "query": "Commissioning Technician",
+    "source": "LinkedIn",
+    "location": "פתח תקווה ועבודת שטח ברחבי הארץ",
+    "logo": "https://media.licdn.com/dms/image/v2/C560BAQGoyoFSzLEtHQ/company-logo_100_100/company-logo_100_100/0/1630652800572?e=2147483647&v=beta&t=lqRHpgUk231AUAAfyDUH5bFN19Jckggdg5g5w6H58IA",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "טכנאי/ת שטח בתחום הרובוטיקה\nONE Robotix | משרה מלאה | פתח תקווה ועבודת שטח ברחבי הארץ\nעל החברה\nONE Robotix מתמחה באספקה, הטמעה ואינטגרציה של מערכות רובוטיות מתקדמות, בהן רובוטי ניקיון אוטונומיים, רובוטי שינוע והובלה ורובוטים מבוססי בינה מלאכותית.\nפתרונות החברה משולבים בבתי חולים, בתי אבות, מרכזים רפואיים, בתי מלון, מרכזים מסחריים, מפעלי תעשייה ומרכזים לוגיסטיים ברחבי הארץ.\nתיאור התפקיד\nמחפשים להיכנס לעולם הרובוטיקה והטכנולוגיה? אנחנו מחפשים טכנאי/ת שטח בעלי אוריינטציה טכנית, סקרנות טכנולוגית, רצון ללמוד ולהתפתח מקצועית.\nמדובר בתפקיד שטח מעשי ודינמי הכולל התקנה, הטמעה, תחזוקה וטיפול במערכות רובוטיות מתקדמות, תוך עבודה ישירה מול לקוחות, בדגש על סביבות רפואיות כגון בתי חולים ובתי אבות.\nהמשרה מתאימה למועמדים בתחילת דרכם המקצועית המעוניינים לרכוש ידע וניסיון מעשי בתחום הרובוטיקה והאוטומציה. אין צורך בניסיון מקצועי קודם.\nתחומי אחריות\nהתקנה, הגדרה והפעלה של רובוטים באתרי לקוחות.\nמיפוי סביבות עבודה והגדרת משימות לרובוטים אוטונומיים.\nאיתור וטיפול בתקלות חומרה, תוכנה ותקשורת.\nביצוע תיקונים ותחזוקה שוטפת של מערכות רובוטיות.\nהדרכת לקוחות וצוותים תפעוליים על השימוש ברובוטים.\nמתן שירות ותמיכה טכנית בשטח ומרחוק.\nעבודה מול יצרני רובוטיקה בינלאומיים.\nביצוע בדיקות ושיפור ביצועי הרובוטים בסביבת הלקוח.\nתיעוד פעילויות שירות, תקלות והתקנות.\nדרישות התפקיד\nאוריינטציה טכנית וטכנולוגית גבוהה.\nאהבה לטכנולוגיה ולעבודה מעשית.\nיכולת למידה עצמאית ומהירה.\nיכולת פתרון בעיות וחשיבה יצירתית.\nאנגלית ברמה המאפשרת ניהול שיחה וקריאת חומר טכני.\nתודעת שירות גבוהה ויחסי אנוש טובים.\nסבלנות ויכולת התנהלות מקצועית מול לקוחות וצוותים רפואיים.\nאחריות אישית, סדר ויכולת עבודה עצמאית.\nנכונות לעבודת שטח ולנסיעות ברחבי הארץ.\nיתרון, אך לא חובה\nידע בסיסי במחשבים וברשתות תקשורת.\nהיכרות עם מערכות מכניות או אלקטרוניות.\nניסיון בעבודה טכנית או במתן שירות ללקוחות.\nלמה להצטרף אלינו?\nהזדמנות להיכנס לעולם הרובוטיקה ללא ניסיון קודם.\nרכישת ידע וניסיון מעשי בטכנולוגיות מתקדמות.\nעבודה עם מגוון רחב של רובוטים ומערכות אוטונומיות.\nסביבת עבודה דינמית, מגוונת ומאתגרת.\nאפשרויות למידה והתפתחות מקצועית בתחום הרובוטיקה.\nהמשרה מיועדת לנשים ולגברים כאחד.",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 5,
+    "reasoning": "מועמד מתאים לתפקיד טכנאי שטח רובוטיקה בזכות רקע מעשי, אוריינטציה טכנית ויכולת למידה מהירה.",
+    "sector_key": "operations",
+    "sector": "רובוטיקה ואוטומציה",
+    "company_domain_product": "מערכות רובוטיות מתקדמות, רובוטי ניקיון, שינוע והובלה",
+    "job_summary": "התקנה, הטמעה, תחזוקה וטיפול במערכות רובוטיות מתקדמות באתרי לקוחות ברחבי הארץ.",
+    "experience_strengths": "הנדסאי מכונות מוסמך, רקע בהפעלה ותחזוקה של מערכות אלקטרו-מכניות וניסיון פיקודי ותפעולי מעשי.",
+    "key_highlights": "התקנה והטמעה של מערכות אוטונומיות, איתור וטיפול בתקלות חומרה ותוכנה, עבודה מול לקוחות.",
+    "company_size": "לא צוין",
+    "junior_openness": "מתאים למועמדים בתחילת דרכם המקצועית, אין צורך בניסיון קודם.",
+    "work_model": "משרה מלאה, שטח",
+    "company_requirements": "אוריינטציה טכנית גבוהה, יכולת פתרון בעיות, נכונות לעבודת שטח ונסיעות, אנגלית טכנית.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "אוריינטציה טכנית וטכנולוגית גבוהה",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "אוריינטציה טכנית וטכנולוגית גבוהה.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Candidate profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מוכח כהנדסאי מכונות עם אוריינטציה טכנית חזקה."
+      },
+      {
+        "requirement": "נכונות לעבודת שטח ולנסיעות ברחבי הארץ",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "נכונות לעבודת שטח ולנסיעות ברחבי הארץ.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
+          "source_field": "Candidate profile"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק ברישיון נהיגה בתוקף ובעל רקע מבצעי בשטח."
+      },
+      {
+        "requirement": "אנגלית ברמה המאפשרת ניהול שיחה וקריאת חומר טכני",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "אנגלית ברמה המאפשרת ניהול שיחה וקריאת חומר טכני.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional",
+          "source_field": "Candidate profile"
+        },
+        "assessment": "match",
+        "explanation": "המועמד בעל יכולת התמודדות עם חומר טכני ומערכות מתקדמות."
+      },
+      {
+        "requirement": "ניסיון בעבודה טכנית או במתן שירות ללקוחות",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "ניסיון בעבודה טכנית או במתן שירות ללקוחות.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "24/7 mission-critical control room operations, crisis response",
+          "source_field": "Candidate profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון בתפעול מערכות קריטיות ומתן מענה תפעולי."
+      },
+      {
+        "requirement": "היכרות עם מערכות מכניות או אלקטרוניות",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "היכרות עם מערכות מכניות או אלקטרוניות.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Candidate profile"
+        },
+        "assessment": "match",
+        "explanation": "ההכשרה כהנדסאי מכונות מספקת היכרות מעמיקה עם מערכות מכניות."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 11500,
+    "p50": 13250,
+    "p75": 15000
+  },
+  "https://il.linkedin.com/jobs/view/integration-engineer-at-nova-ltd-4442614060": {
+    "link": "https://il.linkedin.com/jobs/view/integration-engineer-at-nova-ltd-4442614060",
+    "title": "Integration Engineer",
+    "company": "Nova Ltd.",
+    "snippet": "What we are looking for\nThe integration team at Nova is looking for an Integration Engineer to work in a dynamic planning role.\nYou’ll be joining the Production group in the Operation department as an Integration Engineer:\nOur role is to maintain company business by manufacturing and delivering products to our customers in the highest quality & on-time\nResponsibilities\nWhat you will be doing\nLead tool manufacturing from start to end (“10 weeks project”) of multidisciplinary complex systems Integration (optical, electronic, pneumatic, robotics, computing and mechanical) according to predefined procedures while overcoming quality, maturity and system issues.\nWorking with engineering and R&D to address systems/production process issues\nWorking with suppliers to address quality issues and repair\nInvolvement in production of repaired units (service support)\nWorking in organized way according to procedures\nRequirements:\nBSC in Engineering (Electronics Mechanical or similar) OR Practical Engineering diploma with proven experience in multidisciplinary systems\nMultitasking capabilities – Coordination capabilities to manage several resources (engineering, supplier, planning, material handling and control)\nProven hands-on capabilities with assembly, calibration and testing\nExperience in semiconductor area – an advantage\nThat special something you bring in\nStrong capabilities in handling few projects at the same time with high level of prioritization\nIndependent and self-Lerner – Ability to learn wide and in-depth technical information\nTeam player\nGet to know us better\nNova (NASDAQ: NVMI) is a global company and a leading provider of innovative metrology solutions for process control in semiconductor manufacturing.\nWith a team of ~1200 people in three R&D centers and 27 field offices, we bring insights into the world’s most advanced industry. We leverage multiple technology fields such as physics, optics, chemistry, and algorithms to develop hardware and software solutions that measure almost every advanced computer chip built in the world.\nNova dives deep into dimensions and layers at the atomic level to extract unique insights and provide our customers with crucial decision-making data, handling critical challenges by providing unique, differentiated solutions.\nOur outstanding people-focused and innovative\nculture means every person at Nova has the power to make an impact and significantly redefine what people can achieve through technology.\nJoin us if you are\nA dreamer and brilliant high aimer who sees the impossible as the starting point and loves working in a multidisciplinary global team to create innovative breakthroughs.\nIf you need assistance due to a disability, you may contact us at\ntalents@novami.com",
+    "query": "CleanTech Operations Integrator",
+    "source": "LinkedIn",
+    "location": "ישראל",
+    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGqW0a-PU2Z-A/company-logo_100_100/B4DZkujf9MJEAQ-/0/1757422682555/nova_ltd_logo?e=2147483647&v=beta&t=9pBWoTD6wDu6Ctb3hsD68YF8bEE1LCsJh-bM91nCMEo",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "What we are looking for\nThe integration team at Nova is looking for an Integration Engineer to work in a dynamic planning role.\nYou’ll be joining the Production group in the Operation department as an Integration Engineer:\nOur role is to maintain company business by manufacturing and delivering products to our customers in the highest quality & on-time\nResponsibilities\nWhat you will be doing\nLead tool manufacturing from start to end (“10 weeks project”) of multidisciplinary complex systems Integration (optical, electronic, pneumatic, robotics, computing and mechanical) according to predefined procedures while overcoming quality, maturity and system issues.\nWorking with engineering and R&D to address systems/production process issues\nWorking with suppliers to address quality issues and repair\nInvolvement in production of repaired units (service support)\nWorking in organized way according to procedures\nRequirements:\nBSC in Engineering (Electronics Mechanical or similar) OR Practical Engineering diploma with proven experience in multidisciplinary systems\nMultitasking capabilities – Coordination capabilities to manage several resources (engineering, supplier, planning, material handling and control)\nProven hands-on capabilities with assembly, calibration and testing\nExperience in semiconductor area – an advantage\nThat special something you bring in\nStrong capabilities in handling few projects at the same time with high level of prioritization\nIndependent and self-Lerner – Ability to learn wide and in-depth technical information\nTeam player\nGet to know us better\nNova (NASDAQ: NVMI) is a global company and a leading provider of innovative metrology solutions for process control in semiconductor manufacturing.\nWith a team of ~1200 people in three R&D centers and 27 field offices, we bring insights into the world’s most advanced industry. We leverage multiple technology fields such as physics, optics, chemistry, and algorithms to develop hardware and software solutions that measure almost every advanced computer chip built in the world.\nNova dives deep into dimensions and layers at the atomic level to extract unique insights and provide our customers with crucial decision-making data, handling critical challenges by providing unique, differentiated solutions.\nOur outstanding people-focused and innovative\nculture means every person at Nova has the power to make an impact and significantly redefine what people can achieve through technology.\nJoin us if you are\nA dreamer and brilliant high aimer who sees the impossible as the starting point and loves working in a multidisciplinary global team to create innovative breakthroughs.\nIf you need assistance due to a disability, you may contact us at\ntalents@novami.com",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "המועמד הוא הנדסאי מכונות מוסמך בעל ניסיון במערכות אלקטרו-מכניות מורכבות ואינטגרציה בשטח.",
+    "sector_key": "energy_tech",
+    "sector": "מוליכים למחצה וטכנולוגיה תעשייתית",
+    "company_domain_product": "פתרונות מטרולוגיה ובקרת תהליכים לתעשיית המוליכים למחצה",
+    "job_summary": "הובלת אינטגרציה של מערכות רב-תחומיות מורכבות מתחילתן ועד סופן במסגרת מחלקת התפעול והייצור.",
+    "experience_strengths": "הנדסאי מכונות מעשי עם רקע חזק במערכות אלקטרו-מכניות, יכולות עבודה עצמאיות ותיאום רב-ממדי.",
+    "key_highlights": "התאמה למסלול הנדסאי מכונות עם ניסיון במערכות רב-תחומיות, דרישה ליכולות hands-on וניהול מספר פרויקטים במקביל.",
+    "company_size": "כ-1200 עובדים",
+    "junior_openness": "מקבל בברכה הנדסאים מעשיים עם ניסיון מוכח",
+    "work_model": "היברידי או פרונטלי לפי צרכי החברה",
+    "company_requirements": "תואר ראשון בהנדסה או דיפלומה של הנדסאי עם ניסיון במערכות רב-תחומיות, יכולות hands-on, עבודה מרובת משימות ותיאום.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "Practical Engineering diploma with proven experience in multidisciplinary systems",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Practical Engineering diploma with proven experience in multidisciplinary systems",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק בדיפלומה של הנדסאי מכונות מוסמך."
+      },
+      {
+        "requirement": "Proven hands-on capabilities with assembly, calibration and testing",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Proven hands-on capabilities with assembly, calibration and testing",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון מעשי בתחומים אלקטרו-מכניים ובדיקות מערכות."
+      },
+      {
+        "requirement": "Multitasking capabilities – Coordination capabilities to manage several resources",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Multitasking capabilities – Coordination capabilities to manage several resources",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "ניסיון הפיקוד והניהול הצבאי מעיד על יכולות תיאום וניהול משימות מרובות תחת לחץ."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 11500,
+    "p50": 13250,
+    "p75": 15000
+  },
+  "https://www.drushim.co.il/job/39176331/bfd978fe/": {
+    "link": "https://www.drushim.co.il/job/39176331/bfd978fe/",
+    "title": "אחראי פיתוח פרוייקטים אנרגיה סולארית- פעילות בינ\"ל",
+    "company": "כלמוביל",
+    "snippet": "אחראי פיתוח פרוייקטים אנרגיה סולארית- פעילות בינ\"ל\nכלמוביל\nכפר סבא\n3-4 שנים\nמשרה מלאה\nלפני 6 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nאיך יראה היום שלך?\nהובלת וקידום פרויקטים\nהובלת תהליכי הפיתוח של פרויקטים סולאריים ואגירה במדינות השונות.\nבניית תוכניות פיתוח ומעקב אחר הפרויקטים משלב הרכישה ועד להקמה.\nקידום תהליכי פיתוח בשלבים שונים, לרבות בחינת קרקעות, התקשרויות עם בעלי קרקע וקידום התנאים הנדרשים למימוש הפרויקט.\nקידום ומעקב אחר תהליכי סטטוטוריקה, רישוי, היתרים וחיבור לרשת החשמל.\nזיהוי חסמים וסיכונים, הצפת פערים והובלת פתרונות לקידום הפרויקטים.\nניהול ממשקים ושותפים מקומיים\nניהול קשרי עבודה שוטפים והנעת מפתחים ושותפים מקומיים במדינות הפעילות.\nניהול ותיאום עבודת יועצים כגון: יועצים משפטיים, הנדסיים, סביבתיים ותכנוניים.\nעבודה מול רשויות, מוסדות תכנון וגורמים רגולטוריים דרך השותפים המקומיים.\nתיאום בין כלל הגורמים בפרויקט, לרבות הנדסה, משפטי, כספים, מימון ועוד.\nבקרה תקציבית וניהול תהליכים\nמעקב ובקרה אחר תקציבים, ניהול ובקרה של לוחות זמנים, ותוכניות עבודה.\nמעקב אחר מודלים כלכליים ונתוני הפרויקט, והבנת השפעת על כדאיותו.\nהכנת דוחות סטטוס, ניתוחים ומצגות לצורך קבלת החלטות.\nתמיכה בתהליכי השקעה ופיתוח עסקי\nהשתתפות בתהליכי בדיקת נאותות (Due Diligence) לפרויקטים ולהזדמנויות.\nריכוז ממצאים ונתונים מגורמים מקצועיים, ניתוחם לצורך קבלת החלטות שקעה.\nעבודה מול ממשקים מקצועיים לצורך הבשלת הפרויקטים למימון ולהקמה.\nדרישות התפקיד\nלמי מתאימה המשרה?\nהבנה וניסיון בתחום האנרגיה המתחדשת – חובה.\nניסיון קודם בניהול פרויקטים בהיבט של פיתוח פרויקטים סולאריים, אגירת אנרגיה או תשתיות חשמל.\nניסיון בקידום תהליכי רישוי, סטטוטוריקה, היתרים וחיבור לרשת החשמל.\nניסיון בניהול יועצים, ספקים וממשקים מקצועיים מרובים.\nניסיון בניהול מספר פרויקטים מורכבים במקביל.\nהבנה עסקית וכלכלית, לרבות היכרות עם מודלים כלכליים ומימוניים.\nאנגלית ברמה גבוהה מאוד – חובה.\nשליטה גבוהה ב-Excel וב-PowerPoint.\nנכונות לנסיעות עבודה לחו\"ל, בתדירות של פעם עד פעמיים בחודש בממוצע.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nאנרגיה מתחדשת\nהנדסאי/ת חשמל\nמנהל/ת פרויקטים",
+    "query": "מתאם פרויקטים",
+    "source": "Drushim",
+    "location": "כפר סבא",
+    "logo": "https://webapi.drushim.co.il/logos/10920/page/639312902386055114.png",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "אחראי פיתוח פרוייקטים אנרגיה סולארית- פעילות בינ\"ל\nכלמוביל\nכפר סבא\n3-4 שנים\nמשרה מלאה\nלפני 6 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nאיך יראה היום שלך?\nהובלת וקידום פרויקטים\nהובלת תהליכי הפיתוח של פרויקטים סולאריים ואגירה במדינות השונות.\nבניית תוכניות פיתוח ומעקב אחר הפרויקטים משלב הרכישה ועד להקמה.\nקידום תהליכי פיתוח בשלבים שונים, לרבות בחינת קרקעות, התקשרויות עם בעלי קרקע וקידום התנאים הנדרשים למימוש הפרויקט.\nקידום ומעקב אחר תהליכי סטטוטוריקה, רישוי, היתרים וחיבור לרשת החשמל.\nזיהוי חסמים וסיכונים, הצפת פערים והובלת פתרונות לקידום הפרויקטים.\nניהול ממשקים ושותפים מקומיים\nניהול קשרי עבודה שוטפים והנעת מפתחים ושותפים מקומיים במדינות הפעילות.\nניהול ותיאום עבודת יועצים כגון: יועצים משפטיים, הנדסיים, סביבתיים ותכנוניים.\nעבודה מול רשויות, מוסדות תכנון וגורמים רגולטוריים דרך השותפים המקומיים.\nתיאום בין כלל הגורמים בפרויקט, לרבות הנדסה, משפטי, כספים, מימון ועוד.\nבקרה תקציבית וניהול תהליכים\nמעקב ובקרה אחר תקציבים, ניהול ובקרה של לוחות זמנים, ותוכניות עבודה.\nמעקב אחר מודלים כלכליים ונתוני הפרויקט, והבנת השפעת על כדאיותו.\nהכנת דוחות סטטוס, ניתוחים ומצגות לצורך קבלת החלטות.\nתמיכה בתהליכי השקעה ופיתוח עסקי\nהשתתפות בתהליכי בדיקת נאותות (Due Diligence) לפרויקטים ולהזדמנויות.\nריכוז ממצאים ונתונים מגורמים מקצועיים, ניתוחם לצורך קבלת החלטות שקעה.\nעבודה מול ממשקים מקצועיים לצורך הבשלת הפרויקטים למימון ולהקמה.\nדרישות התפקיד\nלמי מתאימה המשרה?\nהבנה וניסיון בתחום האנרגיה המתחדשת – חובה.\nניסיון קודם בניהול פרויקטים בהיבט של פיתוח פרויקטים סולאריים, אגירת אנרגיה או תשתיות חשמל.\nניסיון בקידום תהליכי רישוי, סטטוטוריקה, היתרים וחיבור לרשת החשמל.\nניסיון בניהול יועצים, ספקים וממשקים מקצועיים מרובים.\nניסיון בניהול מספר פרויקטים מורכבים במקביל.\nהבנה עסקית וכלכלית, לרבות היכרות עם מודלים כלכליים ומימוניים.\nאנגלית ברמה גבוהה מאוד – חובה.\nשליטה גבוהה ב-Excel וב-PowerPoint.\nנכונות לנסיעות עבודה לחו\"ל, בתדירות של פעם עד פעמיים בחודש בממוצע.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nאנרגיה מתחדשת\nהנדסאי/ת חשמל\nמנהל/ת פרויקטים",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "התאמה גבוהה לפיתוח פרויקטים סולאריים ואגירת אנרגיה בהתאם לניסיון המועמד.",
+    "sector_key": "solar",
+    "sector": "אנרגיה מתחדשת",
+    "company_domain_product": "פיתוח פרויקטים של אנרגיה סולארית ואגירת אנרגיה",
+    "job_summary": "הובלת וקידום פרויקטים סולאריים ואגירת אנרגיה בינלאומיים, כולל פיתוח, סטטוטוריקה, ניהול יועצים ובקרה תקציבית.",
+    "experience_strengths": "הנדסאי מכונות עם התמחות באנרגיה ירוקה וגז טבעי, רקע טכני ותפעול מערכות אנרגיה וסולאר.",
+    "key_highlights": "הבנה באנרגיה מתחדשת, ניסיון בארגון ותפעול מערכות, יכולות אנליטיות ואנגלית ברמה גבוהה.",
+    "company_size": "unknown",
+    "junior_openness": "משרה המציעה דרישת ניסיון של 3-4 שנים המשתלבת עם כישורי המועמד.",
+    "work_model": "משרה מלאה",
+    "company_requirements": "הבנה וניסיון באנרגיה מתחדשת, ניסיון בניהול פרויקטים סולאריים או תשתיות חשמל, ניהול יועצים ואנגלית ברמה גבוהה.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "הבנה וניסיון בתחום האנרגיה המתחדשת – חובה",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "הבנה וניסיון בתחום האנרגיה המתחדשת – חובה",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Natural Gas & Green Energy Specialization, Ruppin Academic Center",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד התמחות באנרגיה ירוקה ומערכות סולאריות."
+      },
+      {
+        "requirement": "ניסיון קודם בניהול פרויקטים בהיבט של פיתוח פרויקטים סולאריים, אגירת אנרגיה או תשתיות חשמל",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "ניסיון קודם בניהול פרויקטים בהיבט של פיתוח פרויקטים סולאריים, אגירת אנרגיה או תשתיות חשמל",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע פיקודי וניהולי המאפשר לו לנהל פרויקטים ותיאום בשטח."
+      },
+      {
+        "requirement": "שליטה גבוהה ב-Excel וב-PowerPoint",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "שליטה גבוהה ב-Excel וב-PowerPoint",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד שליטה במודלים של נתונים ב-Excel."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "12,500 - 16,500 ₪ (מקובל רכב ענפי)",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: סולארי ואגירת אנרגיה (PV / BESS).",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: סולארי ואגירת אנרגיה (PV / BESS)"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": true,
+    "has_on_call": false,
+    "p25": 12500,
+    "p50": 14500,
+    "p75": 16500
+  },
+  "https://www.drushim.co.il/job/39185736/d9385683/": {
+    "link": "https://www.drushim.co.il/job/39185736/d9385683/",
+    "title": "בקרת פרויקטים",
+    "company": "נקסטקום",
+    "snippet": "נ\nבקרת פרויקטים\nנקסטקום\nרמת ישי\n1-2 שנים\nמשרה מלאה\nלפני 8 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nדרוש /ה בקר /ת פרוייקטים בתחום אנרגיה סולארית.\nמענה שוטף למנהלי הפרויקטים בשטח\nמעקב אחר ביצוע משימות.\nעבודה ביישומי אופיס\nאדמינסטרציה שוטפת.\nמיקום - משרדי החברה באזור התעשיה רמת ישי.\nמשרה מלאה\nדרישות התפקיד\nשליטה מעולה בתוכנות אופיס, דגש על אקסל!\nניסיון קודם - חובה!\nידע במערכת ה- SAP - יתרון.\nיכולת ארגון גבוהה, יכולת ניהול זמן ומשימות, יחסי אנוש מעולים, יכולת התבטאות טובה בכתב, מוטיבציה ונכונות לעבודה מאומצת.\nיכולת הגעה עצמית למשרדים ברמת ישי.\nהמשרה מיועדת לנשים ולגברים כאחד.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nאדמיניסטרציה\nתחומים\nBack office - אדמיניסטרציה",
+    "query": "מנהל פרויקטים אנרגיה",
+    "source": "Drushim",
+    "location": "רמת ישי",
+    "logo": "",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "נ\nבקרת פרויקטים\nנקסטקום\nרמת ישי\n1-2 שנים\nמשרה מלאה\nלפני 8 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nדרוש /ה בקר /ת פרוייקטים בתחום אנרגיה סולארית.\nמענה שוטף למנהלי הפרויקטים בשטח\nמעקב אחר ביצוע משימות.\nעבודה ביישומי אופיס\nאדמינסטרציה שוטפת.\nמיקום - משרדי החברה באזור התעשיה רמת ישי.\nמשרה מלאה\nדרישות התפקיד\nשליטה מעולה בתוכנות אופיס, דגש על אקסל!\nניסיון קודם - חובה!\nידע במערכת ה- SAP - יתרון.\nיכולת ארגון גבוהה, יכולת ניהול זמן ומשימות, יחסי אנוש מעולים, יכולת התבטאות טובה בכתב, מוטיבציה ונכונות לעבודה מאומצת.\nיכולת הגעה עצמית למשרדים ברמת ישי.\nהמשרה מיועדת לנשים ולגברים כאחד.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nאדמיניסטרציה\nתחומים\nBack office - אדמיניסטרציה",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "התאמה גבוהה לתפקיד בקרת פרויקטים בתחום האנרגיה הסולארית עם רקע טכני מתאים.",
+    "sector_key": "solar",
+    "sector": "אנרגיה סולארית",
+    "company_domain_product": "נקסטקום",
+    "job_summary": "דרוש/ה בקר/ת פרויקטים בתחום אנרגיה סולארית למענה למנהלי פרויקטים בשטח, מעקב משימות, עבודה באופיס ואדמינסטרציה שוטפת במשרדי החברה ברמת ישי.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע באנרגיה סולארית ויכולות ניתוח נתונים ואופיס.",
+    "key_highlights": "התאמה ישירה לתחום האנרגיה הסולארית ובקרת פרויקטים מתוך ניסיון מעשי.",
+    "company_size": "unknown",
+    "junior_openness": "דורש 1-2 שנות ניסיון",
+    "work_model": "משרה מלאה",
+    "company_requirements": "שליטה מעולה באופיס ובאקסל, ניסיון קודם, ידע ב-SAP יתרון, יכולת הגעה עצמית לרמת ישי.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "שליטה מעולה בתוכנות אופיס, דגש על אקסל",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "שליטה מעולה בתוכנות אופיס, דגש על אקסל!",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Excel data modeling",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "המועמד שולט בכלי האקסל ובעבודה עם נתונים."
+      },
+      {
+        "requirement": "ניסיון קודם",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "ניסיון קודם - חובה!",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מקצועי והנדסי מתאים."
+      },
+      {
+        "requirement": "ידע במערכת ה- SAP",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "ידע במערכת ה- SAP - יתרון.",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "SAP",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד היכרות עם מערכת SAP כפי שמצוין בפרופיל."
+      },
+      {
+        "requirement": "יכולת הגעה עצמית למשרדים ברמת ישי",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "יכולת הגעה עצמית למשרדים ברמת ישי.",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש רישיון נהיגה ויכולת ניידות."
+      }
+    ],
+    "evaluation_model": "gemini-flash-lite-latest",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "12,500 - 16,500 ₪ (מקובל רכב ענפי)",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: סולארי ואגירת אנרגיה (PV / BESS).",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: סולארי ואגירת אנרגיה (PV / BESS)"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": true,
+    "has_on_call": false,
+    "p25": 12500,
+    "p50": 14500,
+    "p75": 16500
+  },
+  "https://www.drushim.co.il/job/39080571/dd7c2355/": {
+    "link": "https://www.drushim.co.il/job/39080571/dd7c2355/",
+    "title": "Integrator",
+    "company": "SQLink",
+    "snippet": "Integrator\nSQLink\nמספר מקומות\nמגדל העמק\nחיפה\nכרמיאל\nקריית אתא\nקריית חיים\n1-2 שנים\nמשרה מלאה\n29/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nחברת הייטק גלובלית בצפון מגייסת אינטגרטור/ית בייצור.\nהתפקיד כולל אינטגרציה של מכלולים מכאניים, אופטיים ואלקטרוניים ברמת המכונה, הרכבה וכיול של מערכות מולטידיסציפלינריות, ביצוע בדיקות סופיות ברמת המערכת, איתור ופתרון תקלות ועבודה בחדר נקי. התפקיד כולל גם נסיעות לחו\"ל לצורך התקנות ותמיכה טכנית.\nדרישות התפקיד\n- שנתיים ניסיון באינטגרציה של מערכות מולטידיסציפלינריות\n- ניסיון מעשי באינטגרציה ברמת מכונה / מערכת\n- נכונות לעבודה בשעות נוספות ונסיעות לחו\"ל\n- הנדסאי/ת אלקטרוניקה / מכונות / מכטרוניקה\n- אנגלית ברמה גבוהה\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nהנדסאי/ת אלקטרוניקה\nהנדסאי/ת מכונות\nהנדסאים כללי",
+    "query": "אינטגרטור תפעול ואוטומציה",
+    "source": "Drushim",
+    "location": "מגדל העמק, חיפה, כרמיאל, קריית אתא, קריית חיים",
+    "logo": "https://webapi.drushim.co.il/logos/10307/page/638907795842016222.png",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "Integrator\nSQLink\nמספר מקומות\nמגדל העמק\nחיפה\nכרמיאל\nקריית אתא\nקריית חיים\n1-2 שנים\nמשרה מלאה\n29/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nחברת הייטק גלובלית בצפון מגייסת אינטגרטור/ית בייצור.\nהתפקיד כולל אינטגרציה של מכלולים מכאניים, אופטיים ואלקטרוניים ברמת המכונה, הרכבה וכיול של מערכות מולטידיסציפלינריות, ביצוע בדיקות סופיות ברמת המערכת, איתור ופתרון תקלות ועבודה בחדר נקי. התפקיד כולל גם נסיעות לחו\"ל לצורך התקנות ותמיכה טכנית.\nדרישות התפקיד\n- שנתיים ניסיון באינטגרציה של מערכות מולטידיסציפלינריות\n- ניסיון מעשי באינטגרציה ברמת מכונה / מערכת\n- נכונות לעבודה בשעות נוספות ונסיעות לחו\"ל\n- הנדסאי/ת אלקטרוניקה / מכונות / מכטרוניקה\n- אנגלית ברמה גבוהה\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nהנדסאי/ת אלקטרוניקה\nהנדסאי/ת מכונות\nהנדסאים כללי",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "המועמד הוא הנדסאי מכונות מוסמך עם רקע מוצק במערכות מולטידיסציפלינריות, המתאים לתפקידי אינטגרציה והרכבה.",
+    "sector_key": "energy_tech",
+    "sector": "הנדסה ומערכות מולטידיסציפלינריות",
+    "company_domain_product": "חברת הייטק גלובלית",
+    "job_summary": "אינטגרציה של מכלולים מכאניים, אופטיים ואלקטרוניים ברמת המכונה, הרכבה וכיול של מערכות מולטידיסציפלינריות, ביצוע בדיקות סופיות, איתור ותקלות ועבודה בחדר נקי כולל נסיעות לחו\"ל.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי במערכות אלקטרו-מכאניות והרכבה.",
+    "key_highlights": "התאמה מלאה לדרישת הנדסאי מכונות וניסיון במערכות מולטידיסציפלינריות.",
+    "company_size": "גלובלית",
+    "junior_openness": "דורש 1-2 שנות ניסיון",
+    "work_model": "משרה מלאה",
+    "company_requirements": "שנתיים ניסיון באינטגרציה של מערכות מולטידיסציפלינריות, ניסיון מעשי באינטגרציה ברמת מכונה, נכונות לנסיעות לחו\"ל, הנדסאי מכונות, אנגלית ברמה גבוהה.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "הנדסאי/ת אלקטרוניקה / מכונות / מכטרוניקה",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "הנדסאי/ת אלקטרוניקה / מכונות / מכטרוניקה",
+          "source_field": "דרישות התפקיד"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק בדיפלומה של הנדסאי מכונות."
+      },
+      {
+        "requirement": "ניסיון מעשי באינטגרציה ברמת מכונה / מערכת",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "ניסיון מעשי באינטגרציה ברמת מכונה / מערכת",
+          "source_field": "דרישות התפקיד"
+        },
+        "profile_evidence": {
+          "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע בעבודה עם מערכות אלקטרו-מכאניות."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 11500,
+    "p50": 13250,
+    "p75": 15000
+  },
+  "https://www.drushim.co.il/job/39163487/65231a8f/": {
+    "link": "https://www.drushim.co.il/job/39163487/65231a8f/",
+    "title": "הנדסאי/ת / טכנאי/ת שירות לתחום טיפולי מים ותהליך",
+    "company": "דיפוכם",
+    "snippet": "הנדסאי/ת / טכנאי/ת שירות לתחום טיפולי מים ותהליך\nדיפוכם\nמספר מקומות\nתל אביב\nחדרה\n1-2 שנים\nמשרה מלאה\nלפני 5 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nמתן שירות ללקוחות תעשייתיים ,בדיקת מערכות, בדיקה והתקנות ציוד בשטח,\nבדיקת מינוני כימיקלים ,קשר צמוד למהנדסי האתר בתחום טיפולי מים ותהליך\nשרות אצל הלקוחות למערכות המים, בדיקת מערכות, כיולים ,התקנות ודיגומים,\nביצוע אנליזות והפקת דוחות לכל בעלי העניין\nמשרה מלאה א-ה 08-17\nדרישות התפקיד\nטכנאי/ת הנדסאי/ת כימיה/מים/מכונות\nעדיפות לאזור גאוגרפי מרכז – חדרה\nניסיון בתפקידי שטח, שרות ואחזקה בתעשייה - יתרון\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nהנדסאים כללי\nהנדסאי/ת מים",
+    "query": "הנדסאי תפעול ואחזקת מתקני לחץ וגז",
+    "source": "Drushim",
+    "location": "תל אביב, חדרה",
+    "logo": "https://webapi.drushim.co.il/logos/123750/page/639312852886106774.jpg",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "הנדסאי/ת / טכנאי/ת שירות לתחום טיפולי מים ותהליך\nדיפוכם\nמספר מקומות\nתל אביב\nחדרה\n1-2 שנים\nמשרה מלאה\nלפני 5 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nמתן שירות ללקוחות תעשייתיים ,בדיקת מערכות, בדיקה והתקנות ציוד בשטח,\nבדיקת מינוני כימיקלים ,קשר צמוד למהנדסי האתר בתחום טיפולי מים ותהליך\nשרות אצל הלקוחות למערכות המים, בדיקת מערכות, כיולים ,התקנות ודיגומים,\nביצוע אנליזות והפקת דוחות לכל בעלי העניין\nמשרה מלאה א-ה 08-17\nדרישות התפקיד\nטכנאי/ת הנדסאי/ת כימיה/מים/מכונות\nעדיפות לאזור גאוגרפי מרכז – חדרה\nניסיון בתפקידי שטח, שרות ואחזקה בתעשייה - יתרון\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nהנדסאים כללי\nהנדסאי/ת מים",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "התאמה טובה לתפקיד שטח והנדסאי מכונות במערכות תעשייתיות.",
+    "sector_key": "operations",
+    "sector": "טיפולי מים ותהליך",
+    "company_domain_product": "טיפולי מים ותהליך לתעשייה",
+    "job_summary": "מתן שירות ללקוחות תעשייתיים, בדיקת מערכות, התקנות ציוד בשטח, כיולים ודיגומים בתחום טיפולי מים ותהליך.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי בהתקנות, פתרון תקלות ועבודה שטחית.",
+    "key_highlights": "הנדסאי מכונות, ניסיון בעבודה בשטח, משרה מלאה בשעות נוחות.",
+    "company_size": "לא צוין",
+    "junior_openness": "נדרש 1-2 שנות ניסיון, פתוח להנדסאים.",
+    "work_model": "משרה מלאה",
+    "company_requirements": "טכנאי/ת הנדסאי/ת כימיה/מים/מכונות, ניסיון בתפקידי שטח, שרות ואחזקה בתעשייה.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "טכנאי/ת הנדסאי/ת כימיה/מים/מכונות",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "טכנאי/ת הנדסאי/ת כימיה/מים/מכונות",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק בתואר הנדסאי מכונות כמבוקש."
+      },
+      {
+        "requirement": "ניסיון בתפקידי שטח, שרות ואחזקה בתעשייה",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "ניסיון בתפקידי שטח, שרות ואחזקה בתעשייה - יתרון",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Field, Integration & Hands-on: Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון מעשי בתחום השטח והמערכות האלקטרו-מכניות."
+      },
+      {
+        "requirement": "עדיפות לאזור גאוגרפי מרכז – חדרה",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "עדיפות לאזור גאוגרפי מרכז – חדרה",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד נייד ובעל רישיון נהיגה מתאים."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 11500,
+    "p50": 13250,
+    "p75": 15000
+  },
+  "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134": {
+    "link": "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
+    "title": "מתאם/ת לוגיסטי/ת",
+    "company": "Degel PS",
+    "snippet": "לחברה בטחונית באיזור הקריות דרוש/ה מתאם/ת לוגיסטי/ת לתפקיד מגוון ודינמי, המשלב עבודה לוגיסטית ותפעולית, ניהול ציוד ומלאי, שינוע רכיבים ותמיכה שוטפת בצוותי הפיתוח ובפעילות ניסויים במעבדות ובשטח.\nתחומי אחראיות:\nניהול, ארגון וסידור ציוד ורכיבים במחסנים, כולל מעקב אחר מלאי, מיקומים וזמינות.\nשינוע ציוד, צמות, כבלים ורכיבים בין אתרים באמצעות רכב תפעולי.\nניהול מעקבים, תיעוד ובקרה באמצעות Excel.\nמתן תמיכה לוגיסטית שוטפת לצוותי הפיתוח.\nסיוע בהכנות לניסויים ובפעילות במעבדות ובשטח.\nעבודה פיזית הכוללת נשיאה ושינוע ציוד.\nשליטה באקסל\nרישיון נהיגה בתוקף – חובה\nסדר וארגון, דיוק, אחריות ויכולת עבודה עצמאית\nתודעת שירות גבוהה ויחסי אנוש מצוינים\nיכולת פיזית לנשיאה ולשינוע ציוד\nניסיון קודם בלוגיסטיקה, ניהול מחסנים או עבודה בסביבה טכנולוגית – יתרון\nיכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים – יתרון",
+    "query": "Payload Technician",
+    "source": "LinkedIn",
+    "location": "איזור הקריות",
+    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHGHdiE1_LGTA/company-logo_100_100/company-logo_100_100/0/1661979164020/degel_ps_logo?e=2147483647&v=beta&t=7VxlA6AunxS_ML2XiguM_TS_kWY1d5zUkt_8y13gkEU",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "לחברה בטחונית באיזור הקריות דרוש/ה מתאם/ת לוגיסטי/ת לתפקיד מגוון ודינמי, המשלב עבודה לוגיסטית ותפעולית, ניהול ציוד ומלאי, שינוע רכיבים ותמיכה שוטפת בצוותי הפיתוח ובפעילות ניסויים במעבדות ובשטח.\nתחומי אחראיות:\nניהול, ארגון וסידור ציוד ורכיבים במחסנים, כולל מעקב אחר מלאי, מיקומים וזמינות.\nשינוע ציוד, צמות, כבלים ורכיבים בין אתרים באמצעות רכב תפעולי.\nניהול מעקבים, תיעוד ובקרה באמצעות Excel.\nמתן תמיכה לוגיסטית שוטפת לצוותי הפיתוח.\nסיוע בהכנות לניסויים ובפעילות במעבדות ובשטח.\nעבודה פיזית הכוללת נשיאה ושינוע ציוד.\nשליטה באקסל\nרישיון נהיגה בתוקף – חובה\nסדר וארגון, דיוק, אחריות ויכולת עבודה עצמאית\nתודעת שירות גבוהה ויחסי אנוש מצוינים\nיכולת פיזית לנשיאה ולשינוע ציוד\nניסיון קודם בלוגיסטיקה, ניהול מחסנים או עבודה בסביבה טכנולוגית – יתרון\nיכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים – יתרון",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 82,
+    "concrete_matches_count": 5,
+    "reasoning": "התאמה גבוהה לתפקיד לוגיסטי ותפעולי המשלב תמיכה בניסויים ובשטח.",
+    "sector_key": "drones",
+    "sector": "בטחוני",
+    "company_domain_product": "חברה בטחונית",
+    "job_summary": "מתאם/ת לוגיסטי/ת לתפקיד מגוון ודינמי המשלב עבודה לוגיסטית, ניהול מלאי ותמיכה בצוותי פיתוח וניסויים במעבדות ובשטח.",
+    "experience_strengths": "רקע מעשי בהנדסת מכונות, שליטה באקסל, ורישיון נהיגה בתוקף.",
+    "key_highlights": "תמיכה בניסויים בשטח, ניהול מלאי, עבודה בסביבה טכנולוגית.",
+    "company_size": "unknown",
+    "junior_openness": "פתוח למועמדים עם ניסיון קודם בלוגיסטיקה או עבודה בסביבה טכנולוגית.",
+    "work_model": "unknown",
+    "company_requirements": "רישיון נהיגה בתוקף, שליטה באקסל, יכולת פיזית, יתרון לניסיון טכנולוגי או קריאת שרטוטים.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "רישיון נהיגה בתוקף",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "רישיון נהיגה בתוקף – חובה",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
+          "source_field": "Licensing & Mobility"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש רישיון נהיגה תקף כנדרש."
+      },
+      {
+        "requirement": "שליטה באקסל",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "שליטה באקסל",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "SAP, Excel data modeling.",
+          "source_field": "Tech & AI"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש היכרות ושליטה בכלי נתונים ואקסל."
+      },
+      {
+        "requirement": "סיוע בהכנות לניסויים ובפעילות במעבדות ובשטח",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "סיוע בהכנות לניסויים ובפעילות במעבדות ובשטח.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע שטח מבצעי וטכני המסייע בהכנות לניסויים ופעילות."
+      },
+      {
+        "requirement": "יכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "יכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים – יתרון",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "כהנדסאי מכונות מוסמך, למועמד יש רקע בקריאת שרטוטים טכניים."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 82,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "14,000 - 19,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: רחפנים, כטב״ם ומערכות C-UAS"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 14000,
+    "p50": 16500,
+    "p75": 19000
+  },
+  "https://www.drushim.co.il/job/39179903/70695627/": {
+    "link": "https://www.drushim.co.il/job/39179903/70695627/",
+    "title": "דרוש/ה אינטגרטור/ית לחברת הייטק במגדל העמק",
+    "company": "לוינדה פרסונל בע\"מ",
+    "snippet": "ל\nדרוש/ה אינטגרטור/ית לחברת הייטק במגדל העמק\nלוינדה פרסונל בע\"מ\nמגדל העמק\n1-2 שנים\nמשרה מלאה\n23/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nדרוש/ה אינטגרטור/ית – לחברת הייטק במגדל העמק\nלחברת הייטק מובילה בתחום הסמיקונדקטור (תעשיית השבבים), הממוקמת במגדל העמק, דרוש/ה אינטגרטור/ית לצוות האינטגרציה במחלקת הייצור.\nתיאור התפקיד:\nביצוע אינטגרציה לתתי-מכלולים במכונות מתקדמות.\nעבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.\nביצוע בדיקות סופיות למכונה ברמת המערכת.\nעבודה בחדר נקי (סביבה ממוזגת, לבישת סרבל, ערדליים וכובע).\nדרישות התפקיד\nהנדסאי/ת – חובה.\nאנגלית טובה – קריאה, כתיבה ודיבור.\nנכונות לעבודה במשמרות ושעות נוספות.\nנכונות לעבודה בימי שישי לפי הצורך.\nנכונות לטיסות לחו\"ל בהמשך, בהתאם לצורך.\nשעות העבודה:\nמשמרת בוקר: 08:30–17:30.\nשעות נוספות לפי הצורך, עד 19:30.\nמשמרת שנייה: שבוע אחד בחודש, 17:00–00:00, לעיתים עד 02:00.\nימי שישי לפי הצורך, עד שעות הצהריים.\nהסעות: חיפה, קריות, נשר, עפולה, נוף הגליל ומגדל העמק.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהייטק-כללי\nתחומים\nאינטגרטור/ית\nכתב/ת טכני/ת\nמשרות הייטק כללי",
+    "query": "אינטגרטור תפעול ואוטומציה",
+    "source": "Drushim",
+    "location": "מגדל העמק",
+    "logo": "",
+    "date": "2026-11-29",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "ל\nדרוש/ה אינטגרטור/ית לחברת הייטק במגדל העמק\nלוינדה פרסונל בע\"מ\nמגדל העמק\n1-2 שנים\nמשרה מלאה\n23/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nדרוש/ה אינטגרטור/ית – לחברת הייטק במגדל העמק\nלחברת הייטק מובילה בתחום הסמיקונדקטור (תעשיית השבבים), הממוקמת במגדל העמק, דרוש/ה אינטגרטור/ית לצוות האינטגרציה במחלקת הייצור.\nתיאור התפקיד:\nביצוע אינטגרציה לתתי-מכלולים במכונות מתקדמות.\nעבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.\nביצוע בדיקות סופיות למכונה ברמת המערכת.\nעבודה בחדר נקי (סביבה ממוזגת, לבישת סרבל, ערדליים וכובע).\nדרישות התפקיד\nהנדסאי/ת – חובה.\nאנגלית טובה – קריאה, כתיבה ודיבור.\nנכונות לעבודה במשמרות ושעות נוספות.\nנכונות לעבודה בימי שישי לפי הצורך.\nנכונות לטיסות לחו\"ל בהמשך, בהתאם לצורך.\nשעות העבודה:\nמשמרת בוקר: 08:30–17:30.\nשעות נוספות לפי הצורך, עד 19:30.\nמשמרת שנייה: שבוע אחד בחודש, 17:00–00:00, לעיתים עד 02:00.\nימי שישי לפי הצורך, עד שעות הצהריים.\nהסעות: חיפה, קריות, נשר, עפולה, נוף הגליל ומגדל העמק.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהייטק-כללי\nתחומים\nאינטגרטור/ית\nכתב/ת טכני/ת\nמשרות הייטק כללי",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 82,
+    "concrete_matches_count": 5,
+    "reasoning": "המועמד הנדסאי מכונות עם ניסיון באינטגרציה, מתאים לתפקיד אינטגרטור בחברת סמיקונדקטור.",
+    "sector_key": "energy_tech",
+    "sector": "תעשיית השבבים והייטק",
+    "company_domain_product": "מכונות מתקדמות לתעשיית השבבים",
+    "job_summary": "דרוש/ה אינטגרטור/ית לביצוע אינטגרציה לתתי-מכלולים מכניים, אופטיים ואלקטרוניים במכונות מתקדמות בחברת הייטק במגדל העמק.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי במערכות אלקטרו-מכניות ויכולת טכנית גבוהה.",
+    "key_highlights": "הנדסאי מכונות חובה, עבודה עם מכלולים מכניים ואלקטרוניים, הסעות מאזור חיפה והעמקים.",
+    "company_size": "חברת הייטק מובילה",
+    "junior_openness": "דורש 1-2 שנות ניסיון, מתאים למתחילים בתחום.",
+    "work_model": "משרה מלאה, משמרות לפי הצורך",
+    "company_requirements": "הנדסאי/ת חובה, אנגלית טובה, נכונות לעבודה במשמרות",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "הנדסאי/ת – חובה.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "הנדסאי/ת – חובה.",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק בתעודת הנדסאי מכונות המבוקשת בתפקיד."
+      },
+      {
+        "requirement": "עבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "עבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מוצק במערכות אלקטרו-מכניות ואינטגרציה מעשית."
+      },
+      {
+        "requirement": "אנגלית טובה – קריאה, כתיבה ודיבור.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "אנגלית טובה – קריאה, כתיבה ודיבור.",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מקצועי המאפשר שליטה טכנית במינוחים באנגלית."
+      },
+      {
+        "requirement": "נכונות לעבודה במשמרות ושעות נוספות.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "נכונות לעבודה במשמרות ושעות נוספות.",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "24/7 mission-critical control room operations, crisis response",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון בעבודה במתכונת מבצעית ושעות גמישות."
+      },
+      {
+        "requirement": "1-2 שנות ניסיון",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "1-2 שנים",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "",
+          "source_field": "unverified"
+        },
+        "assessment": "unknown",
+        "explanation": "ציטוט המודעה לא אומת או חסרה ראיה מאומתת בפרופיל; נדרשת בדיקה."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 82,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "incomplete",
+    "salary_range": "13,500 - 17,500 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • כולל משמרות",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": true,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 13500,
+    "p50": 15500,
+    "p75": 17500
   }
 }
