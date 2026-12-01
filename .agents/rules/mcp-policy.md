@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "MCP server policies, triggers, credit conservation, and safety restrictions whenever using or configuring parallel_parallel-search, tavily, firecrawl, chrome-devtools, github, supabase_mcp, or gemini-api-docs in job_search_automation."
+description: "MCP server policies, triggers, credit conservation, and safety restrictions whenever using or configuring parallel_parallel-search, tavily, firecrawl, chrome-devtools, github, supabase_mcp, or gemini-api_gemini-api-docs in job_search_automation."
 ---
 
 # מדיניות והנחיות שימוש בשרתי MCP — פרויקט job_search_automation
@@ -21,4 +21,4 @@ description: "MCP server policies, triggers, credit conservation, and safety res
 | **`chrome-devtools`** | בדיקות UI, אימות נראות רספונסיבית של הדשבורד ודיבאגינג בדפדפן. | • בעת עדכון או תיקון קוד של ממשק הדשבורד (`docs/index.html` או `src/ui_builder.py`).<br>• כשהמשתמש מבקש לבדוק פריסת כרטיסיות, פילטרים או תצוגת מובייל. | • אסור להפעיל בריצות סריקת משרות אוטומטיות (Cron/Headless).<br>• אין להפעיל כשאין שינוי או בדיקה הקשורים ל-UI. |
 | **`github`** | ניטור ובקרה של GitHub Actions, בדיקת לוגים וסנכרון גרסאות. | • בעת דיווח על כשל בריצת ה-Cron היומית ב-GitHub Actions.<br>• בעת צורך בסנכרון קוד, Push ל-main או בדיקת היסטוריית ריצות. | • אין להפעיל לקריאות סרק כשכל המידע הדרוש כבר קיים במאגר המקומי. |
 | **`supabase_mcp`** | ניהול ובקרת מסד הנתונים בענן (Supabase PostgreSQL, טבלת `public.sync_state`, מדיניות RLS, מיגרציות ולוגים). | • בעת בדיקה, אימות או עדכון של סנכרון המצבים הדו-כיווני (Desktop/Mobile), סכמת הטבלאות, יועצי האבטחה (`get_advisors`) או תקלות סנכרון. | • אין להפעיל בריצות סריקת משרות שגרתיות שבהן לא מתבצע שינוי או אימות של מסד הנתונים בענן.<br>• אין לבצע פעולות מחיקה או עדכון ישירות (DDL הרסני) ללא אישור מפורש. |
-| **`gemini-api-docs`** | שליפת תיעוד רשמי עדכני של ספריית `google-genai`. | • אך ורק בעת שינוי או שדרוג של סקריפט הקריאה למודלי Gemini, או שינוי סכמת ה-Structured Outputs. | • אין להפעיל אם קוד החיבור למודל יציב ואינו עובר שינוי תחבירי. |
+| **`gemini-api_gemini-api-docs`** | שליפת תיעוד רשמי עדכני של ספריית `google-genai`. | • אך ורק בעת שינוי או שדרוג של סקריפט הקריאה למודלי Gemini, או שינוי סכמת ה-Structured Outputs. | • אין להפעיל אם קוד החיבור למודל יציב ואינו עובר שינוי תחבירי. |

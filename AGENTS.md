@@ -26,7 +26,7 @@ These rules are loaded into context unconditionally:
 Loaded dynamically when relevant tool calls or architectural questions are evaluated:
 
 - [pre-push-verification-and-living-docs.md](.agents/rules/pre-push-verification-and-living-docs.md): Requires clean execution of validation scripts and full unit test suite before any commit or push. Mandates same-commit updates to `TASKS.md`, `PROJECT_CONTEXT.md`, and `README.md`.
-- [mcp-policy.md](.agents/rules/mcp-policy.md): Standard operating procedures, safety bounds, and credit conservation rules for allowed MCP servers (`parallel_parallel-search`, `tavily`, `firecrawl`, `chrome-devtools`, `github`, `supabase_mcp`, `gemini-api-docs`). Native ATS integrations (Comeet, Greenhouse, Lever) run directly via `src/ats_client.py`.
+- [mcp-policy.md](.agents/rules/mcp-policy.md): Standard operating procedures, safety bounds, and credit conservation rules for allowed MCP servers (`parallel_parallel-search`, `tavily`, `firecrawl`, `chrome-devtools`, `github`, `supabase_mcp`, `gemini-api_gemini-api-docs`). Native ATS integrations (Comeet, Greenhouse, Lever) run directly via `src/ats_client.py`.
 - [project-tree-display.md](.agents/rules/project-tree-display.md): Mandates rendering the interactive Generative UI tree widget (`scripts/render_tree_widget.py` + `<agent-embed>`) whenever the user requests to inspect or view the project tree or directory hierarchy.
 
 ### 2.3 Scoped Glob Rules (`trigger: glob`)

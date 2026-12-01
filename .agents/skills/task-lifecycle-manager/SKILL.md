@@ -36,7 +36,7 @@ When invoked:
 
 ### Step 2: Task Transition & Scoped Execution
 - Move the selected task to `[IN_PROGRESS]`.
-- Execute the change within strict project boundaries using relevant domain skills (`job-search-automation-state`, `ai-ux-human-agent-interaction`, `ui-review`, `resilient-automation-patterns`).
+- Execute the change within strict project boundaries using relevant domain skills (`job-search-automation-state`, `ui-ux-review`, `resilient-automation-patterns`).
 - If `frontend/` assets are touched, run `python3 src/ui_builder.py` to synchronize `docs/`.
 
 ### Step 3: Deterministic Verification & Closure
