@@ -5,13 +5,13 @@ description: "Manages the project task lifecycle, PRD requirement traceability (
 
 # Task Lifecycle Manager — job_search_automation
 
-Manages the lifecycle of project tasks, engineering backlog, and sprint milestones. Ensures all agent actions map directly to numbered requirements in [`docs/PRD.md`](file:///Users/ido/.gemini/antigravity/scratch/job_search_automation/docs/PRD.md) (`prd-build-protocol`) and prevents false completion claims.
+Manages the lifecycle of project tasks, engineering backlog, and sprint milestones. Ensures all agent actions map directly to numbered requirements in [`docs/PRD.md`](file:///Users/ido/.gemini/antigravity/scratch/job_search_automation/docs/PRD.md) (`engineering-build-standards`) and prevents false completion claims.
 
 ## 1. Operating Rules & Principles
 - **Single Source of Truth & PRD Traceability**:
   - All tasks, bugs, and feature implementations are tracked in `TASKS.md` at the project root.
   - Every engineering task must trace to a numbered requirement (`REQ-01` through `REQ-15`) in `docs/PRD.md` or an approved decision record in `docs/decisions/`.
-  - Before writing code, apply `replaceability-test` (single source of truth and modular isolation across scrapers, persistence, and UI).
+  - Before writing code, apply `engineering-build-standards` (single source of truth, replaceability, and modular isolation across scrapers, persistence, and UI).
 - **Evidence-Based Completion**: A task can ONLY be marked as `[x]` (Done) if accompanied by concrete verification evidence:
   - Dual-template parity check (`python3 tests/test_template_docs_sync.py`).
   - Zero-emoji and secret/hygiene audit (`python3 scripts/validate_zero_emoji.py && python3 scripts/project_hygiene.py --check-secrets --validate`).
