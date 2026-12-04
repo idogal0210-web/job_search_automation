@@ -30820,5 +30820,125 @@
     "p25": 11500,
     "p50": 13250,
     "p75": 15000
+  },
+  "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115": {
+    "link": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+    "title": "Engineering Project Manager",
+    "company": "DRS RADA Technologies",
+    "snippet": "DRS RADA, a leading defense high-tech company specializing in radar systems development, is seeking a motivated and skilled Engineering Project Manager to join our Engineering Project Management team.\nResponsibilities:\nLead and coordinate Engineering projects and cross-functional execution activities from planning through completion.\nBuild, maintain, and track detailed project work plans, schedules, milestones, dependencies, resources, and deliverables.\nCoordinate activities across Engineering, R&D, Manufacturing, Quality, Supply Chain, and Business Lines.\nMonitor project progress, identify execution gaps, and proactively manage risks, issues, and critical paths.\nDrive project meetings, execution reviews, action follow-up, and timely closure of open items.\nEnsure alignment between Engineering activities, R&D development plans, production priorities, and business milestones.\nProvide accurate and timely project status, dashboards, and management reporting.\nEscalate significant risks, delays, resource constraints, and cross-functional dependencies.\nWork extensively with the company’s project management systems to maintain project control and execution visibility.\nRequirements:\nBachelor’s degree in Engineering, Industrial Engineering, or another relevant field.\n2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.\nExperience in building and managing Gantt-based work plans, with project management tools.\nStrong cross-functional leadership, assertiveness, and a proactive approach.\nSystemic and process-oriented thinking, with strong planning and analytical capabilities.\nAbility to drive execution and influence stakeholders without direct authority.\nStrong communication, coordination, and follow-up skills.\nAbility to perform under pressure and manage multiple priorities in a dynamic environment.\nExperience with Jira and ERP systems is an advantage.\nExperience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+    "query": "Junior Project Manager UAV",
+    "source": "LinkedIn",
+    "location": "ישראל",
+    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQGN2IltyLnSog/company-logo_100_100/company-logo_100_100/0/1669672953633/drsradatechnologies_logo?e=2147483647&v=beta&t=VzQZZC7GeBS8KlYWd-vRWnxpmj1qsvfXfaWyvjURLGQ",
+    "date": "2026-12-04",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "DRS RADA, a leading defense high-tech company specializing in radar systems development, is seeking a motivated and skilled Engineering Project Manager to join our Engineering Project Management team.\nResponsibilities:\nLead and coordinate Engineering projects and cross-functional execution activities from planning through completion.\nBuild, maintain, and track detailed project work plans, schedules, milestones, dependencies, resources, and deliverables.\nCoordinate activities across Engineering, R&D, Manufacturing, Quality, Supply Chain, and Business Lines.\nMonitor project progress, identify execution gaps, and proactively manage risks, issues, and critical paths.\nDrive project meetings, execution reviews, action follow-up, and timely closure of open items.\nEnsure alignment between Engineering activities, R&D development plans, production priorities, and business milestones.\nProvide accurate and timely project status, dashboards, and management reporting.\nEscalate significant risks, delays, resource constraints, and cross-functional dependencies.\nWork extensively with the company’s project management systems to maintain project control and execution visibility.\nRequirements:\nBachelor’s degree in Engineering, Industrial Engineering, or another relevant field.\n2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.\nExperience in building and managing Gantt-based work plans, with project management tools.\nStrong cross-functional leadership, assertiveness, and a proactive approach.\nSystemic and process-oriented thinking, with strong planning and analytical capabilities.\nAbility to drive execution and influence stakeholders without direct authority.\nStrong communication, coordination, and follow-up skills.\nAbility to perform under pressure and manage multiple priorities in a dynamic environment.\nExperience with Jira and ERP systems is an advantage.\nExperience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "מועמד מתאים לניהול פרויקטים הנדסיים הודות לניסיון מוכח בתיאום טכני ובקרת תהליכים.",
+    "sector_key": "drones",
+    "sector": "ביטחוני וטכנולוגי",
+    "company_domain_product": "מערכות מכ",
+    "job_summary": "הובלה ותיאום של פרויקטים הנדסיים מרובי-תחומים מתכנון ועד סיום, כולל מעקב אחר לו",
+    "experience_strengths": "הנדסאי מכונות מוסמך, רקע פיקודי מבצעי, ניסיון בתיאום טכני ובקרת מערכות.",
+    "key_highlights": "התאמה גבוהה למשרת ניהול פרויקטים הנדסיים בחברה טכנולוגית-ביטחונית.",
+    "company_size": "גדול",
+    "junior_openness": "נדרשים 2-5 שנות ניסיון, מתאים למועמד בעל יכולות מוכחות.",
+    "work_model": "היברידי / פרונטלי",
+    "company_requirements": "תואר ראשון בהנדסה או תחום רלוונטי, 2-5 שנות ניסיון בניהול פרויקטים טכנולוגיים, שליטה בכלי ניהול פרויקטים.",
+    "fit_gaps": "נדרש תואר ראשון אך המועמד הינו הנדסאי מוסמך עם ניסיון מעשי מקביל.",
+    "requirement_assessments": [
+      {
+        "requirement": "2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מביא רקע טכני רב-תחומי וניסיון בתפעול מערכות ובקרת משימות."
+      },
+      {
+        "requirement": "Bachelor’s degree in Engineering, Industrial Engineering, or another relevant field.",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Bachelor’s degree in Engineering, Industrial Engineering, or another relevant field.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "gap",
+        "explanation": "למועמד תעודת הנדסאי מכונות ולא תואר ראשון אקדמי מלא."
+      },
+      {
+        "requirement": "Experience in building and managing Gantt-based work plans, with project management tools.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Experience in building and managing Gantt-based work plans, with project management tools.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד שליטה במודלים, אוטומציה וכלי ניהול מידע המאפשרים בניית תוכניות עבודה."
+      },
+      {
+        "requirement": "Experience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Experience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מציג מומחיות במערכות אלקטרו-מכניות רב-תחומיות."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "14,000 - 19,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: רחפנים, כטב״ם ומערכות C-UAS"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 14000,
+    "p50": 16500,
+    "p75": 19000
   }
 }

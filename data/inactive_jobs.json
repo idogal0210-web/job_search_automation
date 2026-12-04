@@ -1,24 +1,16 @@
 {
-  "scanned_at": "2026-12-03T05:32:49.914123+00:00",
+  "scanned_at": "2026-12-04T06:29:55.699075+00:00",
   "total_scanned": 39,
-  "inactive_count": 6,
-  "unknown_count": 4,
+  "inactive_count": 4,
+  "unknown_count": 12,
   "inactive_jobs": [
-    {
-      "link": "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
-      "title": "Trading Analyst - JB-3540",
-      "company": "Megayeset - Recruiting, Head Hunting and HR Consulting מגייסת - השמה ומשאבי אנוש",
-      "reason": "דף המשרה הוסר (HTTP 404)",
-      "status_code": 404,
-      "detected_at": "2026-12-03T05:32:41.530441+00:00"
-    },
     {
       "link": "https://il.linkedin.com/jobs/view/operations-team-member-at-airobotics-4495605876",
       "title": "Operations Team Member",
       "company": "Airobotics",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-03T05:32:41.746327+00:00"
+      "detected_at": "2026-12-04T06:29:46.486045+00:00"
     },
     {
       "link": "https://www.drushim.co.il/job/39176331/bfd978fe/",
@@ -26,7 +18,15 @@
       "company": "כלמוביל",
       "reason": "דף המשרה הוסר (HTTP 410)",
       "status_code": 410,
-      "detected_at": "2026-12-03T05:32:43.918149+00:00"
+      "detected_at": "2026-12-04T06:29:48.910887+00:00"
+    },
+    {
+      "link": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%9E%D7%94%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%98%D7%9B%D7%A0%D7%99-%D7%91%D7%97%D7%99%D7%9C-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8-at-amarel-ltd-4494783609",
+      "title": "דרושים טכנאים מהמערך הטכני בחיל האוויר",
+      "company": "AMAREL LTD",
+      "reason": "דף המשרה הוסר (HTTP 404)",
+      "status_code": 404,
+      "detected_at": "2026-12-04T06:29:50.739079+00:00"
     },
     {
       "link": "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
@@ -34,29 +34,10 @@
       "company": "Degel PS",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-03T05:32:44.436188+00:00"
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/npi-coordinator-at-logica-it-4492695441",
-      "title": "NPI Coordinator",
-      "company": "Logica-IT",
-      "reason": "דף המשרה הוסר (HTTP 404)",
-      "status_code": 404,
-      "detected_at": "2026-12-03T05:32:45.613950+00:00"
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/divisional-pmo-quality-operational-manager-at-amarel-ltd-4495018815",
-      "title": "Divisional PMO, Quality & Operational Manager",
-      "company": "AMAREL LTD",
-      "reason": "דף המשרה הוסר (HTTP 404)",
-      "status_code": 404,
-      "detected_at": "2026-12-03T05:32:47.682490+00:00"
+      "detected_at": "2026-12-04T06:29:51.482950+00:00"
     }
   ],
   "verified_links": [
-    "https://il.linkedin.com/jobs/view/operations-project-manager-at-orbit-communication-systems-4496281545",
-    "https://il.linkedin.com/jobs/view/uas-operator-and-instructor-at-xtend-4497659477",
-    "https://il.linkedin.com/jobs/view/quality-inspector-rds-tp-at-alstom-4494537953",
     "https://www.drushim.co.il/job/39276195/485bf01b/",
     "https://www.drushim.co.il/job/39171809/dc77bd22/",
     "https://il.linkedin.com/jobs/view/field-service-rep-ii-at-solar-turbines-4496782214",
@@ -64,36 +45,39 @@
     "https://www.drushim.co.il/job/39263180/183bb74f/",
     "https://il.linkedin.com/jobs/view/maintenance-associate-at-pi-cardia-4496271616",
     "https://www.drushim.co.il/job/39198675/40b934b1/",
-    "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
     "https://il.linkedin.com/jobs/view/operations-team-member-at-airobotics-4495605876",
     "https://www.drushim.co.il/job/39200442/d2c0b9b7/",
-    "https://www.drushim.co.il/job/39233521/3b14a36d/",
     "https://www.drushim.co.il/job/39246650/8d946b00/",
+    "https://www.drushim.co.il/job/39233521/3b14a36d/",
     "https://il.linkedin.com/jobs/view/test-validation-engineer-at-irp-systems-4494286046",
-    "https://www.drushim.co.il/job/39245928/6005ac3a/",
     "https://il.linkedin.com/jobs/view/junior-battery-data-analytics-algorithm-engineer-at-solaredge-technologies-4495503022",
-    "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-%D7%A9%D7%98%D7%97-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%A8%D7%95%D7%91%D7%95%D7%98%D7%99%D7%A7%D7%94-at-one-robotix-4494270800",
     "https://www.drushim.co.il/job/39249291/8bdb99b8/",
     "https://www.drushim.co.il/job/39232058/b212f7e1/",
+    "https://www.drushim.co.il/job/39245928/6005ac3a/",
+    "https://il.linkedin.com/jobs/view/integration-engineer-at-nova-ltd-4442614060",
     "https://www.drushim.co.il/job/39176331/bfd978fe/",
     "https://www.drushim.co.il/job/39185736/d9385683/",
     "https://www.drushim.co.il/job/39080571/dd7c2355/",
     "https://www.drushim.co.il/job/39163487/65231a8f/",
+    "https://www.drushim.co.il/job/39179903/70695627/",
+    "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%9E%D7%94%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%98%D7%9B%D7%A0%D7%99-%D7%91%D7%97%D7%99%D7%9C-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8-at-amarel-ltd-4494783609",
     "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
     "https://il.linkedin.com/jobs/view/%D7%9E%D7%91%D7%A7%D7%A8-%D7%AA-%D7%9E%D7%9B%D7%A0%D7%99%D7%A7%D7%94-%D7%91%D7%9E%D7%A7%D7%95%D7%A8-at-rafael-advanced-defense-systems-4493987988",
-    "https://il.linkedin.com/jobs/view/system-engineer-%E2%80%93-hardware-integration-at-yael-korentec-technologies-4493641169",
-    "https://www.drushim.co.il/job/39179903/70695627/",
-    "https://il.linkedin.com/jobs/view/npi-coordinator-at-logica-it-4492695441",
     "https://il.linkedin.com/jobs/view/lead-manufacturing-engineering-technician-at-thermo-fisher-scientific-4493859755",
-    "https://il.linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
-    "https://il.linkedin.com/jobs/view/divisional-pmo-quality-operational-manager-at-amarel-ltd-4495018815",
-    "https://il.linkedin.com/jobs/view/integration-specialist-at-esp710-4492386714",
     "https://il.linkedin.com/jobs/view/support-npi-engineer-at-camtek-4492692115"
   ],
   "unknown_links": [
-    "https://il.linkedin.com/jobs/view/integration-engineer-at-nova-ltd-4442614060",
-    "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9%D7%99%D7%9D-%D7%98%D7%9B%D7%A0%D7%90%D7%99%D7%9D-%D7%9E%D7%94%D7%9E%D7%A2%D7%A8%D7%9A-%D7%94%D7%98%D7%9B%D7%A0%D7%99-%D7%91%D7%97%D7%99%D7%9C-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8-at-amarel-ltd-4494783609",
+    "https://il.linkedin.com/jobs/view/uas-operator-and-instructor-at-xtend-4497659477",
+    "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+    "https://il.linkedin.com/jobs/view/quality-inspector-rds-tp-at-alstom-4494537953",
+    "https://il.linkedin.com/jobs/view/operations-project-manager-at-orbit-communication-systems-4496281545",
+    "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
+    "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-%D7%A9%D7%98%D7%97-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%A8%D7%95%D7%91%D7%95%D7%98%D7%99%D7%A7%D7%94-at-one-robotix-4494270800",
+    "https://il.linkedin.com/jobs/view/system-engineer-%E2%80%93-hardware-integration-at-yael-korentec-technologies-4493641169",
+    "https://il.linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
     "https://il.linkedin.com/jobs/view/ai-systems-implementation-project-coordinator-26086-at-yael-group-4492349847",
-    "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C%D7%99-%D7%90%D7%AA%D7%A8-%D7%9E%D7%A0%D7%94%D7%9C%D7%99-%D7%A9%D7%98%D7%97-at-alumeshet-4494632935"
+    "https://il.linkedin.com/jobs/view/npi-coordinator-at-logica-it-4492695441",
+    "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C%D7%99-%D7%90%D7%AA%D7%A8-%D7%9E%D7%A0%D7%94%D7%9C%D7%99-%D7%A9%D7%98%D7%97-at-alumeshet-4494632935",
+    "https://il.linkedin.com/jobs/view/divisional-pmo-quality-operational-manager-at-amarel-ltd-4495018815"
   ]
 }

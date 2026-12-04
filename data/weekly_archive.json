@@ -1,97 +1,5 @@
 [
   {
-    "link": "https://il.linkedin.com/jobs/view/integration-specialist-at-esp710-4492386714",
-    "title": "Integration Specialist",
-    "company": "ESP710",
-    "snippet": "ESP710\nis a dynamic defense-tech startup developing cutting-edge tactical UAVs, loitering munitions, and airborne systems at the forefront of aerial warfare technology.\nAbout the Role: We are\nlooking for a hands-on\nCore UAV R&D & Systems Integration Engineer\nto join our core R&D team and bring our aerial platforms to life. Working side-by-side with our Mechanical, Software, and Algorithm developers, you will take freshly prototyped mechanical platforms from the CAD/3D-printing stage and transform them into fully functional, combat-ready flying systems—from electronics and avionics build-up, through lab and GNSS-denied field flight testing, to operational delivery and soldier training.\nKey Responsibilities\nPrototype Bring-Up (From Shell to Flying System):\nPartner closely with the Mechanical R&D team to turn newly designed/3D-printed airframes into operational prototypes—performing precision soldering, harnessing, electronics assembly, and payload/sensor integration.\nAvionics & Flight Controller Mastery:\nConfigure, calibrate, and tune flight controllers (\nPX4, ArduPilot, Betaflight/INAV\n), ESCs, GPS/IMU sensors, and RF/video communication links for optimal flight performance.\nLab Validation & Live Field Trials:\nLead end-to-end testing from bench validation to live field flight trials—including complex operational scenarios such as\nGNSS-denied environments\n—and analyze flight logs to drive rapid R&D iterations.\nReal-Time Field Troubleshooting:\nDiagnose and solve multidisciplinary issues (hardware, RF, avionics, power, and mechanical interfaces) on the spot under field conditions.\nOperational Delivery & End-User Training:\nAccompany platforms through final operational acceptance, conducting live demonstrations and direct training for end-users/soldiers in the field.\nQualifications & Requirements\nHands-On UAV / Drone Builder:\nProven practical experience building, integrating, and flying UAVs, FPV/tactical drones, or loitering munitions from scratch (professional or elite military background).\nElectronics & Avionics Skills:\nStrong hands-on capabilities in electronics, fine soldering, wiring/harnessing, power systems, and RF/telemetry data links (UART, CAN, MAVLink, ELRS/analog/digital video).\nAutopilot & Tuning Proficiency:\nHands-on experience setting up, calibrating, and troubleshooting open-source or commercial flight controllers (\nPX4 / ArduPilot / Betaflight\n) and analyzing flight logs.\nField-First R&D Mindset:\nHigh independence, creativity, and ability to improvise, modify hardware/setups on the fly, and solve problems in real-time field environments.\nStrong Advantage:\nBackground in rapid-prototyping defense/aerospace environments, robotics startups, or hands-on tactical drone/FPV development and field operations.",
-    "query": "(\"Aeronautics\" OR \"BlueBird Aero Systems\" OR \"XTEND\" OR \"D-Fend Solutions\" OR \"Percepto\")",
-    "source": "LinkedIn",
-    "location": "ישראל",
-    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEGCZh_pjA90A/company-logo_100_100/company-logo_100_100/0/1733571590166/esp710_logo?e=2147483647&v=beta&t=7Bro2fpY-5pddP3FifGwdgxswtZoj8aRoO7ZcN59jbQ",
-    "date": "2026-11-25",
-    "source_id": "",
-    "is_direct_ats": "",
-    "description": "ESP710\nis a dynamic defense-tech startup developing cutting-edge tactical UAVs, loitering munitions, and airborne systems at the forefront of aerial warfare technology.\nAbout the Role: We are\nlooking for a hands-on\nCore UAV R&D & Systems Integration Engineer\nto join our core R&D team and bring our aerial platforms to life. Working side-by-side with our Mechanical, Software, and Algorithm developers, you will take freshly prototyped mechanical platforms from the CAD/3D-printing stage and transform them into fully functional, combat-ready flying systems—from electronics and avionics build-up, through lab and GNSS-denied field flight testing, to operational delivery and soldier training.\nKey Responsibilities\nPrototype Bring-Up (From Shell to Flying System):\nPartner closely with the Mechanical R&D team to turn newly designed/3D-printed airframes into operational prototypes—performing precision soldering, harnessing, electronics assembly, and payload/sensor integration.\nAvionics & Flight Controller Mastery:\nConfigure, calibrate, and tune flight controllers (\nPX4, ArduPilot, Betaflight/INAV\n), ESCs, GPS/IMU sensors, and RF/video communication links for optimal flight performance.\nLab Validation & Live Field Trials:\nLead end-to-end testing from bench validation to live field flight trials—including complex operational scenarios such as\nGNSS-denied environments\n—and analyze flight logs to drive rapid R&D iterations.\nReal-Time Field Troubleshooting:\nDiagnose and solve multidisciplinary issues (hardware, RF, avionics, power, and mechanical interfaces) on the spot under field conditions.\nOperational Delivery & End-User Training:\nAccompany platforms through final operational acceptance, conducting live demonstrations and direct training for end-users/soldiers in the field.\nQualifications & Requirements\nHands-On UAV / Drone Builder:\nProven practical experience building, integrating, and flying UAVs, FPV/tactical drones, or loitering munitions from scratch (professional or elite military background).\nElectronics & Avionics Skills:\nStrong hands-on capabilities in electronics, fine soldering, wiring/harnessing, power systems, and RF/telemetry data links (UART, CAN, MAVLink, ELRS/analog/digital video).\nAutopilot & Tuning Proficiency:\nHands-on experience setting up, calibrating, and troubleshooting open-source or commercial flight controllers (\nPX4 / ArduPilot / Betaflight\n) and analyzing flight logs.\nField-First R&D Mindset:\nHigh independence, creativity, and ability to improvise, modify hardware/setups on the fly, and solve problems in real-time field environments.\nStrong Advantage:\nBackground in rapid-prototyping defense/aerospace environments, robotics startups, or hands-on tactical drone/FPV development and field operations.",
-    "description_complete": true,
-    "status": "QUALIFIED",
-    "technical_role": true,
-    "match_score": 88,
-    "concrete_matches_count": 5,
-    "reasoning": "התאמה גבוהה לתפקיד אינטגרציית רחפנים ומערכות בלתי מאוישות בשטח.",
-    "sector_key": "drones",
-    "sector": "רחפנים ומערכות בלתי מאוישות",
-    "company_domain_product": "רחפנים טקטיים ואמצעי לחימה אוויריים מתקדמים",
-    "job_summary": "דרוש מהנדס אינטגרציה מעשי לפיתוח, הרכבה, כיול וטיסות ניסוי של רחפנים ומערכות אוויריות טקטיות.",
-    "experience_strengths": "רקע בניהול מבצעי, הבנה מערכתית רחבה, יכולות ידיים טובות והתמודדות עם תנאי שטח מורכבים.",
-    "key_highlights": "ניסיון מעשי בהפעלת מערכות, רקע פיקודי מבצעי, ויכולת למידה מהירה של מערכות אלקטרו-מכניות.",
-    "company_size": "חברת סטארט-אפ",
-    "junior_openness": "פתוח למפתחים ומהנדסים מעשיים עם רקע מעשי רלוונטי.",
-    "work_model": "היברידי / שטח",
-    "company_requirements": "ניסיון מעשי בבניית רחפנים, אלקטרוניקה, כיול בקר טיסה וניסויי שטח.",
-    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-    "requirement_assessments": [
-      {
-        "requirement": "Hands-On UAV / Drone Builder",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "Proven practical experience building, integrating, and flying UAVs, FPV/tactical drones",
-          "source_field": "Qualifications & Requirements"
-        },
-        "profile_evidence": {
-          "quote": "drone/UAV integration and flight operations",
-          "source_field": "Key Competencies & Target Operational Focus"
-        },
-        "assessment": "match",
-        "explanation": "למועמד יש רקע והיכרות עם אינטגרציה של רחפנים והפעלתם בשטח."
-      },
-      {
-        "requirement": "Field-First R&D Mindset",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "High independence, creativity, and ability to improvise, modify hardware/setups on the fly",
-          "source_field": "Qualifications & Requirements"
-        },
-        "profile_evidence": {
-          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "רקע פיקודי קרבי מספק את יכולת האלתור והעבודה בתנאי לחץ בשטח הנדרשת לתפקיד."
-      }
-    ],
-    "evaluation_model": "gemini-flash-lite-latest",
-    "evaluation_source": "gemini",
-    "evaluation_complete": true,
-    "base_match_score": 88,
-    "priority_bonus": 0,
-    "is_target_company": false,
-    "disqualification_reason": "",
-    "target_category": "",
-    "target_tier": 0,
-    "evidence_status": "verified_quotes",
-    "salary_range": "14,000 - 19,000 ₪",
-    "salary_source_type": "sector_benchmark",
-    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-    "salary_source_url": "",
-    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
-    "salary_confidence": "low",
-    "quality_level": "medium",
-    "quality_reasons": [
-      "טבלת עזר פנימית ללא אימות מול סקר מקור",
-      "התאמה למגזר: רחפנים, כטב״ם ומערכות C-UAS"
-    ],
-    "estimate_type": "market_estimate",
-    "compensation_basis": "gross_base",
-    "pay_period": "month",
-    "has_shifts": false,
-    "has_company_car": false,
-    "is_normative_vehicle": false,
-    "has_on_call": false,
-    "p25": 14000,
-    "p50": 16500,
-    "p75": 19000
-  },
-  {
     "link": "https://il.linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
     "title": "Project Manager",
     "company": "Imco Industries Ltd.",
@@ -4156,5 +4064,125 @@
     "p25": 11500,
     "p50": 13250,
     "p75": 15000
+  },
+  {
+    "link": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+    "title": "Engineering Project Manager",
+    "company": "DRS RADA Technologies",
+    "snippet": "DRS RADA, a leading defense high-tech company specializing in radar systems development, is seeking a motivated and skilled Engineering Project Manager to join our Engineering Project Management team.\nResponsibilities:\nLead and coordinate Engineering projects and cross-functional execution activities from planning through completion.\nBuild, maintain, and track detailed project work plans, schedules, milestones, dependencies, resources, and deliverables.\nCoordinate activities across Engineering, R&D, Manufacturing, Quality, Supply Chain, and Business Lines.\nMonitor project progress, identify execution gaps, and proactively manage risks, issues, and critical paths.\nDrive project meetings, execution reviews, action follow-up, and timely closure of open items.\nEnsure alignment between Engineering activities, R&D development plans, production priorities, and business milestones.\nProvide accurate and timely project status, dashboards, and management reporting.\nEscalate significant risks, delays, resource constraints, and cross-functional dependencies.\nWork extensively with the company’s project management systems to maintain project control and execution visibility.\nRequirements:\nBachelor’s degree in Engineering, Industrial Engineering, or another relevant field.\n2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.\nExperience in building and managing Gantt-based work plans, with project management tools.\nStrong cross-functional leadership, assertiveness, and a proactive approach.\nSystemic and process-oriented thinking, with strong planning and analytical capabilities.\nAbility to drive execution and influence stakeholders without direct authority.\nStrong communication, coordination, and follow-up skills.\nAbility to perform under pressure and manage multiple priorities in a dynamic environment.\nExperience with Jira and ERP systems is an advantage.\nExperience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+    "query": "Junior Project Manager UAV",
+    "source": "LinkedIn",
+    "location": "ישראל",
+    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQGN2IltyLnSog/company-logo_100_100/company-logo_100_100/0/1669672953633/drsradatechnologies_logo?e=2147483647&v=beta&t=VzQZZC7GeBS8KlYWd-vRWnxpmj1qsvfXfaWyvjURLGQ",
+    "date": "2026-12-04",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "DRS RADA, a leading defense high-tech company specializing in radar systems development, is seeking a motivated and skilled Engineering Project Manager to join our Engineering Project Management team.\nResponsibilities:\nLead and coordinate Engineering projects and cross-functional execution activities from planning through completion.\nBuild, maintain, and track detailed project work plans, schedules, milestones, dependencies, resources, and deliverables.\nCoordinate activities across Engineering, R&D, Manufacturing, Quality, Supply Chain, and Business Lines.\nMonitor project progress, identify execution gaps, and proactively manage risks, issues, and critical paths.\nDrive project meetings, execution reviews, action follow-up, and timely closure of open items.\nEnsure alignment between Engineering activities, R&D development plans, production priorities, and business milestones.\nProvide accurate and timely project status, dashboards, and management reporting.\nEscalate significant risks, delays, resource constraints, and cross-functional dependencies.\nWork extensively with the company’s project management systems to maintain project control and execution visibility.\nRequirements:\nBachelor’s degree in Engineering, Industrial Engineering, or another relevant field.\n2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.\nExperience in building and managing Gantt-based work plans, with project management tools.\nStrong cross-functional leadership, assertiveness, and a proactive approach.\nSystemic and process-oriented thinking, with strong planning and analytical capabilities.\nAbility to drive execution and influence stakeholders without direct authority.\nStrong communication, coordination, and follow-up skills.\nAbility to perform under pressure and manage multiple priorities in a dynamic environment.\nExperience with Jira and ERP systems is an advantage.\nExperience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "מועמד מתאים לניהול פרויקטים הנדסיים הודות לניסיון מוכח בתיאום טכני ובקרת תהליכים.",
+    "sector_key": "drones",
+    "sector": "ביטחוני וטכנולוגי",
+    "company_domain_product": "מערכות מכ",
+    "job_summary": "הובלה ותיאום של פרויקטים הנדסיים מרובי-תחומים מתכנון ועד סיום, כולל מעקב אחר לו",
+    "experience_strengths": "הנדסאי מכונות מוסמך, רקע פיקודי מבצעי, ניסיון בתיאום טכני ובקרת מערכות.",
+    "key_highlights": "התאמה גבוהה למשרת ניהול פרויקטים הנדסיים בחברה טכנולוגית-ביטחונית.",
+    "company_size": "גדול",
+    "junior_openness": "נדרשים 2-5 שנות ניסיון, מתאים למועמד בעל יכולות מוכחות.",
+    "work_model": "היברידי / פרונטלי",
+    "company_requirements": "תואר ראשון בהנדסה או תחום רלוונטי, 2-5 שנות ניסיון בניהול פרויקטים טכנולוגיים, שליטה בכלי ניהול פרויקטים.",
+    "fit_gaps": "נדרש תואר ראשון אך המועמד הינו הנדסאי מוסמך עם ניסיון מעשי מקביל.",
+    "requirement_assessments": [
+      {
+        "requirement": "2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מביא רקע טכני רב-תחומי וניסיון בתפעול מערכות ובקרת משימות."
+      },
+      {
+        "requirement": "Bachelor’s degree in Engineering, Industrial Engineering, or another relevant field.",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Bachelor’s degree in Engineering, Industrial Engineering, or another relevant field.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "gap",
+        "explanation": "למועמד תעודת הנדסאי מכונות ולא תואר ראשון אקדמי מלא."
+      },
+      {
+        "requirement": "Experience in building and managing Gantt-based work plans, with project management tools.",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Experience in building and managing Gantt-based work plans, with project management tools.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד שליטה במודלים, אוטומציה וכלי ניהול מידע המאפשרים בניית תוכניות עבודה."
+      },
+      {
+        "requirement": "Experience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Experience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מציג מומחיות במערכות אלקטרו-מכניות רב-תחומיות."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "14,000 - 19,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: רחפנים, כטב״ם ומערכות C-UAS"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 14000,
+    "p50": 16500,
+    "p75": 19000
   }
 ]
