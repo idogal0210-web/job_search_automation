@@ -32903,5 +32903,89 @@
         "label": "Junior"
       }
     ]
+  },
+  "https://il.linkedin.com/jobs/view/site-operations-and-maintenance-coordinator-at-jll-4470912976": {
+    "link": "https://il.linkedin.com/jobs/view/site-operations-and-maintenance-coordinator-at-jll-4470912976",
+    "title": ": Site Operations and Maintenance Coordinator",
+    "company": "JLL",
+    "location": "ישראל",
+    "date": "2026-12-07",
+    "source": "LinkedIn",
+    "match_score": 85,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "evaluation_complete": true,
+    "evidence_status": "verified_quotes",
+    "sector_key": "operations",
+    "company_domain_product": "JLL",
+    "company_summary": "",
+    "job_summary": "רכז תפעול ותחזוקת אתרים האחראי על ניהול פעילויות תחזוקה, קבלני מששנה ושוטף האתר.",
+    "company_requirements": "לפחות שנתיים ניסיון בתחזוקה או תפעול, שליטה בתוכנות אופיס, עברית ברמת שפת אם ואנגלית טובה.",
+    "experience_strengths": "ניסיון מעשי בהנדסה, מערכות אלקטרו-מכניות ובקרה.",
+    "reasoning": "התאמה גבוהה לתפקידי תפעול וניהול אתר בזכות רקע טכני והנדסי.",
+    "key_highlights": "תפקיד תפעולי המשלב ניהול ספקים, מעקב אחר מערכות תחזוקה ותיאום טכני.",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_source_url": "",
+    "p25": 11500,
+    "p75": 15000,
+    "logo": "https://media.licdn.com/dms/image/v2/D560BAQGGGDZT12LbJg/company-logo_100_100/B56ZeGwlz9HEAU-/0/1750312575106/jll_logo?e=2147483647&v=beta&t=rV3mz0FK0_wHoKjfV7lfJt7X-4_RUa6WxnEoEvnhZZE",
+    "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQGGGDZT12LbJg/company-logo_100_100/B56ZeGwlz9HEAU-/0/1750312575106/jll_logo?e=2147483647&v=beta&t=rV3mz0FK0_wHoKjfV7lfJt7X-4_RUa6WxnEoEvnhZZE",
+    "snippet": "Job Title: Site Operations and Maintenance Coordinator\nJob Overview:\nThe Site Operations & Maintenance Coordinator is responsible for ensuring the efficient, safe, and uninterrupted operation of site facilities. This hands-on role focuses on coordinating maintenance activities, managing service providers, supporting daily site operations, and maintaining high standards of safety, compliance, and operational excellence.\nKey Responsibilities:\nManage maintenance requests through the CMMS system, including tracking, prioritization, and closure.\nCoordinate preventive and corrective maintenance activities to ensure operational continuity.\nOversee vendors and contractors on-site, ensuring quality performance and compliance with HSE requirements.\nSupport daily site operations, resolve facility-related issues, and escalate technical problems when needed.\nMaintain service records, support audits, conduct safety tours, and promote a strong safety culture.\nRequirements:\nAt least 2 years of experience in facilities, maintenance, operations, or technical coordination.\nExperience in a Facilities Management environment is an advantage.\nFamiliarity with CMMS systems and maintenance coordination.\nStrong organizational and multitasking skills with the ability to work under pressure.\nExcellent communication and problem-solving abilities.\nNative-level Hebrew and good English proficiency.\nProficiency in Microsoft Office (Excel, Word, PowerPoint).",
+    "stable_job_id": "li_4470912976",
+    "content_hash": "ch_4206930430d3",
+    "requirement_assessments": [
+      {
+        "requirement": "At least 2 years of experience in facilities, maintenance, operations, or technical coordination",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "At least 2 years of experience in facilities, maintenance, operations, or technical coordination.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מוצק בתפעול מערכות טכניות והנדסיות."
+      },
+      {
+        "requirement": "Native-level Hebrew and good English proficiency",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Native-level Hebrew and good English proficiency.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Ido Gal",
+          "source_field": "Candidate"
+        },
+        "assessment": "match",
+        "explanation": "המועמד דובר עברית ויכולת התנהלות באנגלית טכנית."
+      },
+      {
+        "requirement": "Proficiency in Microsoft Office",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Proficiency in Microsoft Office (Excel, Word, PowerPoint).",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Excel data modeling",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "שליטה טובה ביישומי אופיס ו-Excel."
+      }
+    ],
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "is_direct_ats": "",
+    "is_field_work": false,
+    "provides_company_car": false,
+    "is_shifts_24_7": false,
+    "is_junior_friendly": false,
+    "curated_tags": []
   }
 }
