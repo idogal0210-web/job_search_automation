@@ -1,24 +1,40 @@
 {
-  "scanned_at": "2026-12-07T17:32:11.552880+00:00",
-  "total_scanned": 39,
-  "inactive_count": 5,
-  "unknown_count": 3,
+  "scanned_at": "2026-12-08T17:14:32.742086+00:00",
+  "total_scanned": 34,
+  "inactive_count": 6,
+  "unknown_count": 1,
   "inactive_jobs": [
+    {
+      "link": "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
+      "title": "מתאם/ת לוגיסטי/ת",
+      "company": "Degel PS",
+      "reason": "דף המשרה הוסר (HTTP 404)",
+      "status_code": 404,
+      "detected_at": "2026-12-08T17:14:21.378611+00:00"
+    },
     {
       "link": "https://il.linkedin.com/jobs/view/operations-project-manager-at-orbit-communication-systems-4496281545",
       "title": "Operations Project Manager",
       "company": "Orbit Communication Systems",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-07T17:32:07.662087+00:00"
+      "detected_at": "2026-12-08T17:14:25.697629+00:00"
     },
     {
-      "link": "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
-      "title": "Trading Analyst - JB-3540",
-      "company": "Megayeset - Recruiting, Head Hunting and HR Consulting מגייסת - השמה ומשאבי אנוש",
+      "link": "https://il.linkedin.com/jobs/view/field-service-engineer-240610-at-experis-israel-4494833219",
+      "title": "Field Service Engineer - 240610",
+      "company": "Experis Israel",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-07T17:32:07.699744+00:00"
+      "detected_at": "2026-12-08T17:14:26.701735+00:00"
+    },
+    {
+      "link": "https://il.linkedin.com/jobs/view/operations-team-member-at-airobotics-4495605876",
+      "title": "Operations Team Member",
+      "company": "Airobotics",
+      "reason": "דף המשרה הוסר (HTTP 404)",
+      "status_code": 404,
+      "detected_at": "2026-12-08T17:14:26.883358+00:00"
     },
     {
       "link": "https://il.linkedin.com/jobs/view/test-validation-engineer-at-irp-systems-4494286046",
@@ -26,66 +42,53 @@
       "company": "IRP Systems",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-07T17:32:08.835793+00:00"
+      "detected_at": "2026-12-08T17:14:27.165282+00:00"
     },
     {
-      "link": "https://www.drushim.co.il/job/39176331/bfd978fe/",
-      "title": "אחראי פיתוח פרוייקטים אנרגיה סולארית- פעילות בינ\"ל",
-      "company": "כלמוביל",
-      "reason": "דף המשרה הוסר (HTTP 410)",
-      "status_code": 410,
-      "detected_at": "2026-12-07T17:32:10.295120+00:00"
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
-      "title": "מתאם/ת לוגיסטי/ת",
-      "company": "Degel PS",
+      "link": "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
+      "title": "Trading Analyst - JB-3540",
+      "company": "Megayeset - Recruiting, Head Hunting and HR Consulting מגייסת - השמה ומשאבי אנוש",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-07T17:32:10.794289+00:00"
+      "detected_at": "2026-12-08T17:14:27.556419+00:00"
     }
   ],
   "verified_links": [
-    "https://www.drushim.co.il/job/39310433/4c244975/",
+    "https://il.linkedin.com/jobs/view/site-operations-and-maintenance-coordinator-at-jll-4470912976",
+    "https://il.linkedin.com/jobs/view/integration-and-testing-engineer-at-elbit-systems-israel-4496480278",
+    "https://il.linkedin.com/jobs/view/field-engineering-and-integration-at-elbit-systems-israel-4496484180",
+    "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
+    "https://www.drushim.co.il/job/39179903/70695627/",
+    "https://il.linkedin.com/jobs/view/fpv-pilot-systems-integration-specialist-at-trieye-4497778871",
+    "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-at-doral-urban-4495474866",
     "https://www.drushim.co.il/job/39311991/378ac9df/",
+    "https://www.drushim.co.il/job/39310433/4c244975/",
     "https://www.drushim.co.il/job/39295670/fcbb7687/",
     "https://www.drushim.co.il/job/39077151/16163bf0/",
     "https://www.drushim.co.il/job/39305569/b1da03c2/",
     "https://www.drushim.co.il/job/39313473/c31761be/",
-    "https://il.linkedin.com/jobs/view/fpv-pilot-systems-integration-specialist-at-trieye-4497778871",
-    "https://il.linkedin.com/jobs/view/site-operations-and-maintenance-coordinator-at-jll-4470912976",
     "https://www.drushim.co.il/job/39288450/64a5ba54/",
     "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
-    "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-at-doral-urban-4495474866",
+    "https://il.linkedin.com/jobs/view/uas-operator-and-instructor-at-xtend-4497659477",
     "https://www.drushim.co.il/job/39276195/485bf01b/",
     "https://www.drushim.co.il/job/39171809/dc77bd22/",
     "https://www.drushim.co.il/job/39263180/183bb74f/",
     "https://www.drushim.co.il/job/39198675/40b934b1/",
-    "https://il.linkedin.com/jobs/view/field-service-rep-ii-at-solar-turbines-4496782214",
     "https://il.linkedin.com/jobs/view/maintenance-associate-at-pi-cardia-4496271616",
-    "https://il.linkedin.com/jobs/view/operations-project-manager-at-orbit-communication-systems-4496281545",
-    "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
-    "https://il.linkedin.com/jobs/view/quality-inspector-rds-tp-at-alstom-4494537953",
-    "https://www.drushim.co.il/job/39246650/8d946b00/",
     "https://www.drushim.co.il/job/39200442/d2c0b9b7/",
+    "https://il.linkedin.com/jobs/view/operations-project-manager-at-orbit-communication-systems-4496281545",
+    "https://www.drushim.co.il/job/39246650/8d946b00/",
     "https://www.drushim.co.il/job/39233521/3b14a36d/",
+    "https://il.linkedin.com/jobs/view/field-service-rep-ii-at-solar-turbines-4496782214",
+    "https://il.linkedin.com/jobs/view/field-service-engineer-240610-at-experis-israel-4494833219",
+    "https://il.linkedin.com/jobs/view/operations-team-member-at-airobotics-4495605876",
     "https://il.linkedin.com/jobs/view/test-validation-engineer-at-irp-systems-4494286046",
-    "https://www.drushim.co.il/job/39232058/b212f7e1/",
     "https://www.drushim.co.il/job/39245928/6005ac3a/",
     "https://www.drushim.co.il/job/39249291/8bdb99b8/",
-    "https://il.linkedin.com/jobs/view/%D7%98%D7%9B%D7%A0%D7%90%D7%99-%D7%AA-%D7%A9%D7%98%D7%97-%D7%91%D7%AA%D7%97%D7%95%D7%9D-%D7%94%D7%A8%D7%95%D7%91%D7%95%D7%98%D7%99%D7%A7%D7%94-at-one-robotix-4494270800",
-    "https://il.linkedin.com/jobs/view/integration-engineer-at-nova-ltd-4442614060",
-    "https://www.drushim.co.il/job/39176331/bfd978fe/",
-    "https://www.drushim.co.il/job/39185736/d9385683/",
-    "https://www.drushim.co.il/job/39080571/dd7c2355/",
-    "https://www.drushim.co.il/job/39163487/65231a8f/",
-    "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
-    "https://www.drushim.co.il/job/39179903/70695627/",
-    "https://il.linkedin.com/jobs/view/junior-battery-data-analytics-algorithm-engineer-at-solaredge-technologies-4495503022"
+    "https://il.linkedin.com/jobs/view/trading-analyst-jb-3540-at-megayeset-recruiting-head-hunting-and-hr-consulting-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%AA-%D7%94%D7%A9%D7%9E%D7%94-%D7%95%D7%9E%D7%A9%D7%90%D7%91%D7%99-%D7%90%D7%A0%D7%95%D7%A9-4496073846",
+    "https://www.drushim.co.il/job/39232058/b212f7e1/"
   ],
   "unknown_links": [
-    "https://il.linkedin.com/jobs/view/uas-operator-and-instructor-at-xtend-4497659477",
-    "https://il.linkedin.com/jobs/view/field-service-engineer-240610-at-experis-israel-4494833219",
-    "https://il.linkedin.com/jobs/view/operations-team-member-at-airobotics-4495605876"
+    "https://il.linkedin.com/jobs/view/quality-inspector-rds-tp-at-alstom-4494537953"
   ]
 }

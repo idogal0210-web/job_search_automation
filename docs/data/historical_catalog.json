@@ -32987,5 +32987,185 @@
     "is_shifts_24_7": false,
     "is_junior_friendly": false,
     "curated_tags": []
+  },
+  "https://il.linkedin.com/jobs/view/integration-and-testing-engineer-at-elbit-systems-israel-4496480278": {
+    "link": "https://il.linkedin.com/jobs/view/integration-and-testing-engineer-at-elbit-systems-israel-4496480278",
+    "title": "Integration and Testing Engineer",
+    "company": "Elbit Systems Israel",
+    "location": "רמת השרון",
+    "date": "2026-12-08",
+    "source": "LinkedIn",
+    "match_score": 93,
+    "base_match_score": 88,
+    "priority_bonus": 5,
+    "evaluation_complete": true,
+    "evidence_status": "verified_quotes",
+    "sector_key": "operations",
+    "company_domain_product": "מערכות ביטחוניות וטכנולוגיות יבשתיות",
+    "company_summary": "",
+    "job_summary": "דרוש הנדסאי / טכנאי אינטגרציה ובדיקות לתמיכה בפעילויות אינטגרציית מעבדה, ניסויי מערכת ובדיקות שטח בארץ ובחו\"ל.",
+    "company_requirements": "דיפלומת הנדסאי/טכנאי מכונות/חשמל/אלקטרוניקה (יתרון), שירות צבאי מלא, ניסיון בתחזוקה/אינטגרציה/איתור תקלות ונכונות לעבודת שטח.",
+    "experience_strengths": "דיפלומה כהנדסאי מכונות, רקע צבאי פיקודי/טכני בשטח, ניסיון במערכות אלקטרו-מכאניות ואיתור תקלות.",
+    "reasoning": "התאמה מצוינת כהנדסאי מכונות בעל רקע צבאי לאינטגרציה, בדיקות מעבדה וניסויי שטח.",
+    "key_highlights": "התפקיד פתוח ומיועד להנדסאים, משלב עבודת מעבדה ושטח, כולל נסיעות וניסויים.",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_source_url": "",
+    "p25": 11500,
+    "p75": 15000,
+    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
+    "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
+    "snippet": "The Land and Division is seeking an Integration Technician / Practical Engineer to support laboratory integration activities and system trials in Israel and abroad.\nResponsibilities\nPerform system integration activities in company laboratories and at customer sites in Israel and internationally.\nSupport and participate in system testing and field trials.\nProvide technical support during system integration, troubleshooting, and validation activities.\nWork closely with multidisciplinary engineering teams to ensure successful system deployment and operation.\nThe role includes travel and occasional overnight stays during trials and testing activities in Israel and abroad.\nRequirements\nPractical Engineer / Technician diploma in Electronics, Electrical Engineering, or Mechanical Engineering – preferred.\nFull military service with relevance to the position requirements.\nExperience in maintenance, troubleshooting, repair, or integration of complex systems, either in military or civilian environments.\nHands-on technical capabilities and willingness to work in field environments.\nAbility to work independently and as part of a team.\n*This position is open to all qualified candidates.\n**Only suitable applicants will be contacted.\n#Ramat HaSharon",
+    "stable_job_id": "li_4496480278",
+    "content_hash": "ch_db0c892efdd9",
+    "requirement_assessments": [
+      {
+        "requirement": "דיפלומת הנדסאי מכונות / חשמל / אלקטרוניקה",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "Practical Engineer / Technician diploma in Electronics, Electrical Engineering, or Mechanical Engineering – preferred.",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד דיפלומת הנדסאי מכונות רשמית הפוגעת בדיוק בדרישת היתרון של המשרה."
+      },
+      {
+        "requirement": "שירות צבאי מלא עם זיקה לדרישות התפקיד",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Full military service with relevance to the position requirements.",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Military: Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance (סיירת נח\"ל).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד שירות צבאי מלא כמפקד צוות בסיירת נח\"ל / הנדסה קרבית עם ניסיון מבצעי וטכני בשטח."
+      },
+      {
+        "requirement": "יכולות טכניות מעשיות ונכונות לעבודת שטח וניסויים",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Hands-on technical capabilities and willingness to work in field environments.",
+          "source_field": "Requirements"
+        },
+        "profile_evidence": {
+          "quote": "Field, Integration & Hands-on: Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון מעשי רב בעבודת שטח, איתור תקלות ומערכות אלקטרו-מכאניות."
+      }
+    ],
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "is_direct_ats": "",
+    "is_field_work": true,
+    "provides_company_car": false,
+    "is_shifts_24_7": false,
+    "is_junior_friendly": false,
+    "curated_tags": [
+      {
+        "type": "tag-field",
+        "icon": "ph-bold ph-wrench",
+        "label": "עבודת שטח"
+      }
+    ]
+  },
+  "https://il.linkedin.com/jobs/view/field-engineering-and-integration-at-elbit-systems-israel-4496484180": {
+    "link": "https://il.linkedin.com/jobs/view/field-engineering-and-integration-at-elbit-systems-israel-4496484180",
+    "title": "Field Engineering and Integration",
+    "company": "Elbit Systems Israel",
+    "location": "יוקנעם",
+    "date": "2026-12-08",
+    "source": "LinkedIn",
+    "match_score": 90,
+    "base_match_score": 85,
+    "priority_bonus": 5,
+    "evaluation_complete": true,
+    "evidence_status": "verified_quotes",
+    "sector_key": "other",
+    "company_domain_product": "מערכות הגנה וטכנולוגיה צבאית",
+    "company_summary": "",
+    "job_summary": "הנדסת שדה ואינטגרציה, ליווי ותמיכת מערכות אצל לקוחות, עבודה עם אבי טיפוס וניסויים.",
+    "company_requirements": "הנדסאי/מהנדס אלקטרוניקה/חשמל/מכונות, אנגלית טובה, נכונות לנסיעות.",
+    "experience_strengths": "הנדסאי מכונות מוסמך, רקע פיקודי מבצעי, יכולת למידה מהירה וראייה מערכתית.",
+    "reasoning": "התאמה טובה מאוד לתפקיד הנדסת שדה ואינטגרציה המבוסס על רקע הנדסאי מכונות.",
+    "key_highlights": "הנדסאי מכונות מדופלם, ניסיון מעשי, יכולת עבודה תחת לחץ.",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_source_url": "",
+    "p25": 11500,
+    "p75": 15000,
+    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
+    "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
+    "snippet": "לאתר החברה באלביט יוקנעם, דרוש.ה הנדסאי.ת או מהנדס.ת אלקטרוניקה\nמכונות לתפקיד בתחום הנדסת שדה ואינטגרציה\nבמסגרת התפקיד:\nהשתלבות בצוות פיתוח ומעבר להובלה וביצוע ליווי ותמיכת המערכת אצל הלקוחות בהיבטי הנדסת המשך והטמעת אחזקה\nהתפקיד כרוך בפעילות הנדסית כתמיכה וליווי פיתוח, אינטגרציה וניסויים במערכות אבי טיפוס באתר החברה ביוקנעם ובשטחי ניסויים בארץ ובחו\"ל ותמיכה וליווי הלקוחות בהתאם\nפעילות הנדסת השדה מתבצעת במתקני החברה (יוקנעם, רמה\"ש ושטחי הניסויים בדרום הארץ) ובאתרי הלקוח בארץ ובעולם\nדרישות:\nהנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם\nניסיון בטיפול במערכת בק\"ש (בקרת אש) או מערכות דומות- יתרון\nהכרות עם ציוד רק\"מ של צה\"ל (תותחים, טנקים ו/או ציוד דומה)- יתרון\nשליטה טובה באנגלית – דיבור, קריאה, כתיבה\nיכולת עבודה בצוות, ויחסי אנוש טובים\nעבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך\nיכולת למידה מהירה\nראייה מערכתית רחבה\n*הפניה מיועדת לנשים וגברים כאחד\n**רק פניות מתאימות יענו\n#Yokneam Illit",
+    "stable_job_id": "li_4496484180",
+    "content_hash": "ch_f02569865a47",
+    "requirement_assessments": [
+      {
+        "requirement": "הנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "הנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד הוא הנדסאי מכונות מדופלם מטעם רופין."
+      },
+      {
+        "requirement": "שליטה טובה באנגלית – דיבור, קריאה, כתיבה",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "שליטה טובה באנגלית – דיבור, קריאה, כתיבה",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע טכנולוגי מתקדם המעיד על שליטה באנגלית טכנית."
+      },
+      {
+        "requirement": "עבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "עבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance (סיירת נח\"ל).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "ניסיון קרבי מבטיח הסתגלות מצוינת לעבודה בשטח ותנאי לחץ."
+      }
+    ],
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "is_direct_ats": "",
+    "is_field_work": true,
+    "provides_company_car": false,
+    "is_shifts_24_7": false,
+    "is_junior_friendly": false,
+    "curated_tags": [
+      {
+        "type": "tag-field",
+        "icon": "ph-bold ph-wrench",
+        "label": "עבודת שטח"
+      }
+    ]
   }
 }
