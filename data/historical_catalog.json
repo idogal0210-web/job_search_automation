@@ -32198,5 +32198,125 @@
     "p25": 11500,
     "p50": 13250,
     "p75": 15000
+  },
+  "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500": {
+    "link": "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500",
+    "title": "NOC Shift Lead - Data Center",
+    "company": "Octally Integration",
+    "snippet": "מחפשים מישהו שיוביל משמרת בחדר הבקרה של חוות שרתים. משמרות בוקר בלבד.\nעל התפקיד:\nהובלת משמרת של בקרי NOC וחפיפת בקרים חדשים\nניטור מערכות התשתית של החווה: חשמל, גנרטורים, שנאים וקירור\nזיהוי תקלות, טיפול ראשוני ודיווח לפי נהלים\nהתקנה ותחזוקה של שרתים וציוד תקשורת, כולל סיבים, כבילה והחלפת רכיבי חומרה\nסידור משמרות ואחריות על בלת\"מים\nמה את.ה מביא.ה איתך?\nידע טכנולוגי, אחריות ויכולת הובלה\nאנגלית ברמה טובה\nניידות והגעה עצמאית לשוהם\nזמינות למשמרות בוקר בימים א-ה, 07:00–16:00\nחפיפה בחוות שרתים בבית יהושע (עד אפריל 2027)\nיתרון:\nניסיון ב-NOC, בחדר בקרה או ב-Data Center, רקע בחשמל או במערכות אלקטרומכניות, וניסיון בסידור משמרות.\nמה אנחנו מציעים:\nשכר 55 שקל לשעה\nתפקיד עם אחריות ניהולית\nחשיפה לתשתיות של חוות שרתים בעולם ה-AI\nתנסו, מקסימום תצליחו!",
+    "query": "SCADA Control Room Operator",
+    "source": "LinkedIn",
+    "location": "שוהם (חפיפה בבית יהושע עד אפריל 2027)",
+    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQG8v90vqzvZrQ/company-logo_100_100/company-logo_100_100/0/1707033975909/octallyintegration_ltd_logo?e=2147483647&v=beta&t=u-EO8u3FdIxvWYVcN1w6psIf8u6E6t7xKiH03keQzW8",
+    "date": "2026-12-09",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "מחפשים מישהו שיוביל משמרת בחדר הבקרה של חוות שרתים. משמרות בוקר בלבד.\nעל התפקיד:\nהובלת משמרת של בקרי NOC וחפיפת בקרים חדשים\nניטור מערכות התשתית של החווה: חשמל, גנרטורים, שנאים וקירור\nזיהוי תקלות, טיפול ראשוני ודיווח לפי נהלים\nהתקנה ותחזוקה של שרתים וציוד תקשורת, כולל סיבים, כבילה והחלפת רכיבי חומרה\nסידור משמרות ואחריות על בלת\"מים\nמה את.ה מביא.ה איתך?\nידע טכנולוגי, אחריות ויכולת הובלה\nאנגלית ברמה טובה\nניידות והגעה עצמאית לשוהם\nזמינות למשמרות בוקר בימים א-ה, 07:00–16:00\nחפיפה בחוות שרתים בבית יהושע (עד אפריל 2027)\nיתרון:\nניסיון ב-NOC, בחדר בקרה או ב-Data Center, רקע בחשמל או במערכות אלקטרומכניות, וניסיון בסידור משמרות.\nמה אנחנו מציעים:\nשכר 55 שקל לשעה\nתפקיד עם אחריות ניהולית\nחשיפה לתשתיות של חוות שרתים בעולם ה-AI\nתנסו, מקסימום תצליחו!",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "התאמה גבוהה לתפקיד ניהול משמרת ובקרה טכנית בחוות שרתים.",
+    "sector_key": "operations",
+    "sector": "Data Centers and Infrastructure Operations",
+    "company_domain_product": "חוות שרתים ותשתיות טכנולוגיות",
+    "job_summary": "הובלת משמרת בחדר בקרה של חוות שרתים, ניטור מערכות חשמל ותשתית, טיפול בתקלות ואחריות על ציוד תקשורת וחומרה.",
+    "experience_strengths": "ניסיון בחדרי בקרה 24/7, רקע במערכות אלקטרומכניות וחשמל, והובלת צוותים ממסגרת צבאית וטכנית.",
+    "key_highlights": "הובלת משמרת, ניטור מערכות חשמל וקירור, טיפול בתקלות והתקנת ציוד חומרה.",
+    "company_size": "unknown",
+    "junior_openness": "מתאים למועמדים בעלי רקע טכנולוגי ויכולת הובלה.",
+    "work_model": "משמרות בוקר בלבד (א-ה, 07:00-16:00)",
+    "company_requirements": "ידע טכנולוגי, אנגלית טובה, ניידות והגעה לשוהם, זמינות למשמרות בוקר.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "ידע טכנולוגי, אחריות ויכולת הובלה",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "ידע טכנולוגי, אחריות ויכולת הובלה",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע הנדסי ויכולות הובלה פיקודיות וטכניות."
+      },
+      {
+        "requirement": "ניידות והגעה עצמאית לשוהם",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "ניידות והגעה עצמאית לשוהם",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש רישיון נהיגה ויכולת ניידות."
+      },
+      {
+        "requirement": "רקע בחשמל או במערכות אלקטרומכניות",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "רקע בחשמל או במערכות אלקטרומכניות",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד הוא הנדסאי מכונות מוסמך עם רקע במערכות אלקטרומכניות ואנרגיה."
+      },
+      {
+        "requirement": "זמינות למשמרות בוקר בימים א-ה",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "זמינות למשמרות בוקר בימים א-ה, 07:00–16:00",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "24/7 mission-critical control room operations",
+          "source_field": "Key Competencies"
+        },
+        "assessment": "match",
+        "explanation": "המועמד גמיש תפעולית ובעל ניסיון בעבודה בחדרי בקרה ובמשמרות."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "16,000 - 21,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • כולל משמרות 24/7",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות).",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות)"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": true,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 16000,
+    "p50": 18500,
+    "p75": 21000
   }
 }

@@ -1,9 +1,113 @@
 {
   "schema_version": "2.0.0",
-  "build_id": "20261208171418",
-  "generated_at": "2026-12-08T17:14:18.529847",
-  "total_jobs": 34,
+  "build_id": "20261209193023",
+  "generated_at": "2026-12-09T19:30:23.552143",
+  "total_jobs": 27,
   "jobs": [
+    {
+      "link": "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500",
+      "title": "NOC Shift Lead - Data Center",
+      "company": "Octally Integration",
+      "location": "שוהם (חפיפה בבית יהושע עד אפריל 2027)",
+      "date": "2026-12-09",
+      "source": "LinkedIn",
+      "match_score": 85,
+      "base_match_score": 85,
+      "priority_bonus": 0,
+      "evaluation_complete": true,
+      "evidence_status": "verified_quotes",
+      "sector_key": "operations",
+      "company_domain_product": "חוות שרתים ותשתיות טכנולוגיות",
+      "company_summary": "",
+      "job_summary": "הובלת משמרת בחדר בקרה של חוות שרתים, ניטור מערכות חשמל ותשתית, טיפול בתקלות ואחריות על ציוד תקשורת וחומרה.",
+      "company_requirements": "ידע טכנולוגי, אנגלית טובה, ניידות והגעה לשוהם, זמינות למשמרות בוקר.",
+      "experience_strengths": "ניסיון בחדרי בקרה 24/7, רקע במערכות אלקטרומכניות וחשמל, והובלת צוותים ממסגרת צבאית וטכנית.",
+      "reasoning": "התאמה גבוהה לתפקיד ניהול משמרת ובקרה טכנית בחוות שרתים.",
+      "key_highlights": "הובלת משמרת, ניטור מערכות חשמל וקירור, טיפול בתקלות והתקנת ציוד חומרה.",
+      "salary_range": "16,000 - 21,000 ₪",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • כולל משמרות 24/7",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות).",
+      "salary_source_url": "",
+      "p25": 16000,
+      "p75": 21000,
+      "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQG8v90vqzvZrQ/company-logo_100_100/company-logo_100_100/0/1707033975909/octallyintegration_ltd_logo?e=2147483647&v=beta&t=u-EO8u3FdIxvWYVcN1w6psIf8u6E6t7xKiH03keQzW8",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQG8v90vqzvZrQ/company-logo_100_100/company-logo_100_100/0/1707033975909/octallyintegration_ltd_logo?e=2147483647&v=beta&t=u-EO8u3FdIxvWYVcN1w6psIf8u6E6t7xKiH03keQzW8",
+      "snippet": "מחפשים מישהו שיוביל משמרת בחדר הבקרה של חוות שרתים. משמרות בוקר בלבד.\nעל התפקיד:\nהובלת משמרת של בקרי NOC וחפיפת בקרים חדשים\nניטור מערכות התשתית של החווה: חשמל, גנרטורים, שנאים וקירור\nזיהוי תקלות, טיפול ראשוני ודיווח לפי נהלים\nהתקנה ותחזוקה של שרתים וציוד תקשורת, כולל סיבים, כבילה והחלפת רכיבי חומרה\nסידור משמרות ואחריות על בלת\"מים\nמה את.ה מביא.ה איתך?\nידע טכנולוגי, אחריות ויכולת הובלה\nאנגלית ברמה טובה\nניידות והגעה עצמאית לשוהם\nזמינות למשמרות בוקר בימים א-ה, 07:00–16:00\nחפיפה בחוות שרתים בבית יהושע (עד אפריל 2027)\nיתרון:\nניסיון ב-NOC, בחדר בקרה או ב-Data Center, רקע בחשמל או במערכות אלקטרומכניות, וניסיון בסידור משמרות.\nמה אנחנו מציעים:\nשכר 55 שקל לשעה\nתפקיד עם אחריות ניהולית\nחשיפה לתשתיות של חוות שרתים בעולם ה-AI\nתנסו, מקסימום תצליחו!",
+      "stable_job_id": "li_4497979500",
+      "content_hash": "ch_adddffdc7364",
+      "requirement_assessments": [
+        {
+          "requirement": "ידע טכנולוגי, אחריות ויכולת הובלה",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "ידע טכנולוגי, אחריות ויכולת הובלה",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
+            "source_field": "Core Profile"
+          },
+          "assessment": "match",
+          "explanation": "למועמד רקע הנדסי ויכולות הובלה פיקודיות וטכניות."
+        },
+        {
+          "requirement": "ניידות והגעה עצמאית לשוהם",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "ניידות והגעה עצמאית לשוהם",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף)",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "למועמד יש רישיון נהיגה ויכולת ניידות."
+        },
+        {
+          "requirement": "רקע בחשמל או במערכות אלקטרומכניות",
+          "importance": "preferred",
+          "ad_evidence": {
+            "quote": "רקע בחשמל או במערכות אלקטרומכניות",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "המועמד הוא הנדסאי מכונות מוסמך עם רקע במערכות אלקטרומכניות ואנרגיה."
+        },
+        {
+          "requirement": "זמינות למשמרות בוקר בימים א-ה",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "זמינות למשמרות בוקר בימים א-ה, 07:00–16:00",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "24/7 mission-critical control room operations",
+            "source_field": "Key Competencies"
+          },
+          "assessment": "match",
+          "explanation": "המועמד גמיש תפעולית ובעל ניסיון בעבודה בחדרי בקרה ובמשמרות."
+        }
+      ],
+      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": true,
+      "is_junior_friendly": false,
+      "curated_tags": [
+        {
+          "type": "tag-shifts",
+          "icon": "ph-bold ph-clock-countdown",
+          "label": "משמרות 24/7"
+        }
+      ]
+    },
     {
       "link": "https://il.linkedin.com/jobs/view/integration-and-testing-engineer-at-elbit-systems-israel-4496480278",
       "title": "Integration and Testing Engineer",
@@ -2285,642 +2389,6 @@
       "is_shifts_24_7": false,
       "is_junior_friendly": false,
       "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39200442/d2c0b9b7/",
-      "title": "מכונאי/ת ציוד סובב לתחנת כח",
-      "company": "opc-energy",
-      "location": "חדרה",
-      "date": "2026-11-30",
-      "source": "Drushim",
-      "match_score": 95,
-      "base_match_score": 85,
-      "priority_bonus": 10,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "energy",
-      "company_domain_product": "ייצור חשמל ואנרגיה",
-      "company_summary": "",
-      "job_summary": "ביצוע אחזקה מונעת, חזויה ותיקון תקלות שבר בציוד סובב בתחנת כוח, כולל ליווי קבלנים ועבודה מול סאפ.",
-      "company_requirements": "ניסיון מעשי בציוד סובב בתחנות כוח או מפעלים, ידע בהחלפת מיסבים ואטמים מכאניים, עברית ברמה גבוהה.",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע בהנדסאי אנרגיה ירוקה וגז טבעי ותפעול מערכות אלקטרו-מכניות.",
-      "reasoning": "התאמה גבוהה לתפקיד מכונאי ציוד סובב באנרגיה בזכות השכלת הנדסאי מכונות וניסיון טכני.",
-      "key_highlights": "הנדסאי מכונות מוסמך, רקע באחזקת מערכות מכניות, היכרות עם SAP ועבודה במגזר האנרגיה.",
-      "salary_range": "12,500 - 16,500 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: אחזקת תחנות כוח וציוד סובב.",
-      "salary_source_url": "",
-      "p25": 12500,
-      "p75": 16500,
-      "logo": "",
-      "company_logo_url": "",
-      "snippet": "o\nמכונאי/ת ציוד סובב לתחנת כח\nopc-energy\nחדרה\n1-2 שנים\nמשרה מלאה\n25/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nחברת או.פי.סי אנרגיה, חברה ציבורית מובילה בתחום ייצור החשמל, מחפשת מכונאי/ת ציוד סובב לתחנת הכוח.\nהתפקיד כולל:\nביצוע אחזקה מונעת, שבר וחזויה בתחום המכאני לכלל הציוד סובב בתחנת הכוח, על מנת להבטיח זמינות ואמינות של הציוד תוך מזעור זמני השבתה.\nתחומי אחריות:\nביצוע תוכניות אחזקה מונעת - הוצאה לפועל של טיפולים תקופתיים יזומים לכלל הציוד המכני בהתאם להנחיות היצרן ותוכנית העבודה של התחנה.\nאחזקה חזויה - ביצוע בדיקות ומעקב אחר מדדים (כגון בדיקת רעידות, טמפרטורה ורעש) לאיתור מוקדם של כשלים בציוד סובב.\nביצוע משימות כלליות ומשימות בתחום האחזקה המכאנית בהתאם לדרישה ממנהל האחזקה.\nתיקון תקלות שבר בציוד סובב בהתאם לנדרש (כגון החלפת אטם מכאני במשאבה, החלפת מיסבים במנוע, החלפת אטמים באוגנים, החלפת מלכודות קיטור, החלפת שסתומים וכו').\nליווי קבלנים ונותני שירות בתחנה בתחום המכאני – פיקוח על הקבלן בזמן העבודה ובדיקת טיב העבודה.\nתיעוד - תיעוד עבודות מחזוריות שבוצעו ע\"ב רשימת תיוג הנמצאת בסאפ ותיעוד עבודות יזומות/שבר המצריכות תיעוד (בתיאום מול מנהל אחזקה).\nדרישות התפקיד\nניסיון מעשי מוכח בתחום ציוד סובב בתחנות כוח או מפעלים תעשייתיים - חובה.\nידע מעשי בהחלפות מיסבים, אטמים מכאניים וחבלי אטימה - חובה.\nעברית ברמה גבוהה - חובה.\nיכולות טכניות גבוהות, עצמאות, חשיבה יצירתית לפתרון תקלות ויחסי אנוש מעולים - חובה.\nידע מעשי בשיוור, עבודה עם צנרת tubing וריתוך - יתרון.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nתעשיה / ייצור\nתיירות/ תעופה\nתחומים\nמכונאי/ת תעופה\nמכונאי/ת ימאות\nמכונאי/ת\nרתכים / מסגרים\nתחזוקה",
-      "stable_job_id": "drushim_39200442",
-      "content_hash": "ch_a8e4469bbd3b",
-      "requirement_assessments": [
-        {
-          "requirement": "ניסיון מעשי מוכח בתחום ציוד סובב בתחנות כוח או מפעלים תעשייתיים - חובה.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון מעשי מוכח בתחום ציוד סובב בתחנות כוח או מפעלים תעשייתיים - חובה.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המועמד הינו הנדסאי מכונות מוסמך המתאים לעבודה עם מערכות מכניות ואנרגיה."
-        },
-        {
-          "requirement": "ידע מעשי בהחלפות מיסבים, אטמים מכאניים וחבלי אטימה - חובה.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ידע מעשי בהחלפות מיסבים, אטמים מכאניים וחבלי אטימה - חובה.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "הכשרת הנדסאי מכונות מעניקה את הבסיס המקצועי הנדרש לאחזקת רכיבים מכניים."
-        },
-        {
-          "requirement": "עברית ברמה גבוהה - חובה.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "עברית ברמה גבוהה - חובה.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Ido Gal (עידו גל)",
-            "source_field": "Candidate"
-          },
-          "assessment": "match",
-          "explanation": "המועמד דובר עברית שפת אם."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39246650/8d946b00/",
-      "title": "אינטגרטור מערכות אלקטרו - מכניות",
-      "company": "Bluebird Aero Systems",
-      "location": "פארק תעשיות עמק חפר",
-      "date": "2026-11-30",
-      "source": "Drushim",
-      "match_score": 90,
-      "base_match_score": 85,
-      "priority_bonus": 5,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "drones",
-      "company_domain_product": "פיתוח וייצור מערכות כלי טיס בלתי מאוישים",
-      "company_summary": "",
-      "job_summary": "אינטגרטור/ית מערכות אלקטרו-מכניות לביצוע הרכבה, אינטגרציה, בדיקות פונקציונליות ואיתור תקלות במערכות מורכבות.",
-      "company_requirements": "הנדסאי/ת או טכנאי/ת מכונות, אלקטרוניקה, מכטרוניקה או תחום רלוונטי, ניסיון של 3 שנים לפחות באינטגרציה והרכבת מערכות אלקטרו-מכניות, קריאת שרטוטים, ניסיון באיתור תקלות.",
-      "experience_strengths": "הנדסאי מכונות מוסמך, שליטה במערכות אלקטרו-מכניות, רקע פיקודי וטכני חזק.",
-      "reasoning": "המוועמד הנדסאי מכונות עם רקע מוצק באינטגרציה והרכבת מערכות אלקטרו-מכניות המתאים לדרישות התפקיד בחברה בטחונית.",
-      "key_highlights": "ניסיון מעשי בעבודה עם מערכות אלקטרו-מכניות, הבנה טכנית גבוהה ויכולת למידה מהירה.",
-      "salary_range": "14,000 - 19,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
-      "salary_source_url": "",
-      "p25": 14000,
-      "p75": 19000,
-      "logo": "https://webapi.drushim.co.il/logos/4213994/page/639310443087490476.png",
-      "company_logo_url": "https://webapi.drushim.co.il/logos/4213994/page/639310443087490476.png",
-      "snippet": "אינטגרטור מערכות אלקטרו - מכניות\nBluebird Aero Systems\nפארק תעשיות עמק חפר\n3-4 שנים\nמשרה מלאה\nלפני 7 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nרוצה לקחת חלק בפיתוח וייצור של מערכות טכנולוגיות מתקדמות שנמצאות בחזית החדשנות?\nBlueBird Aero Systems, חברה מובילה בפיתוח וייצור מערכות כלי טיס בלתי מאוישים, מחפשת לצרף אינטגרטור/ית מערכות אלקטרו-מכניות לצוות מקצועי ואיכותי. בתפקיד תעבוד/י על שילוב והרכבה של מערכות מורכבות, החל משלב המכלולים ועד למסירת מוצר מוגמר, תוך עבודה עם טכנולוגיות מתקדמות, ממשקים מגוונים והשפעה ישירה על איכות וביצועי המערכת.\nאם את/ה נהנה/ית מעבודה טכנית מאתגרת, אוהב/ת לפתור בעיות ורוצה להיות חלק ממוצר מבצעי מתקדם – מקומך איתנו.\nתיאור התפקיד:• הרכבה ואינטגרציה של מערכות אלקטרו-מכניות מורכבות\n• הרכבת מכלולים מכניים וזיווד אלקטרוני משלב קבלת קיט החלקים ועד למסירת מוצר מוגמר\n• ביצוע התקנות מכניות וחשמליות בהתאם לשרטוטים ולהוראות עבודה\n• ביצוע בדיקות פונקציונליות, איתור תקלות ופתרונן ברמת המערכת\n• עבודה מול שרטוטים מכניים, חשמליים וBOM\n• עבודה עם כלי מדידה, ציוד בדיקה וכלי עבודה ייעודיים\n• תיעוד תהליכי העבודה, דיווח על חריגות\n• עבודה שוטפת מול מחלקות, איכות, תפ\"י, מחסן וייצור לקידום תהליכי האינטגרציה\n• עמידה ביעדי איכות, בטיחות ולוחות זמנים\n• עבודה בסביבה טכנולוגית מתקדמת תוך הקפדה על נהלי איכות ונהלי עבודה\nדרישות התפקיד\nדרישות התפקיד:\n• הנדסאי/ת או טכנאי/ת מכונות, אלקטרוניקה, מכטרוניקה או תחום רלוונטי\n• לפחות 3 שנות ניסיון באינטגרציה והרכבת מערכות אלקטרו-מכניות\n• ניסיון בקריאת שרטוטים מכניים וחשמליים\n• ניסיון זיווד והרכבת מכלולים\n• ניסיון באיתור תקלות (Troubleshooting) ברמת מערכת – יתרון משמעותי\n• ניסיון בעבודה עם ציוד מדידה ומכשירי בדיקה\n• אנגלית טכנית ברמה טובה\n• שליטה ביישומי Office\n• ניסיון בעבודה בחברות ביטחוניות או הייטק – יתרון\n• יכולת עבודה עצמאית ובצוות, אחריות אישית, סדר ודיוק, אוריינטציה טכנית גבוהה ויכולת למידה מהירה.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nתעשיה / ייצור\nתחומים\nחשמל ואלקטרוניקה\nטכנאי/ת - תעשייה וייצור\nמרכיב/ה מכאני/ת",
-      "stable_job_id": "drushim_39246650",
-      "content_hash": "ch_d52ef4435746",
-      "requirement_assessments": [
-        {
-          "requirement": "הנדסאי/ת או טכנאי/ת מכונות, אלקטרוניקה, מכטרוניקה או תחום רלוונטי",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "הנדסאי/ת או טכנאי/ת מכונות, אלקטרוניקה, מכטרוניקה או תחום רלוונטי",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המועמד מחזיק בדיוק בתואר הנדסאי מכונות המבוקש."
-        },
-        {
-          "requirement": "ניסיון בקריאת שרטוטים מכניים וחשמליים",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון בקריאת שרטוטים מכניים וחשמליים",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
-            "source_field": "Key Competencies & Target Operational Focus"
-          },
-          "assessment": "match",
-          "explanation": "המועמד בעל רקע מעשי בעבודה עם מערכות אלקטרו-מכניות וקריאת תוכניות."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39233521/3b14a36d/",
-      "title": "טכנאי/מהנדס שירות בתחום מכשור ובקרה",
-      "company": "מאגנוס הנדסה ואחזקה",
-      "location": "יבנה",
-      "date": "2026-11-30",
-      "source": "Drushim",
-      "match_score": 88,
-      "base_match_score": 88,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "energy_tech",
-      "company_domain_product": "מאגנוס הנדסה ואחזקה - אחזקת מתקני הרצת מנועים וכיול מערכות מדידה",
-      "company_summary": "",
-      "job_summary": "דרוש טכנאי או מהנדס שירות בתחום מכשור ובקרה לכיול ציוד מדידה במעבדה ובאתרי לקוחות ברחבי הארץ.",
-      "company_requirements": "השכלה רלוונטית (הנדסאי מכונות/חשמל), ניסיון בכיול ציוד מדידה, אנגלית טכנית, רישיון נהיגה",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי במערכות אלקטרו-מכניות ובקרה.",
-      "reasoning": "התאמה גבוהה לתפקיד טכנאי שירות במכשור ובקרה הודות להכשרת הנדסאי מכונות ורקע במערכות אנרגיה.",
-      "key_highlights": "התאמה מלאה להשכלה הנדרשת כמהנדס מכונות/הנדסאי, רישיון נהיגה, ונכונות לעבודה בשטח.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "",
-      "company_logo_url": "",
-      "snippet": "מ\nטכנאי/מהנדס שירות בתחום מכשור ובקרה\nמאגנוס הנדסה ואחזקה\nיבנה\n1-2 שנים\nמשרה מלאה\nלפני 7 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nלחברת מאגנוס הנדסה ואחזקה העוסקת בתחום אחזקת מתקני הרצת מנועים וכיול מערכות מדידה, דרוש טכנאי\\מהנדס שירות בתחום מכשור ובקרה.\nמתאים ל: טכנאי / הנדסאי חשמל ואלקטרוניקה / מכשור ובקרה / חשמלאי / מהנדס מכונות / מהנדס אוטומציה / מהנדס חשמל.\nמיקום: יבנה (העבודה כרוכה בנסיעות ברחבי הארץ).\nמשרה מלאה: ימים א'-ה' בין השעות 07:30-16:30 עם נכונות לשעות נוספות במידת הצורך\nתיאור התפקיד:\nכיול ציוד למדידת טמפרטורה, לחץ, תדר, רעידות, ספיקה, חשמל וכד' במעבדת מאגנוס או באתר הלקוח.\nעבודה מאתגרת ולא שגרתית.\nתנאים טובים למתאימים.\nדרישות התפקיד\nהשכלה: טכנאי / הנדסאי חשמל ואלקטרוניקה / מכשור ובקרה / חשמלאי / מהנדס מכונות /\nמהנדס אוטומציה / מהנדס חשמל.\nניסיון עבודה בהפעלת וכיול ציוד מדידה (טמפרטורה, לחץ, תדר, רעידות, ספיקה, חשמל וכד').\nאנגלית טכנית ברמה גבוהה.\nרישיון נהיגה עד 4 טון.\nהעדר רישום פלילי.\nעדיפות ליוצאי חיל האוויר.\nיתרון לבעלי ניסיון ממעבדת כיול מוסמכת.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתעשיה / ייצור\nתחומים\nאיש/ת מכשור ובקרה\nטכנאי/ת - תעשייה וייצור\nחשמל ואלקטרוניקה\nהנדסאי/ת אלקטרוניקה\nהנדסאי/ת מכונות\nהנדסאי/ת חשמל",
-      "stable_job_id": "drushim_39233521",
-      "content_hash": "ch_b3248b7d98c8",
-      "requirement_assessments": [
-        {
-          "requirement": "השכלה: טכנאי / הנדסאי חשמל ואלקטרוניקה / מכשור ובקרה / חשמלאי / מהנדס מכונות",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "השכלה: טכנאי / הנדסאי חשמל ואלקטרוניקה / מכשור ובקרה / חשמלאי / מהנדס מכונות",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המוועמד מחזיק בתואר הנדסאי מכונות התואם את דרישות ההשכלה."
-        },
-        {
-          "requirement": "רישיון נהיגה עד 4 טון",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "רישיון נהיגה עד 4 טון.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "למועמד יש רישיון נהיגה תקף."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": true,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": [
-        {
-          "type": "tag-field",
-          "icon": "ph-bold ph-wrench",
-          "label": "עבודת שטח"
-        }
-      ]
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/operations-team-member-at-airobotics-4495605876",
-      "title": "Operations Team Member",
-      "company": "Airobotics",
-      "location": "ישראל",
-      "date": "2026-11-30",
-      "source": "LinkedIn",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "drones",
-      "company_domain_product": "Airobotics - מערכות טיסה אוטונומיות (UAS)",
-      "company_summary": "",
-      "job_summary": "התקנה, פריסה והפעלה של מערכות אוטונומיות אתרי לקוחות, תמיכה טכנית שוטפת ופתרון תקלות בשטח.",
-      "company_requirements": "אנגלית ברמה גבוהה, רישיון נהיגה ב', יכולת עבודה עצמאית ובשטח, כישורים טכניים חזקים.",
-      "experience_strengths": "רקע מעשי בהנדסה, יכולות טכניות גבוהות, ניסיון פיקודי ומבצעי בסיירת נח\"ל, ורישיון נהיגה תקף.",
-      "reasoning": "התאמה גבוהה לתפקיד שטח טכנו-אופרטיבי במערכות בלתי מאוישות, תוך התבססות על רקע מבצעי והנדסי.",
-      "key_highlights": "התאמה מלאה לפרופיל השטח והתפעול של רחפנים ומערכות בלתי מאוישות.",
-      "salary_range": "14,000 - 19,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
-      "salary_source_url": "",
-      "p25": 14000,
-      "p75": 19000,
-      "logo": "https://media.licdn.com/dms/image/v2/D560BAQGrCGy2mpCcZA/company-logo_100_100/B56Z9BsGDSLAAI-/0/1783513506270/airobotics_logo?e=2147483647&v=beta&t=B3eKgH3D6XWlQw69n9ahWoGIEe_fWobE1A3QOAl0l9M",
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQGrCGy2mpCcZA/company-logo_100_100/B56Z9BsGDSLAAI-/0/1783513506270/airobotics_logo?e=2147483647&v=beta&t=B3eKgH3D6XWlQw69n9ahWoGIEe_fWobE1A3QOAl0l9M",
-      "snippet": "Airobotics, a global leader in autonomous unmanned aerial systems (UAS), is seeking skilled and motivated professionals to join our Deployment and Technical Support team. The role includes deploying advanced autonomous systems at customer sites, operating the systems in day-to-day field activities, and providing direct technical support across civilian and defense projects.\nResponsibilities:\nInstall, deploy, and operate autonomous systems at customer sites in Israel and occasionally abroad.\nPerform system operation tasks during missions, demos, and routine activities.\nTroubleshoot, diagnose, and resolve technical issues in the field.\nProvide ongoing technical support to customers, including documentation and follow-up of solutions.\nRequirements:\nStrong technical aptitude with excellent hands-on skills and fine motor abilities.\nFast learner with the ability to quickly understand new systems and technologies.\nAbility to work independently as well as part of a team.\nWillingness to work in demanding field conditions, including overnight stays outside home.\nService-oriented, proactive, positive attitude, and “can-do” mindset.\nHigh-level English (speaking, reading, writing) – mandatory.\nValid driver’s license (B) – mandatory.\nSignificant Advantages\nPrevious drone operation/flying experience.\nCAAI (IAA) remote pilot license up to 25 kg.\nBackground in industrial or defense environments.\nForeign passport – strong advantage for international project readiness.",
-      "stable_job_id": "li_4495605876",
-      "content_hash": "ch_b512f248af3e",
-      "requirement_assessments": [
-        {
-          "requirement": "Valid driver's license (B)",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "Valid driver’s license (B) – mandatory.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
-            "source_field": "Candidate profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד יש רישיון נהיגה דרגה B בתוקף."
-        },
-        {
-          "requirement": "Strong technical aptitude with excellent hands-on skills",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "Strong technical aptitude with excellent hands-on skills and fine motor abilities.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
-            "source_field": "Candidate profile"
-          },
-          "assessment": "match",
-          "explanation": "המועמד הינו הנדסאי מכונות בעל רקע מעשי ויכולות טכניות מגוונות."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": true,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": [
-        {
-          "type": "tag-field",
-          "icon": "ph-bold ph-wrench",
-          "label": "עבודת שטח"
-        }
-      ]
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/test-validation-engineer-at-irp-systems-4494286046",
-      "title": "Test Validation Engineer",
-      "company": "IRP Systems",
-      "location": "ישראל",
-      "date": "2026-11-30",
-      "source": "LinkedIn",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "energy_tech",
-      "company_domain_product": "IRP Systems",
-      "company_summary": "",
-      "job_summary": "Test & Validation Engineer for advanced motor controllers and electric propulsion systems.",
-      "company_requirements": "B.Sc. in Electrical or Mechanical Engineering, 3+ years of hands-on validation experience, test automation.",
-      "experience_strengths": "ניסיון מעשי בהנדסת מכונות, מערכות אלקטרו-מכניות ואוטומציה בבדיקות באמצעות Python.",
-      "reasoning": "מועמד מתאים לתפקיד ולידציה והנדסת מעבדה הודות לניסיונו בהנדסת מכונות ומערכות אלקטרו-מכניות.",
-      "key_highlights": "התאמה למערכות הנעה חשמליות, בדיקות מעבדה, ואוטומציה.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQFN1-IQEckPJA/company-logo_100_100/company-logo_100_100/0/1681809662326/irp_systems_logo?e=2147483647&v=beta&t=KHxUTq_AT8Puv-GUGxUH1NszN9kLD53oELg-Z8JGdSM",
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQFN1-IQEckPJA/company-logo_100_100/company-logo_100_100/0/1681809662326/irp_systems_logo?e=2147483647&v=beta&t=KHxUTq_AT8Puv-GUGxUH1NszN9kLD53oELg-Z8JGdSM",
-      "snippet": "We are looking for a hands-on\nTest & Validation Engineer\nto join our Engineering team at IRP Systems.\nIn this role, you will be responsible for planning, executing, analyzing, and documenting validation activities for advanced motor controllers and electric propulsion systems.\nYou will work closely with multidisciplinary R&D teams, including Hardware, Software, Mechanical, and System Engineering, to ensure product performance, reliability, and quality throughout the development lifecycle.\nThe ideal candidate is a proactive, analytical, and detail-oriented engineer who enjoys hands-on testing, troubleshooting, and continuously improving validation processes.\nKey Responsibilities\nDevelop and execute comprehensive test plans, test procedures, and validation methodologies based on system requirements.\nPerform system-level validation and troubleshooting of motor controllers and electric propulsion systems.\nPrepare and operate test setups, including dynamometers (Dyno), free-wheeling Dyno systems, and vehicle testing environments.\nConfigure and operate laboratory equipment, data loggers, and data acquisition systems.\nAnalyze test data, identify performance issues, investigate failures, and provide clear technical conclusions.\nCollaborate with multidisciplinary R&D teams to investigate and resolve critical issues, ensuring product quality and readiness for release.\nCreate and maintain test documentation, including test procedures, requirements traceability, test results, and validation reports.\nDevelop and implement test automation tools and scripts to improve testing efficiency, repeatability, and accuracy.\nMonitor test equipment readiness, identify technical issues, and support continuous improvement of testing infrastructure.\nCoordinate testing activities with internal teams and customers according to project requirements and business priorities.\nRequirements\nB.Sc. in Electrical Engineering, Mechanical Engineering, or a related technical field.\n3+ years of hands-on experience in system-level testing and validation.\nProven experience validating multidisciplinary physical products, electromechanical systems, propulsion systems, or related technologies – must.\nProven ability to develop, execute, and document test procedures and technical reports – must.\nExperience operating laboratory test equipment, including oscilloscopes, power supplies, digital multimeters, logic analyzers, and motor test benches.\nStrong understanding of electromechanical systems and the ability to analyze test results based on physical and engineering principles.\nExperience with test automation development and implementation.\nStrong analytical, troubleshooting, and problem-solving skills.\nAbility to work independently while collaborating effectively with multidisciplinary engineering teams.\nExcellent organizational skills, attention to detail, and a proactive, hands-on approach.\nFluent English, both written and spoken.\nAdvantages\nExperience with electric vehicles, motor controllers, inverters, or electric propulsion systems.\nExperience with dynamometers, vehicle testing, and data acquisition systems.\nFamiliarity with CAN communication, data loggers, and CSS tools.\nExperience with Python or other scripting languages for test automation and data analysis.\nFamiliarity with Confluence, SharePoint, or similar technical documentation tools.",
-      "stable_job_id": "li_4494286046",
-      "content_hash": "ch_555a98d1f55a",
-      "requirement_assessments": [
-        {
-          "requirement": "3+ years of hands-on experience in system-level testing and validation.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "3+ years of hands-on experience in system-level testing and validation.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע מעשי מוצק במערכות אלקטרו-מכניות."
-        },
-        {
-          "requirement": "B.Sc. in Electrical Engineering, Mechanical Engineering, or a related technical field.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "B.Sc. in Electrical Engineering, Mechanical Engineering, or a related technical field.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "gap",
-          "explanation": "המועמד מחזיק בתואר הנדסאי מכונות ולא בתואר אקדמי מלא."
-        },
-        {
-          "requirement": "Experience with Python or other scripting languages for test automation",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "Experience with Python or other scripting languages for test automation and data analysis.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
-            "source_field": "Key Competencies"
-          },
-          "assessment": "match",
-          "explanation": "למועמד ניסיון באוטומציה באמצעות Python."
-        }
-      ],
-      "fit_gaps": "למועמד תואר הנדסאי מכונות (Practical Engineer) ולא תואר אקדמי מלא (B.Sc.) הנדרש במקור.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39245928/6005ac3a/",
-      "title": "pmo ג'וניור: חברת אנרגיה סולארית: כוכב יאיר!",
-      "company": "תפקיד פלוס ב\"ש",
-      "location": "כוכב יאיר",
-      "date": "2026-11-30",
-      "source": "Drushim",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "solar",
-      "company_domain_product": "חברת אנרגיה סולארית",
-      "company_summary": "",
-      "job_summary": "משרת PMO ג'וניור בחברת אנרגיה סולארית הכוללת מעקב אחר שלבי פרויקטים, ניהול לו\"ז ותקציב, ניהול מסמכים וממשקים מול כספים וניהול פרויקטים.",
-      "company_requirements": "ניסיון בתפקיד דומה, שליטה ב-MS-Project ובאקסל, יתרון למהנדס תעשייה וניהול.",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע באנרגיה סולארית, ניסיון באוטומציה, ניתוח נתונים ב-Excel וכלים טכנולוגיים.",
-      "reasoning": "התאמה גבוהה לתפקיד PMO ג'וניור בתחום האנרגיה הסולארית עם רקע טכני מתאים.",
-      "key_highlights": "התאמה למשרות PMO ג'וניור, שליטה באקסל ורקע מעולם האנרגיה.",
-      "salary_range": "14,500 - 18,500 ₪ (מקובל רכב ענפי)",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • כולל משמרות",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: סולארי ואגירת אנרגיה (PV / BESS).",
-      "salary_source_url": "",
-      "p25": 14500,
-      "p75": 18500,
-      "logo": "https://webapi.drushim.co.il/logos/8164/page/639250785073330004.png",
-      "company_logo_url": "https://webapi.drushim.co.il/logos/8164/page/639250785073330004.png",
-      "snippet": "pmo ג'וניור: חברת אנרגיה סולארית: כוכב יאיר!\nתפקיד פלוס ב\"ש\nמספר מקומות\nכוכב יאיר\nפתח תקווה\nרעננה\nראש העין\n1-2 שנים\nמשרה מלאה\nועוד\nמשרה מלאה\nמשמרות\nלפני 7 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nבמסגרת התפקיד:\nמעקב אחרי שלבי פרויקטים - מבחינת לו\"ז ותקציב\nניהול ובקרה על כל שלבי הפרויקטים, כולל הכנת לוחות זמנים\nניהול מסמכים\nהרמת דגלים\nממשקי עבודה פנימיים מחלקת כספים ובקרה התקציבית\nהכנת מצגות ליזם על התקדמות הפרויקט\nעבודה על פריוריטי\nכפיפות ל PMO בכיר\nדרישות התפקיד\nניסיון בתפקיד דומה - חובה\nשליטה וניסיון קודם בתוכנת MS-Project - חובה\nשליטה גבוהה בישומי אופיס - בדגש על אקסל - חובה\nמהנדס/ת תעשייה וניהול -יתרון\nהמשרה מיועדת לנשים ולגברים כאחד.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nמהנדס/ת תעשייה וניהול",
-      "stable_job_id": "drushim_39245928",
-      "content_hash": "ch_51c51683dd99",
-      "requirement_assessments": [
-        {
-          "requirement": "ניסיון בתפקיד דומה - חובה",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון בתפקיד דומה - חובה",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "המועמד בעל רקע טכני הנדסי וניסיון תפעולי המאפשר השתלבות בתפקידי PMO ג'וניור."
-        },
-        {
-          "requirement": "שליטה גבוהה בישומי אופיס - בדגש על אקסל - חובה",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "שליטה גבוהה בישומי אופיס - בדגש על אקסל - חובה",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Excel data modeling",
-            "source_field": "Key Competencies"
-          },
-          "assessment": "match",
-          "explanation": "למועמד יש ניסיון בעבודה עם מודלים ונתונים באקסל."
-        },
-        {
-          "requirement": "מהנדס/ת תעשייה וניהול -יתרון",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "מהנדס/ת תעשייה וניהול -יתרון",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "gap",
-          "explanation": "המועמד הוא הנדסאי מכונות ולא מהנדס תעשייה וניהול, אך מדובר ביתרון בלבד ולא בדרישת סף."
-        }
-      ],
-      "fit_gaps": "נדרש ניסיון ספציפי קודם בתוכנת MS-Project שאינו מפורט במפורש בקורות החיים.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": true,
-      "curated_tags": [
-        {
-          "type": "tag-junior",
-          "icon": "ph-bold ph-graduation-cap",
-          "label": "Junior"
-        }
-      ]
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39232058/b212f7e1/",
-      "title": "לחברה מובילה דרוש/ה טכנאי/ת/הנדסאי/ת מכונות!",
-      "company": "מנובילד אף אם פתרונות הנדסה בע\"מ",
-      "location": "מעבר אלנבי / ירושלים",
-      "date": "2026-11-30",
-      "source": "Drushim",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "operations",
-      "company_domain_product": "פתרונות הנדסה ואחזקת מערכות אלקטרו-מכניות",
-      "company_summary": "",
-      "job_summary": "אחריות על טיפול וביצוע אחזקה מונעת ואחזקת שבר במערכות אלקטרו מכניות, מסועים ומערכות שינוע.",
-      "company_requirements": "ניסיון מוכח בעבודה בתחומי אחזקת מערכות אלקטרומכניות מסועים - חובה. תעודת הנדסאי מכונות - יתרון.",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי מוצק במערכות אלקטרו-מכניות.",
-      "reasoning": "התאמה טובה לתפקיד אחזקה והנדסה אלקטרו-מכנית המבוסס על השכלתו כהנדסאי מכונות.",
-      "key_highlights": "הנדסאי מכונות, ניסיון באחזקת מערכות אלקטרו-מכניות, עבודה במשרה מלאה.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "",
-      "company_logo_url": "",
-      "snippet": "מ\nלחברה מובילה דרוש/ה טכנאי/ת/הנדסאי/ת מכונות!\nמנובילד אף אם פתרונות הנדסה בע\"מ\nמספר מקומות\nירושלים\nבקעות\n3-4 שנים\nמשרה מלאה\nלפני 8 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nהצטרפו לצוות המקצועי של \"מנובילד אף אם פתרונות הנדסה בע\"מ\" ותהיו אחראים על טיפול וביצוע אחזקה מונעת ואחזקת שבר במערכות אלקטרו מכניות, מסועים ומערכות שינוע.\nהעבודה מתבצעת באווירה מקצועית ועם ציוד מתקדם. הזדמנות מעולה למנוסים שרוצים יציבות ותנאים טובים.\nהיקף: משרה מלאה.\nמיקום: מעבר אלנבי.\nתנאים: שכר מעולה למתאימים/ות.\nדרישות התפקיד\nניסיון מוכח בעבודה בתחומי אחזקת מערכות אלקטרומכניות מסועים - חובה\nתעודת גמר של טכנאי/ת הנדסאי/ת מכונות/ מכטרוניקה- יתרון.\nניסיון קודם של 3 שנים לפחות בטיפול ותיקון מערכות אלקטרו מכניות .\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nבעלי מקצוע\nהנדסה\nתחומים\nטכנאי/ת\nחשמלאי\nאחר\nהנדסאי/ת אלקטרוניקה\nמהנדס/ת מכונות\nמהנדס/ת אלקטרוניקה",
-      "stable_job_id": "drushim_39232058",
-      "content_hash": "ch_535d47559a0f",
-      "requirement_assessments": [
-        {
-          "requirement": "תעודת גמר של טכנאי/ת הנדסאי/ת מכונות",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "תעודת גמר של טכנאי/ת הנדסאי/ת מכונות/ מכטרוניקה- יתרון",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד יש תעודת הנדסאי מכונות מוסמך מרפין."
-        },
-        {
-          "requirement": "ניסיון מוכח בעבודה בתחומי אחזקת מערכות אלקטרומכניות מסועים",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון מוכח בעבודה בתחומי אחזקת מערכות אלקטרומכניות מסועים - חובה",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע בתחום המערכות האלקטרו-מכניות ואיתור תקלות."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39249291/8bdb99b8/",
-      "title": "פקיד/ת תיאום טכנאים בחולון - שכר גבוה!",
-      "company": "JOB SPACE",
-      "location": "חולון",
-      "date": "2026-11-30",
-      "source": "Drushim",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "operations",
-      "company_domain_product": "שירותי תפעול ותיאום טכנאים",
-      "company_summary": "",
-      "job_summary": "ניהול מערך טכנאי שטח ארצי, שיבוץ טכנאים ומתקינים לפרויקטים, תיאום מול לקוחות ובקרה על ביצוע.",
-      "company_requirements": "ניהול יומן ותפעול, שיבוץ טכנאים, בניית מסלולים יעילים, מתן מענה טלפוני ועבודה תחת לחץ.",
-      "experience_strengths": "ניסיון בניהול מבצעי, שליטה במערכות מידע, סדר, ארגון ויכולת תפקוד תחת לחץ.",
-      "reasoning": "תפקיד תיאום טכנאי שטח ולוגיסטיקה תפעולית בחולון מתאים לכישורי הניהול והתיאום של המועמד.",
-      "key_highlights": "משרה מלאה בחולון, שכר מתגמל, ללא דרישה לניסיון קודם מרובה בתחום ספציפי.",
-      "salary_range": "60 ₪ לשעה; הערכה חודשית: 10,920 ₪ לפי 182 שעות",
-      "salary_source_type": "job_ad",
-      "salary_source_label": "פורסם במודעת המשרה (שכר שעתי)",
-      "salary_evidence": "פורסם 60 ₪ לשעה; 10,920 ₪ לחודש הם חישוב משוער לפי 182 שעות, לא שכר חודשי מובטח.",
-      "salary_source_url": "",
-      "p25": 10920,
-      "p75": 10920,
-      "logo": "https://webapi.drushim.co.il/logos/3912084/page/638574070215162792.png",
-      "company_logo_url": "https://webapi.drushim.co.il/logos/3912084/page/638574070215162792.png",
-      "snippet": "פקיד/ת תיאום טכנאים בחולון - שכר גבוה!\nJOB SPACE\nמספר מקומות\nחולון\nאזור\nרחובות\nבת ים\nלוד\nאור יהודה\nיהוד\nרמלה\nראשון לציון\nללא נסיון\nמשרה מלאה\nלפני 5 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nאלופים/ות בניהול יומן ותפעול?\nחברה מובילה בחולון מחפשת את ה\"לב הפועם\" של המשרד - ניהול מערך טכנאי שטח ארצי, בשכר מתגמל!\nהתפקיד:\nשיבוץ טכנאים ומתקינים לפרויקטים וקריאות שירות, בניית מסלולים יעילים ותעדוף משימות, מענה טלפוני ועדכון לקוחות , בקרה על ביצוע ודיווח למנהל המערך.\nהתנאים:\n55-60 ₪ לשעה (כ-11,000 ₪ למשרה מלאה), משרה מלאה במרכז חולון, סביבה יציבה, נעימה וצומחת.\nמיקום: חולון\nדרישות התפקיד\nעבודה תחת לחץ ופתרונות מהירים, ריבוי משימות (טלפונים, יומן, מיילים), הבנה מערכתית, שירותיות, זריזות, סדר ועצמאות.\nשליחת קורות חיים או הגשת מועמדות מהווה הסכמה לכך שחברת ג׳וב ספייס בע״מ, תשמור ותשתמש בפרטיך, לרבות למטרת פנייה אליך בנוגע למשרות נוספות ודומות, בכל עת, ובכלל זה בוואטסאפ, במסרון (SMS), בדואר אלקטרוני ובטלפון, ובנוסף גם להעברת פרטיך למעסיקים פוטנציאליים בעתיד. השימוש במידע ייעשה בהתאם למדיניות הפרטיות של החברה ובה גם מידע על זכויותיך. ניתן לסרב לשימוש עתידי כאמור במידע בשליחת ״תמחקו אותי״ או לפנות בכל שאלה או בקשה בנושא לכתובת privacy@jobspacepro.com.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nלוגיסטיקה / שילוח\nתחומים\nתפעול\nלוגיסטיקה כללי\nמתאם/ת משלוחים",
-      "stable_job_id": "drushim_39249291",
-      "content_hash": "ch_0c34216298f7",
-      "requirement_assessments": [
-        {
-          "requirement": "ניהול מערך טכנאי שטח ארצי, שיבוץ טכנאים ומתקינים",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "שיבוץ טכנאים ומתקינים לפרויקטים וקריאות שירות, בניית מסלולים יעילים ותעדוף משימות",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "24/7 mission-critical control room operations, crisis response, supply continuity, operational automation",
-            "source_field": "Key Competencies"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע חזק בתיאום מערכות תפעוליות ובקרה."
-        },
-        {
-          "requirement": "עבודה תחת לחץ ופתרונות מהירים, ריבוי משימות",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "עבודה תחת לחץ ופתרונות מהירים, ריבוי משימות (טלפונים, יומן, מיילים)",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "ניסיון פיקודי קרבי מבטיח יכולת גבוהה לתפקד תחת לחץ וריבוי משימות."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": true,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": true,
-      "curated_tags": [
-        {
-          "type": "tag-salary",
-          "icon": "ph-bold ph-currency-circle-dollar",
-          "label": "60 ₪ לשעה; הערכה חודשית: 10,920 ₪ לפי 182 שעות"
-        },
-        {
-          "type": "tag-field",
-          "icon": "ph-bold ph-wrench",
-          "label": "עבודת שטח"
-        },
-        {
-          "type": "tag-junior",
-          "icon": "ph-bold ph-graduation-cap",
-          "label": "Junior"
-        }
-      ]
     }
   ]
 }
