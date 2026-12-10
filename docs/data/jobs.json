@@ -1,9 +1,261 @@
 {
   "schema_version": "2.0.0",
-  "build_id": "20261209193023",
-  "generated_at": "2026-12-09T19:30:23.552143",
-  "total_jobs": 27,
+  "build_id": "20261210212531",
+  "generated_at": "2026-12-10T21:25:31.739756",
+  "total_jobs": 30,
   "jobs": [
+    {
+      "link": "https://il.linkedin.com/jobs/view/pmo-at-solaredge-technologies-4500800812",
+      "title": "PMO",
+      "company": "SolarEdge Technologies",
+      "location": "ישראל",
+      "date": "2026-12-10",
+      "source": "LinkedIn",
+      "match_score": 95,
+      "base_match_score": 85,
+      "priority_bonus": 10,
+      "evaluation_complete": true,
+      "evidence_status": "verified_quotes",
+      "sector_key": "solar",
+      "company_domain_product": "SolarEdge Technologies - טכנולוגיות אנרגיה חכמה, ממירים סולאריים ואגירת אנרגיה",
+      "company_summary": "",
+      "job_summary": "ניהול משרד ניהול פרויקטים (PMO), מעקב אחר ביצוע פרויקטים, בקרת מדדים ודשבורדים, והטמעת מתודולוגיות ניהול.",
+      "company_requirements": "תואר או ניסיון רלוונטי, כלי ניהול פרויקטים, אנגלית ברמה גבוהה.",
+      "experience_strengths": "ניסיון באוטומציה, ניתוח נתונים, כלים מתקדמים ב-Excel ובקרת תפעול.",
+      "reasoning": "מועמד מתאים לתפקיד PMO טכני המשלב ניהול פרויקטים, כלי BI וניתוח נתונים בסביבת אנרגיה.",
+      "key_highlights": "הכרת מערכות אנרגיה, רקע הנדסי מעשי, ויכולת ניתוח מתקדמת.",
+      "salary_range": "12,500 - 16,500 ₪ (מקובל רכב ענפי)",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: סולארי ואגירת אנרגיה (PV / BESS).",
+      "salary_source_url": "",
+      "p25": 12500,
+      "p75": 16500,
+      "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGbyZbX7V9zzg/company-logo_100_100/company-logo_100_100/0/1689147743960/solaredge_logo?e=2147483647&v=beta&t=6svQGAyGX4rPqxAtJex_eCP1aRxvyeSTLH7Bmx9sSjA",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQGbyZbX7V9zzg/company-logo_100_100/company-logo_100_100/0/1689147743960/solaredge_logo?e=2147483647&v=beta&t=6svQGAyGX4rPqxAtJex_eCP1aRxvyeSTLH7Bmx9sSjA",
+      "snippet": "Power the Future with us!\nAt SolarEdge (NASDAQ: SEDG), we're a global leader in smart energy technology, with over 3,000 employees, offices in 34 countries, and millions of installations worldwide.\nOur innovative solutions include solar inverters, battery storage, backup systems, EV charging, and AI-based energy management. We're committed to making clean, green energy the primary power source for homes, businesses, and beyond.\nWith the growing demand for electricity, the need for smart, clean energy sources is constantly rising. SolarEdge offers amazing opportunities to develop your skills in a multidisciplinary environment, covering everything from research and development to production and customer supply. Work with talented colleagues, tackle exciting challenges, and help create a sustainable future in an industry that's always evolving and innovating. Join us and be part of a company that values creativity, agility, and impactful work.\nWe are seeking a highly organized and detail-oriented Project Management Officer (PMO) to join our team. The PMO will be responsible for establishing and maintaining project management standards, monitoring project execution, and providing visibility and insights to stakeholders. This role serves as the backbone of our project portfolio, ensuring alignment with strategic goals, efficient resource utilization, and successful project delivery.\nKey Responsibilities\nDevelop, implement, and maintain project management methodologies, standards, and processes.\nMonitor the execution of projects across the organization, ensuring adherence to scope, timeline, budget, and quality.\nTrack project milestones, risks, dependencies, and resource allocation.\nPrepare and deliver clear project dashboards, KPIs, and executive reports for management and stakeholders.\nProvide guidance, tools, and best practices to project managers and cross-functional teams.\nLead continuous improvement initiatives in project management processes.\nSupport implementation and management of project portfolio management (PPM) tools (e.g., MS Project, Jira).\nRequirements:\nBachelor’s degree in Industrial Engineering, Information Systems, Business Administration, or a related field.\n3-5 years of proven experience\nHands-on experience with project planning, monitoring, and reporting.\nProficiency in project management tools and BI reporting platforms.\nExperience in technology/hi-tech companies – advantage.\nProfessional certifications such as PMP , or Agile/Scrum Master – a strong advantage.\nStrong analytical and problem-solving skills.\nExcellent communication and presentation skills, including the ability to work with senior leadership.\nAbility to work in a matrix environment with multiple stakeholders.\nHigh attention to detail, organizational skills, and ability to prioritize effectively.\nAdvanced proficiency in MS Excel and Office Suite.\nFluent English (written and spoken) – required.\n﻿SolarEdge recognizes its talented and diverse workforce as a key competitive advantage. Our business success is a reflection of the quality and skill of our people.\nSolarEdge is committed to seeking out and retaining the finest human talent to ensure top business growth and performance.",
+      "stable_job_id": "li_4500800812",
+      "content_hash": "ch_ce0c673704dc",
+      "requirement_assessments": [
+        {
+          "requirement": "Hands-on experience with project planning, monitoring, and reporting",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "Hands-on experience with project planning, monitoring, and reporting.",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+            "source_field": "Candidate profile"
+          },
+          "assessment": "match",
+          "explanation": "למועמד ניסיון בניתוח נתונים, מידול ועבודה עם מערכות תפעול ממוחשבות."
+        },
+        {
+          "requirement": "Advanced proficiency in MS Excel and Office Suite",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "Advanced proficiency in MS Excel and Office Suite.",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Excel data modeling.",
+            "source_field": "Candidate profile"
+          },
+          "assessment": "match",
+          "explanation": "למועמד שליטה מתקדמת במידול נתונים באקסל."
+        }
+      ],
+      "fit_gaps": "למועמד רקע הנדסי מעשי ותפעולי אך נדרש ניסיון פורמלי בניהול PMO.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": false,
+      "is_junior_friendly": false,
+      "curated_tags": []
+    },
+    {
+      "link": "https://il.linkedin.com/jobs/view/%D7%91%D7%95%D7%97%D7%A0-%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-at-elbit-systems-israel-4496482245",
+      "title": "בוחנ.ת איכות",
+      "company": "Elbit Systems Israel",
+      "location": "רמת השרון",
+      "date": "2026-12-10",
+      "source": "LinkedIn",
+      "match_score": 90,
+      "base_match_score": 85,
+      "priority_bonus": 5,
+      "evaluation_complete": true,
+      "evidence_status": "incomplete",
+      "sector_key": "operations",
+      "company_domain_product": "מערכות אלקטרו-מכניות ותוכנה",
+      "company_summary": "",
+      "job_summary": "ביצוע ביקורת איכות בקווי הייצור, בחינה ויזואלית ומדידות מכניות למוצרים משולבים אלקטרוניקה ומכונות.",
+      "company_requirements": "הנדסאי/טכנאי אלקטרוניקה מכונות מכוטרוניקה, ניסיון רלוונטי של שנתיים לפחות, קריאת שרטוטים מכניים וכבילה.",
+      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי במערכות אלקטרו-מכניות ובקרה.",
+      "reasoning": "התאמה מלאה לתפקיד בוחן איכות בזכות השכלתו כהנדסאי מכונות ורקע טכני בבקרה ומערכות.",
+      "key_highlights": "השכלה כהנדסאי מכונות, יכולת קריאת שרטוטים מכניים וניתוח כשלים.",
+      "salary_range": "11,500 - 15,000 ₪",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+      "salary_source_url": "",
+      "p25": 11500,
+      "p75": 15000,
+      "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
+      "snippet": "לאתר החברה ברמת השרון דרוש.ה בוחנ.ת איכות\nתיאור התפקיד:\nביקורת איכות בקווי הייצור: בחינה תוך כדי תהליך בחינה סופית למוצרים משולבים אלקטרוניקה מכניקה תוכנה\nבחינה ויזואלית, ביצוע מדידות מכניות למוצרים סופיים ותוך כדי תהליך ייצור\nבחינת תגי תהליך, דוחות עד למתן תג שמיש למוצר\nדיווח וניתוח כשלים ומתן פתרונות\nעבודה צמודה מול גורמי שונים במפעל: ייצור, הנדסת ייצור, תפ''י, איכות מטה\nליווי בחינה וביקורת על מול לקוחות: צה''ל, לקוחות חו''ל\nדרישות התפקיד:\nהנדסאי טכנאי אלקטרוניקה מכונות מכוטרוניקה\nניסיון רלוונטי מתחום לפחות שנתיים\nניסיון עבודה עם תקני IPC610/620\nניסיון בקריאת שרטוטים הכוללים: מכניקה, אלקטרוניקה, כבילה\nידע והכרת תקני ISO AS9100 – יתרון משמעותי\nניסיון בביצוע סיקורי קו ו- FAI – יתרון\n#Ramat HaSharon\n*הפניה מיועדת לנשים וגברים כאחד\n**רק פניות מתאימות יענו",
+      "stable_job_id": "li_4496482245",
+      "content_hash": "ch_6d43215d572d",
+      "requirement_assessments": [
+        {
+          "requirement": "הנדסאי טכנאי אלקטרוניקה מכונות מכוטרוניקה",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "הנדסאי טכנאי אלקטרוניקה מכונות מכוטרוניקה",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "המוועמד מחזיק בדיפלומה של הנדסאי מכונות."
+        },
+        {
+          "requirement": "ניסיון עבודה עם תקני IPC610/620",
+          "importance": "preferred",
+          "ad_evidence": {
+            "quote": "ניסיון עבודה עם תקני IPC610/620",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "",
+            "source_field": "unverified"
+          },
+          "assessment": "unknown",
+          "explanation": "ציטוט המודעה לא אומת או חסרה ראיה מאומתת בפרופיל; נדרשת בדיקה."
+        },
+        {
+          "requirement": "ניסיון בקריאת שרטוטים הכוללים: מכניקה, אלקטרוניקה, כבילה",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "ניסיון בקריאת שרטוטים הכוללים: מכניקה, אלקטרוניקה, כבילה",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+            "source_field": "Key Competencies"
+          },
+          "assessment": "match",
+          "explanation": "הנדסאי מכונות עם ניסיון במערכות אלקטרו-מכניות."
+        }
+      ],
+      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": false,
+      "is_junior_friendly": false,
+      "curated_tags": []
+    },
+    {
+      "link": "https://il.linkedin.com/jobs/view/%D7%9E%D7%91%D7%A7%D7%A8-%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-at-indus3design-4496450543",
+      "title": "מבקר/ת איכות",
+      "company": "Indus3Design",
+      "location": "מושב פתחיה",
+      "date": "2026-12-10",
+      "source": "LinkedIn",
+      "match_score": 85,
+      "base_match_score": 85,
+      "priority_bonus": 0,
+      "evaluation_complete": true,
+      "evidence_status": "verified_quotes",
+      "sector_key": "operations",
+      "company_domain_product": "Indus3Design - ייצור בתלת־ממד, עיבוד CNC וסריקת תלת־ממד עבור התעשייה הביטחונית והתעופתית",
+      "company_summary": "",
+      "job_summary": "מבקר/ת איכות לבדיקת חלקים מכניים בקבלה ובייצור, קריאת שרטוטים, שימוש בכלי מדידה ידניים, הפקת דוחות והתנהלות מול תקני איכות.",
+      "company_requirements": "ניסיון בבקרת איכות, קריאת שרטוטים מכניים וGD&T, שליטה בכלי מדידה ידניים, עברית ואנגלית טכנית.",
+      "experience_strengths": "הנדסאי מכונות מעוסק במערכות אלקטרו-מכניות, קריאת שרטוטים ותהליכי תפעול וייצור מדויקים.",
+      "reasoning": "הנדסאי מכונות עם רקע בשרטוטים, מדידות ובקרת איכות לתעשייה הביטחונית.",
+      "key_highlights": "התאמה גבוהה לרקע המכני של הנדסאי מכונות ויכולת עבודה עם שרטוטים וכלי מדידה.",
+      "salary_range": "11,500 - 15,000 ₪",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+      "salary_source_url": "",
+      "p25": 11500,
+      "p75": 15000,
+      "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQE1DNlf9GOflg/company-logo_100_100/company-logo_100_100/0/1630618947095/indus3design_logo?e=2147483647&v=beta&t=Ahbgr422FUnSl0ge2n_NAxUQi-zsCMYcjjzMZO66N2E",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4E0BAQE1DNlf9GOflg/company-logo_100_100/company-logo_100_100/0/1630618947095/indus3design_logo?e=2147483647&v=beta&t=Ahbgr422FUnSl0ge2n_NAxUQi-zsCMYcjjzMZO66N2E",
+      "snippet": "מבקר/ת איכות – ייצור בתלת־ממד\nאודות המשרה\nאינדוס (Indus3Design), מהחברות המובילות בישראל בתחום הייצור בתלת מימד, מגייסת מבקר/ת איכות להצטרפות לצוות הייצור שלנו במושב פתחיה.\nאנחנו מייצרים חלקים בהדפסת תלת־ממד בפולימרים ובמתכת, בעיבוד CNC ובסריקת תלת־ממד, מאב־טיפוס ועד ייצור סדרתי, עבור התעשייה הביטחונית, התעופתית והרפואית.\nהחברה מוסמכת לתקני AS9100D ו־ISO 9001 וספק מאושר של משרד הביטחון. בקרת האיכות אצלנו אינה רק תחנה בסוף קו הייצור, אלא חלק מרכזי בתהליך המאפשר לנו לעמוד בדרישות המחמירות של לקוחותינו.\nתחומי אחריות\n• בדיקת חלקים בקבלה, במהלך הייצור ובסיומו, בהתאם לשרטוטים, מפרטי לקוח ותקנים.\n• ביצוע בדיקות מידתיות באמצעות כלי מדידה ידניים, לרבות קליבר, מיקרומטר, מדי גובה וגייג'ים, וכן באמצעות כלי סריקה תלת־ממדית.\n• ביצוע בדיקות חזותיות של חלקים מודפסים, לרבות איכות פני שטח, גימור, עיוותים, שכבות ותהליכי עיבוד וצביעה.\n• הכנת דוחות בדיקה, תעודות התאמה (CoC) ודוחות בדיקת פריט ראשון (FAI), בהתאם לדרישות הלקוח והתקן.\n• טיפול באי־התאמות (NCR), כולל זיהוי, בידוד, תיעוד ומעקב אחר פעולות מתקנות בשיתוף מחלקות הייצור וההנדסה.\n• אחריות על כיול ותקינות אמצעי המדידה.\n• השתתפות במבדקים פנימיים, מבדקי לקוחות ומבדקי תקינה בהתאם לתקני AS9100D ו־ISO 9001.\nדרישות התפקיד\n• ניסיון מעשי של שנתיים לפחות בבקרת איכות בתעשייה מכנית או בסביבת ייצור תעשייתית.\n• יכולת גבוהה בקריאת שרטוטים מכניים, כולל הבנת סבילויות גיאומטריות (GD&T).\n• שליטה באמצעי מדידה ידניים.\n• יכולת עבודה מסודרת ומתועדת, דיוק, ירידה לפרטים ועמידה בלוחות זמנים.\n• עברית ברמה גבוהה ואנגלית טכנית לצורך קריאת שרטוטים ומפרטים.\n• שליטה ביישומי מחשב, לרבות Excel ומערכות ניהול ייצור.\nיתרון משמעותי\n• היכרות עם תקני AS9100 ו־ISO 9001 ודרישות איכות בתעשיות הביטחוניות והתעופתיות.\n• ניסיון בטכנולוגיות הדפסת תלת־ממד תעשייתית, לרבות MJF, SLS והדפסת מתכת, או בעיבוד שבבי.\n• ניסיון בעבודה עם מכונות מדידה CMM, סורקים תלת־ממדיים או תוכנות מדידה.\n• הסמכה מקצועית בתחום בקרת האיכות.\nמה אנחנו מציעים?\n• עבודה עם טכנולוגיות מתקדמות בתחום הייצור הדיגיטלי בישראל.\n• השתלבות בפרויקטים הנדסיים עבור התעשיות הביטחוניות, התעופתיות והרפואיות.\n• סביבת עבודה מקצועית, צוות איכותי והשפעה ישירה על איכות המוצרים ותהליכי הייצור.\n• הזדמנות להתפתחות מקצועית ולצמיחה יחד עם מפעל מתקדם ומתפתח.\n• משרה מלאה, בימים א׳–ה׳, עם אפשרות לתחילת עבודה מיידית.\nמיקום והגשת מועמדות\nמיקום:\nמושב פתחיה, מועצה אזורית גזר, בסמוך לרמלה, רחובות ומודיעין.\nשליחת קורות חיים:\nNadav@indus3.co.il\nנא לציין בנושא המייל: \"מבקר/ת איכות\".\nאתר החברה:\nwww.indus3design.com\nהמשרה מיועדת לנשים ולגברים כאחד. Indus3Design פועלת על בסיס שוויון הזדמנויות בתעסוקה.",
+      "stable_job_id": "li_4496450543",
+      "content_hash": "ch_5325ec9dfa31",
+      "requirement_assessments": [
+        {
+          "requirement": "ניסיון מעשי של שנתיים לפחות בבקרת איכות בתעשייה מכנית",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "ניסיון מעשי של שנתיים לפחות בבקרת איכות בתעשייה מכנית או בסביבת ייצור תעשייתית.",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+            "source_field": "Core Profile"
+          },
+          "assessment": "gap",
+          "explanation": "למועמד רקע בהנדסת מכונות אך אין לו ניסיון רשמי של שנתיים ספציפית כמבקר איכות."
+        },
+        {
+          "requirement": "יכולת גבוהה בקריאת שרטוטים מכניים",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "יכולת גבוהה בקריאת שרטוטים מכניים, כולל הבנת סבילויות גיאומטריות (GD&T).",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "כמודבר בהנדסאי מכונות, המועמד בעל הכשרה ורקע בקריאת שרטוטים והבנה מכנית."
+        },
+        {
+          "requirement": "שליטה באמצעי מדידה ידניים",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "שליטה באמצעי מדידה ידניים.",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+            "source_field": "Key Competencies"
+          },
+          "assessment": "match",
+          "explanation": "הכשרתו המעשית של המועמד כוללת עבודה עם מערכות אלקטרו-מכניות ועבודה טכנית בשטח."
+        },
+        {
+          "requirement": "עברית ברמה גבוהה ואנגלית טכנית",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "עברית ברמה גבוהה ואנגלית טכנית לצורך קריאת שרטוטים ומפרטים.",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
+            "source_field": "Core Profile"
+          },
+          "assessment": "match",
+          "explanation": "המועמד שולט בעברית ובעל אוריינטציה טכנית הכוללת אנגלית טכנית ממסגרת הלימודים."
+        }
+      ],
+      "fit_gaps": "למועמד רקע כהנדסאי מכונות אך נדרש ניסיון מעשי ספציפי של שנתיים בבקרת איכות.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": false,
+      "is_junior_friendly": false,
+      "curated_tags": []
+    },
     {
       "link": "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500",
       "title": "NOC Shift Lead - Data Center",
