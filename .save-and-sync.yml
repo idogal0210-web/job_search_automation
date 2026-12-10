@@ -56,3 +56,23 @@ validation:
   json_syntax_check: true
   secret_scan: true
   run_unit_tests: true
+
+# Google Drive Sync Configuration (save-and-sync triple sync)
+gdrive:
+  enabled: true
+  root_folder: "Antigravity_Projects"
+  root_folder_id: "106d-HFOEdBWgi_sgQUosayXw2FXOesZL"
+  project_folder: "job_search_automation"
+  folder_id: "1NL3M-p7LGh3ngV4jXi7RoFmWrIqSUj49"
+  exclude:
+    - ".env"
+    - ".env.*"
+    - ".git/**"
+    - ".venv/**"
+    - "venv/**"
+    - "node_modules/**"
+    - "**/__pycache__/**"
+    - ".recovery/**"
+    - ".tmp.driveupload/**"
+    - "**/.DS_Store"
+    - "logs/**"
