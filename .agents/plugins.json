@@ -1,0 +1,12 @@
+{
+  "entries": [
+    {
+      "path": "~/.gemini/config/plugins_pool",
+      "include_only": [
+        "supabase",
+        "gemini-api",
+        "modern-web-guidance-plugin"
+      ]
+    }
+  ]
+}
