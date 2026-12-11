@@ -33523,5 +33523,257 @@
     "is_shifts_24_7": false,
     "is_junior_friendly": false,
     "curated_tags": []
+  },
+  "https://il.linkedin.com/jobs/view/track-quality-inspector-at-alstom-4496197527": {
+    "link": "https://il.linkedin.com/jobs/view/track-quality-inspector-at-alstom-4496197527",
+    "title": "Track Quality Inspector",
+    "company": "Alstom",
+    "location": "לא צוין",
+    "date": "2026-12-11",
+    "source": "LinkedIn",
+    "match_score": 85,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "evaluation_complete": true,
+    "evidence_status": "verified_quotes",
+    "sector_key": "operations",
+    "company_domain_product": "אלסטום (Alstom) - מערכות תחבורה, רכבות ותשתיות ניידות",
+    "company_summary": "",
+    "job_summary": "תפקיד מפקח איכות מסילה (Track Quality Inspector) הכולל ביצוע בדיקות איכות להקמה והתקנה של תשתיות מסילה, ניהול מבדקים ו-NCR, קריאת שרטוטים טכניים ושימוש בכלי דיווח דיגיטליים.",
+    "company_requirements": "תואר הנדסאי/Associates degree במגמה טכנית, ניסיון בבדיקות איכות, יכולת קריאת שרטוטים ומפרטים טכניים, שליטה בכלי דיווח דיגיטליים.",
+    "experience_strengths": "דיפלומה כהנדסאי מכונות, רקע בפיקוח שטח ומערכות אלקטרו-מכניות, ויכולת עבודה עם שרטוטים וכלי ניטור.",
+    "reasoning": "התאמה טובה לתפקיד בקרת איכות ותשתיות עבור הנדסאי מכונות עם רקע טכני בשטח.",
+    "key_highlights": "בקרת איכות שטח, בדיקות קבלה והתקנה, עבודה מול מפרטים טכניים ושרטוטים, ניהול נהלי Zero Defect ו-NCR.",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_source_url": "",
+    "p25": 11500,
+    "p75": 15000,
+    "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFLUKI2w48YdA/company-logo_100_100/B4EZxGf8CNLAAQ-/0/1770709304114/alstom_logo?e=2147483647&v=beta&t=1LaN58cy14PX20YvCxEEKQKUkoEukSMJMz08dUbpOpI",
+    "company_logo_url": "https://media.licdn.com/dms/image/v2/D4E0BAQFLUKI2w48YdA/company-logo_100_100/B4EZxGf8CNLAAQ-/0/1770709304114/alstom_logo?e=2147483647&v=beta&t=1LaN58cy14PX20YvCxEEKQKUkoEukSMJMz08dUbpOpI",
+    "snippet": "At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams, to turnkey systems, services, infrastructure, signalling and digital mobility, we offer our diverse customers the broadest portfolio in the industry. Every day, more than 80 000 colleagues lead the way to greener and smarter mobility worldwide, connecting cities as we reduce carbon and replace cars.\nPURPOSE OF THE JOB\nEnsure Construction Quality compliance according to Customer & Internal specifications.\nInspection of part / product / installation\nSupport Improvement of Zero Defect Program\nReporting of defects & ensure product compliance (check after rework), especially for Special Processes\nMain Responsabilities\nAccountabilities & Authorities:\nSupport Track Quality Manager in her / his scope\nPerform inspections and ensure product compliance (check after rework) according to ITP.\nRecords inspection results in the digital tools as required\nManage NCR: Support Quality team to complete characterization until closure using Problem Solving methodology Qualify construction teams regarding the Self-Inspection\nManage Construction Inspection Checklists\nPerform destructive & non-destructive examination.\nEnsure collection of samples for laboratory tests and comparative measurements to achieve correct and reliable measurements.\nPerformance measurements:\nPunch List Item Reduction\nInspection method time adherence\nSelf-Inspection effectiveness\nProper defect characterization (e.g. Defect catalogue, 5W2H, Acceptance criteria’s, …)\nManagement of rework (Validation included)\nMain Required Competences\nEducational Requirements\nMandatory:\nAssociates degree, technical major preferred\nMust be able to read drawings / specifications and familiar with a variety of test equipment\nQuality Processes knowledge for civil/railway construction\nDesirable:\nRailway experience is a \"plus\"\nExperience\n2+ years quality inspection experience within manufacturing industry including using of digital tools\nDesirable:\nInternational mindset & Fluent in English\nCompetencies & Skills\nRigor & communication\nExperience in installation/construction activities, in documentation management & collaboration and team working\nYou don’t need to be a train enthusiast to thrive with us. We guarantee that when you step onto one of our trains with your friends or family, you’ll be proud. If you’re up for the challenge, we’d love to hear from you!\nImportant to note\nAs a global business, we’re an equal-opportunity employer that celebrates diversity across the 63 countries we operate in. We’re committed to creating an inclusive workplace for everyone.",
+    "stable_job_id": "li_4496197527",
+    "content_hash": "ch_c6fc8a1d3e84",
+    "requirement_assessments": [
+      {
+        "requirement": "Associates degree, technical major preferred",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Associates degree, technical major preferred",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד דיפלומת הנדסאי מכונות המקבילה ל-Associates degree במגמה טכנית."
+      },
+      {
+        "requirement": "Must be able to read drawings / specifications",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Must be able to read drawings / specifications and familiar with a variety of test equipment",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "כהנדסאי מכונות, למועמד הכשרה מקצועית בקריאת שרטוטים ומפרטים טכניים."
+      },
+      {
+        "requirement": "Quality inspection experience within manufacturing/construction industry",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "2+ years quality inspection experience within manufacturing industry including using of digital tools",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון בפיקוח שטח, בדיקות מערכות ותפעול טכני."
+      }
+    ],
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "is_direct_ats": "",
+    "is_field_work": false,
+    "provides_company_car": false,
+    "is_shifts_24_7": false,
+    "is_junior_friendly": false,
+    "curated_tags": []
+  },
+  "https://il.linkedin.com/jobs/view/integration-engineer-at-scopio-labs-4499881717": {
+    "link": "https://il.linkedin.com/jobs/view/integration-engineer-at-scopio-labs-4499881717",
+    "title": "Integration Engineer",
+    "company": "Scopio Labs",
+    "location": "ישראל",
+    "date": "2026-12-11",
+    "source": "LinkedIn",
+    "match_score": 85,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "evaluation_complete": true,
+    "evidence_status": "incomplete",
+    "sector_key": "energy_tech",
+    "company_domain_product": "Scopio Labs - מחשוב הדמיה רפואית מתקדמת לציוד מעבדה",
+    "company_summary": "",
+    "job_summary": "משרת מהנדס אינטגרציה האחראי על בדיקות מערכת, אינטגרציה חומרתית-תוכנתית, כיול ופתרון תקלות מערכתיות.",
+    "company_requirements": "3+ שנות ניסיון במערכות רב-תחומיות, תואר בוגר או תעודת הנדסאי, יכולות אוטומציה ופייתון, ניסיון באינטגרציה וכיול חומרה-תוכנה.",
+    "experience_strengths": "רקע מעשי בהנדסת מכונות, שליטה בפייתון ובכלי אוטומציה, לצד ניסיון מערכתי רב-תחומי ויכולת פתרון תקלות בשטח.",
+    "reasoning": "מועמד מתאים הודות להכשרתו כמהנדס מכונות מעשי ויכולות אינטגרציה רב-תחומיות.",
+    "key_highlights": "ניסיון מעשי באוטומציה באמצעות פייתון, רקע הנדסי מוצק בהרכבה ואינטגרציה רב-תחומית, ותאימות ישירה לדרישת הנדסאי מכונות.",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_source_url": "",
+    "p25": 11500,
+    "p75": 15000,
+    "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQFkNBSHM-xOoA/company-logo_100_100/company-logo_100_100/0/1630648102585/scopio_labs_logo?e=2147483647&v=beta&t=ddxNbAqBXEXxhP85x4R5Y4qSpsxes3J_Z_ewKo99ePM",
+    "company_logo_url": "https://media.licdn.com/dms/image/v2/C4E0BAQFkNBSHM-xOoA/company-logo_100_100/company-logo_100_100/0/1630648102585/scopio_labs_logo?e=2147483647&v=beta&t=ddxNbAqBXEXxhP85x4R5Y4qSpsxes3J_Z_ewKo99ePM",
+    "snippet": "About the Company\nScopio Labs is a pioneering MedTech company revolutionizing hematology by replacing outdated manual microscopy with breakthrough Full-Field™ digital imaging and AI-powered decision support. By joining Scopio Labs, you will help drive the digital transformation of first-line diagnostics, accelerating the early detection of blood-related conditions and improving patient outcomes worldwide.\nOur Technology\nScopio’s computational photography platform enables the automated digital analysis of blood cells at an unprecedented 100X resolution while maintaining a full-field view of clinically relevant regions. This unique approach brings hematology into the digital era, empowering laboratory professionals to review and analyze samples without compromising between resolution and field of view.\nAbout the Role\nWe are looking for a hands-on, system-minded Integration Engineer to bridge the gap between hardware, software, production, and customer deployments. In this role, you will own end-to-end system integration, verification, and calibration processes, drive test automation, investigate complex multidisciplinary issues, and support smooth go-live transitions for our clinical systems.\nKey Responsibilities\nIntegration Testing & Verification:\nPlan and execute integration tests, author comprehensive test documentation (STP/STD), run end-to-end scenarios, verify interfaces (ICD), and ensure full compliance with system performance and reliability standards.\nTroubleshooting & Root Cause Analysis (RCA):\nIdentify system bottlenecks and isolate complex cross-system issues by designing and executing lab experiments, analyzing system logs and telemetry data, and delivering actionable technical findings to R&D teams.\nAutomation & Process Improvement:\nDevelop scripts and utility tools to automate test execution, system deployment, and health monitoring, continuously eliminating repetitive manual workflows and improving turnaround times.\nEnd-to-End System Calibration:\nTake full ownership of system calibration processes, verification protocols, and hardware integration—particularly during official software and hardware releases across production-line assemblies and in-field part replacements.\nGo-Live Support & Customer Integration:\nSupport field trials, deployment phases, and customer integration workflows, including troubleshooting and adapting systems for seamless interoperability within third-party clinical environments.\nIntegration Lab & System Maintenance:\nProvide hands-on technical support for maintaining integration test machines, including disassembling and assembling sub-assemblies, diagnosing hardware/software faults, and rapidly restoring systems to operational status.\nRequirements & Qualifications\nExperience:\nMinimum 3+ years of experience in a similar role working with multidisciplinary products incorporating mechanics, electronics, and firmware/software. Experience with medical devices – major advantage.\nEducation:\nB.Sc. in Electrical, Mechanical, or Biomedical Engineering, or a Practical Engineer diploma in a related field.\nSystem-Level Perspective:\nBroad multidisciplinary understanding of complex, tightly-coupled hardware-software systems.\nIntegration & Testing Expertise:\nProven experience authoring STP/STD documentation, executing end-to-end integration test suites, and verifying ICD interfaces.\nAnalytical & RCA Skills:\nStrong analytical thinking and direct experience conducting controlled lab experiments, deep log analysis, and root-cause investigations.\nAutomation & Scripting:\nHands-on ability to develop scripts and utility tools (e.g., Python, Bash, PowerShell) for test automation, deployment pipelines, and operational monitoring.\nHands-On Technical Capability:\nComfort working directly with physical system hardware, precision calibration processes, and mechanical or electronic sub-assemblies.\nCross-Team Collaboration:\nStrong interpersonal and technical communication skills with a demonstrated ability to lead problem-solving efforts and influence cross-functional development teams without direct authority.\nResilience Under Pressure:\nProven ability to operate effectively in fast-paced, high-pressure environments, particularly when triaging critical failures and coordinating major version releases.",
+    "stable_job_id": "li_4499881717",
+    "content_hash": "ch_4e9512796031",
+    "requirement_assessments": [
+      {
+        "requirement": "Practical Engineer diploma in a related field",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "or a Practical Engineer diploma in a related field.",
+          "source_field": "Education"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק בדיפלומה של הנדסאי מכונות מוסמך בהתאם לדרישת הסף."
+      },
+      {
+        "requirement": "Python automation and scripting",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "",
+          "source_field": "unverified"
+        },
+        "profile_evidence": {
+          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+          "source_field": "Tech & AI"
+        },
+        "assessment": "unknown",
+        "explanation": "ציטוט המודעה לא אומת או חסרה ראיה מאומתת בפרופיל; נדרשת בדיקה."
+      },
+      {
+        "requirement": "Hands-On Technical Capability",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Comfort working directly with physical system hardware, precision calibration processes, and mechanical or electronic sub-assemblies.",
+          "source_field": "Hands-On Technical Capability"
+        },
+        "profile_evidence": {
+          "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש רקע חזק ומוכח בעבודה מעשית עם מערכות אלקטרו-מכניות והרכבות חומרה."
+      }
+    ],
+    "fit_gaps": "נדרש ניסיון קודם של 3+ שנים במערכות רב-תחומיות, שלעיתים דורש מענה מדויק על פרופיל החומרה-תוכנה הרפואי.",
+    "is_direct_ats": "",
+    "is_field_work": false,
+    "provides_company_car": false,
+    "is_shifts_24_7": false,
+    "is_junior_friendly": false,
+    "curated_tags": []
+  },
+  "https://www.drushim.co.il/job/39354513/9cc7b927/": {
+    "link": "https://www.drushim.co.il/job/39354513/9cc7b927/",
+    "title": "עוזר/ת לוגיסטי/ת לאתר בנייה",
+    "company": "ESY",
+    "location": "ירושלים",
+    "date": "2026-12-11",
+    "source": "Drushim",
+    "match_score": 82,
+    "base_match_score": 82,
+    "priority_bonus": 0,
+    "evaluation_complete": true,
+    "evidence_status": "verified_quotes",
+    "sector_key": "operations",
+    "company_domain_product": "לוגיסטיקה ותפעול אתרי בנייה ותשתיות",
+    "company_summary": "",
+    "job_summary": "עוזר/ת לוגיסטי/ת לאתר בנייה בירושלים, האחראי/ת על ניהול מלאי, קליטת סחורה, תיאום משאיות וספקים, ועבודה שוטפת מול מנהלי הפרויקט.",
+    "company_requirements": "ניסיון לוגיסטי או תפעולי, שליטה באופיס ו-Excel, רישיון נהיגה, תקשורת בינאישית טובה.",
+    "experience_strengths": "רקע מעשי בהנדסת מכונות, שליטה בתוכנות אופיס ו-Excel, יכולות ארגון וניהול תפעולי גבוהות ורישיון נהיגה בתוקף.",
+    "reasoning": "התאמה גבוהה לתפקיד לוגיסטי ותפעולי בשטח המשלב רקע טכנולוגי וארגוני.",
+    "key_highlights": "התפקיד משלב עבודה תפעולית ולוגיסטית בשטח עם סנכרון מול גורמים שונים, הולם את כישורי הניהול המעשיים של המועמד.",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_source_url": "",
+    "p25": 11500,
+    "p75": 15000,
+    "logo": "",
+    "company_logo_url": "",
+    "snippet": "E\nעוזר/ת לוגיסטי/ת לאתר בנייה\nESY\nמספר מקומות\nביתר עילית\nמעלה אדומים\nמודיעין-מכבים-רעות\nירושלים\nבית שמש\n3-4 שנים\nמשרה מלאה\n09/12/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nחברה בתחום הבנייה מחפשת עוזר/ת לוגיסטי/ת לאתר בנייה, לפרויקט בירושלים.\nתפקיד שבו אתם הופכים את הכאוס של אתר הבנייה לסדר עבודה אמיתי — אתם הציר שמחבר בין מנהל הפרויקט, מהנדסי הביצוע, מנהלי העבודה והספקים, ומוודאים שהחומרים והציוד מגיעים בזמן ובכמות הנכונה.\n• לקלוט סחורה, לבדוק כמויות ותקינות מול תעודות משלוח והזמנות רכש, ולדווח על חוסרים או פגמים לפני שהם הופכים לעיכוב.\n• לתאם כניסת משאיות, פריקה ושינוע ציוד וחומרי בניין בשטח, בסנכרון עם מנהל העבודה ומפעילי העגורנים והכלים הכבדים.\n• להחזיק את מחסן האתר: ארגון ציוד, כלים וחומרים, ניהול מלאי וניפוק לעובדים ולקבלני משנה.\n• לעבוד מול המטה והספקים — הזנת תעודות משלוח, מעקב אחר הזמנות פתוחות, תיוק ודוחות לוגיסטיים.\n• לשמור על סדר, ניקיון, שילוט ובטיחות באזורי האחסון והפריקה, ולצאת לשטח לאיסוף דחוף או שליחות לספק כשצריך.\nרוצים להיות היד שמחזיקה את האתר מסודר? שלחו קורות חיים.\nדרישות התפקיד\nמחפשים אדם מסודר, דייקן ואוהב שטח שיודע לעשות סדר גם כשהכול זז סביבו.\n• ניסיון קודם בתפקיד לוגיסטי, תפעולי, מחסנאות או כעוזר/ת שטח — ניסיון מעולם הבנייה, התשתיות או התעשייה הוא יתרון משמעותי.\n• שליטה בסיסית-טובה במחשב ובתוכנות אופיס, בדגש על Excel והקלדת נתונים.\n• רישיון נהיגה בתוקף ונכונות לעבודה פיזית קלה באתר בירושלים.\n• תקשורת בינאישית טובה, אסרטיביות ויכולת לעבוד מול ספקים, נהגים, קבלני משנה וצוות האתר.\n• יכולת לעבוד בריבוי משימות בסביבה דינמית.\nיתרון:\n• רישיון מלגזה בתוקף.\n• היכרות עם תוכנות ניהול מלאי / ERP (כגון Priority, SAP, בנארית או רמדור).\n• ניסיון באתרי בנייה גדולים או באזורים צפופים הדורשים תיאום לוגיסטי מורכב, כמו מרכז ירושלים.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nבנייה ונדל\"ן\nתחומים\nמנהל/ת אתר בנייה",
+    "stable_job_id": "drushim_39354513",
+    "content_hash": "ch_93fc869ca276",
+    "requirement_assessments": [
+      {
+        "requirement": "ניסיון קודם בתפקיד לוגיסטי, תפעולי, מחסנאות או כעוזר/ת שטח",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "ניסיון קודם בתפקיד לוגיסטי, תפעולי, מחסנאות או כעוזר/ת שטח",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מעשי וטכני רחב המאפשר לו להשתלב במערכות תפעול ולוגיסטיקה בשטח."
+      },
+      {
+        "requirement": "שליטה בסיסית-טובה במחשב ובתוכנות אופיס, בדגש על Excel",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "שליטה בסיסית-טובה במחשב ובתוכנות אופיס, בדגש על Excel והקלדת נתונים.",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "SAP, Excel data modeling.",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "המוועמד שולט ב-Excel ובכלי מידול נתונים כנדרש בתפקיד."
+      },
+      {
+        "requirement": "רישיון נהיגה בתוקף",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "רישיון נהיגה בתוקף ונכונות לעבודה פיזית קלה באתר בירושלים.",
+          "source_field": "job_summary"
+        },
+        "profile_evidence": {
+          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד יש רישיון נהיגה בתוקף כמבוקש."
+      }
+    ],
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "is_direct_ats": "",
+    "is_field_work": false,
+    "provides_company_car": false,
+    "is_shifts_24_7": false,
+    "is_junior_friendly": false,
+    "curated_tags": []
   }
 }
