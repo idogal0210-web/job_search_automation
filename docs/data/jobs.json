@@ -1,9 +1,233 @@
 {
   "schema_version": "2.0.0",
-  "build_id": "20261211223008",
-  "generated_at": "2026-12-11T22:30:08.168654",
-  "total_jobs": 29,
+  "build_id": "20261213202848",
+  "generated_at": "2026-12-13T20:28:48.485043",
+  "total_jobs": 24,
   "jobs": [
+    {
+      "link": "https://il.linkedin.com/jobs/view/construction-project-manager-at-bagira-4500463729",
+      "title": "Construction Project Manager",
+      "company": "Bagira",
+      "location": "ישראל ובחו\"ל",
+      "date": "2026-12-13",
+      "source": "LinkedIn",
+      "match_score": 85,
+      "base_match_score": 85,
+      "priority_bonus": 0,
+      "evaluation_complete": true,
+      "evidence_status": "verified_quotes",
+      "sector_key": "operations",
+      "company_domain_product": "מערכות אימון וסימולציה",
+      "company_summary": "",
+      "job_summary": "ניהול תכנון והקמה של אתרי סימולציה בארץ ובחו\"ל, הכולל תיאום קבלנים, פיקוח הנדסי ועמידה בלוחות זמנים.",
+      "company_requirements": "הנדסאי או מהנדס אזרחי/אדריכלות, עד 5 שנות ניסיון בפיקוח אתרים, שליטה ב-AutoCAD וניהול קבלנים.",
+      "experience_strengths": "הנדסאי מכונות מוסמך, רקע בניהול שטח והקמת מערכות, יכולות תיאום טכני וניהול פרויקטים.",
+      "reasoning": "התאמה גבוהה לתפקיד ניהול פרויקטי הקמה, תשתיות והנדסה מעשית.",
+      "key_highlights": "התאמה למסלול מנהל פרויקטים צעיר, ניסיון מעשי בתיאום הנדסי ותשתיות.",
+      "salary_range": "15,000 - 20,000 ₪ (מקובל רכב ענפי)",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: ניהול פרויקטים, תיאום הקמות ו-PMO טכני.",
+      "salary_source_url": "",
+      "p25": 15000,
+      "p75": 20000,
+      "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQEmtumUUXtYRA/company-logo_100_100/company-logo_100_100/0/1630497988446/bagira_systems_logo?e=2147483647&v=beta&t=WvUWAV2PLgFJq8hfyU_VOw0wCTvTUacUnRwg0fKKB8s",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQEmtumUUXtYRA/company-logo_100_100/company-logo_100_100/0/1630497988446/bagira_systems_logo?e=2147483647&v=beta&t=WvUWAV2PLgFJq8hfyU_VOw0wCTvTUacUnRwg0fKKB8s",
+      "snippet": "Bagira is a leader in the field of training and simulation systems worldwide, is seeking an experienced Construction Project Manager to lead the end-to-end design and construction of simulation sites in Israel and abroad.\nThis hands-on role combines architectural and infrastructure planning, drafting, project management, contractor coordination, and on-site supervision-from initial requirements through site handover and readiness for system installation.\nManage simulation-site construction projects from requirements definition and planning through execution, commissioning, and handover.\nTranslate technical and operational system requirements into construction, layout, and infrastructure plans.\nPrepare site layouts, construction drawings, and detailed plans using AutoCAD.\nPlan and coordinate site requirements, including electrical systems, communications, HVAC, lighting, acoustics, safety, accessibility, and related infrastructure.\nPrepare and manage contractor tender documents, evaluate bids, and support the contractor selection process.\nCoordinate and manage architects, structural engineers, professional consultants, contractors, and suppliers.\nDevelop and monitor project schedules, budgets, work plans, and milestones.\nSupervise on-site construction activities and ensure compliance with approved plans, technical requirements, quality standards, schedules, and budgets.\nIdentify design and execution gaps and provide practical solutions during construction.\nConduct inspections, manage punch lists, and follow up on corrective work.\nEnsure site readiness for the installation, integration, and commissioning of simulation systems. Collaborate with internal engineering, technical, operational, and project teams, as well as customers and local partners in Israel and abroad.\nTake full responsibility for obtaining all required occupancy permits, approvals, certificates, “as made” drawing package, and sign-offs from professional engineers and the relevant authorities prior to project completion and handover.\nRequirements:\nB.Sc. in Civil Engineering or Architecture, or a relevant practical engineering qualification.\nUp to 5 years of hands-on experience in on-site supervision of construction projects, from initial planning through completion and handover.\nExperience in the design, construction, and on-site supervision of similar facilities abroad-such as simulation sites, training centers, control rooms, technology-intensive facilities, or defence facilities-an advantage.\nProficiency in AutoCAD, including the preparation of site layouts, construction drawings, and detailed execution plans.\nProven experience coordinating architectural, construction, and infrastructure plans and working with contractors, suppliers, engineers, architects, and professional consultants.\nExperience preparing and reviewing technical specifications, bills of quantities, cost estimates, project schedules, and contractor proposals.\nStrong project management capabilities, with the ability to manage multiple projects, stakeholders, budgets, schedules, and priorities independently.\nHigh-level English, including the ability to work with technical documentation and communicate in an international environment.\nWillingness to travel to project sites in Israel and abroad.\nValid driving licence and access to a private vehicle.",
+      "stable_job_id": "li_4500463729",
+      "content_hash": "ch_be6dbb77e197",
+      "requirement_assessments": [
+        {
+          "requirement": "B.Sc. in Civil Engineering or Architecture, or a relevant practical engineering qualification.",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "B.Sc. in Civil Engineering or Architecture, or a relevant practical engineering qualification.",
+            "source_field": "Requirements"
+          },
+          "profile_evidence": {
+            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "המועמד מחזיק בהסמכת הנדסאי מכונות המוכרת כתחליף לדרישה."
+        },
+        {
+          "requirement": "Up to 5 years of hands-on experience in on-site supervision of construction projects",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "Up to 5 years of hands-on experience in on-site supervision of construction projects",
+            "source_field": "Requirements"
+          },
+          "profile_evidence": {
+            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
+            "source_field": "Core Profile"
+          },
+          "assessment": "match",
+          "explanation": "למועמד ניסיון מעשי בשטח ובהקמת מערכות."
+        },
+        {
+          "requirement": "Valid driving licence and access to a private vehicle.",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "Valid driving licence and access to a private vehicle.",
+            "source_field": "Requirements"
+          },
+          "profile_evidence": {
+            "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "יש למועמד רישיון נהיגה בתוקף."
+        }
+      ],
+      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": false,
+      "is_junior_friendly": false,
+      "curated_tags": []
+    },
+    {
+      "link": "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D-at-hilti-israel-4496819181",
+      "title": "נציג.ת שירות ותפעול למרכז שירות התיקונים",
+      "company": "Hilti Israel",
+      "location": "ישראל",
+      "date": "2026-12-13",
+      "source": "LinkedIn",
+      "match_score": 85,
+      "base_match_score": 85,
+      "priority_bonus": 0,
+      "evaluation_complete": true,
+      "evidence_status": "verified_quotes",
+      "sector_key": "operations",
+      "company_domain_product": "Hilti Israel - ציוד ומערכות לבנייה",
+      "company_summary": "",
+      "job_summary": "נציג.ת שירות ותפעול למרכז שירות התיקונים הכולל קבלת כלי עבודה, טיפול בתהליכי קליטה, תפעול במערכות ועבודה מול צוות טכנאים.",
+      "company_requirements": "ניסיון בשירות לקוחות, תפעול או לוגיסטיקה, אוריינטציה למערכות מחשב, יכולת עבודה בסביבה ממוחשבת.",
+      "experience_strengths": "רקע מעשי בהנדסאי מכונות, יכולות תפעול מערכות, שליטה בכלים ממוחשבים וגישה טכנית.",
+      "reasoning": "התפקיד משלב תפעול טכני ולוגיסטיקה ומתאים ליכולותיו של הנדסאי מכונות.",
+      "key_highlights": "שילוב בין עבודה משרדית לפעילות מעשית במרכז טכני, עבודה עם מערכות מחשב וממשק מול טכנאים.",
+      "salary_range": "11,500 - 15,000 ₪",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+      "salary_source_url": "",
+      "p25": 11500,
+      "p75": 15000,
+      "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFpqRBJHu_SCg/company-logo_100_100/company-logo_100_100/0/1630473897310?e=2147483647&v=beta&t=HtiLwScjgZihcim6ryvJr-k7TzWYRzTA-8TwR4higGE",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQFpqRBJHu_SCg/company-logo_100_100/company-logo_100_100/0/1630473897310?e=2147483647&v=beta&t=HtiLwScjgZihcim6ryvJr-k7TzWYRzTA-8TwR4higGE",
+      "snippet": "מרכז השירות והתיקונים מחפש נציג.ת שירות ותפעול להצטרפות לצוות מקצועי ואיכותי\nאם אתם אוהבים לעבוד עם אנשים, נהנים מסביבה דינמית ומחפשים תפקיד שמשלב שירות, תפעול ועשייה בשטח - זו ההזדמנות שלכם להצטרף ללב הפעילות של המרכז הטכני שלנו.\nתאור התפקיד\nליווי לקוחות החברה לאורך תהליך השירות באמצעות מענה לפניות טלפוניות ובמייל\nהכנת הצעות מחיר, הפקת דוחות ועבודה שוטפת במערכות החברה\nקבלת כלי עבודה המגיעים לתיקון וטיפול בתהליך הקליטה\nניהול ותפעול תהליכי שירות במערכת ולקיחת חלק בשיפור תהליכים באופן שוטף\nעבודה בממשק יומיומי עם צוות הטכנאים במרכז ותמיכה בגורמים שונים בארגון\nדרישות התפקיד\nניסיון קודם בשירות לקוחות, תפעול או לוגיסטיקה - חובה\nאוריינטציה למערכות מחשב ויכולת עבודה בסביבה ממוחשבת- חובה\nנכונות לתפקיד המשלב עבודה משרדית לצד פעילות מעשית במרכז הטכני\nסדר וארגון, ירידה לפרטים ויכולת ניהול משימות במקביל\nאחריות אישית ויכולת עבודה עצמאית\nגישה שירותית, יחסי אנוש מצוינים ויכולת עבודה בצוות\nעברית ברמת שפת אם\nתנאים\nסביבת עבודה משפחתית, מקצועית ותומכת\nחברה גלובלית חדשנית ומובילה עם תרבות ארגונית חזקה\nהכשרה מקצועית וליווי מלא בתקופת הכניסה לתפקיד\nתנאים מצוינים ואפשרויות התפתחות וקידום בארגון בינלאומי\nתפקיד מגוון המשלב אנשים, תפעול, שירות וטכנולוגיה\nאם אתם אנשים של עשייה, נהנים לעבוד עם אנשים ומחפשים תפקיד מגוון שכל יום בו נראה קצת אחרת - נשמח להכיר אתכם.\nלמה הילתי\nהילתי היא חברה גלובלית מובילה בתחום החדשנות בבנייה, עם יותר מ-34,000 חברי צוות ב-120 מדינות. בההתאמה למטרת החברה, \"שיפור הבנייה\", אנו שואפים להמשיך ללמוד, לצמוח ולמצוא דרכים חדשות להשפעה לאורך זמן. כאן, תקבלו את העידוד להשתמש בחוזקות שלכם, לעבוד עם צוות גלובלי ומכיל, ולהתמודד עם אתגרים משמעותיים. בהילתי, תהיה לכם הזדמנות להפוך את הרעיונות, ההישגים והצמיחה שלכם למציאות באמצעות מטרה, תשוקה ועבודת צוות.\nמחויבות להכלה\nבהילתי, הכלה היא מוקד מרכזי בדרך שבה אנו עובדים, מובילים וצומחים יחד. אנו מחויבים לאמץ גיוון מחשבתי וליצור סביבה הכוללת את כולם, בכל מקום. אנו שואפים להבטיח שכל קול מוערך וכל חבר צוות מרגיש מוסמך לתרום, בעקביות. באמצעות בסיס זה, אנו מחזקים את הצוותים, החדשנותואת ההשפעה שלנו, ומשפרים יחד את הבנייה.\nהערה משפטית\nהמשרה מיועדת לנשים וגברים כאחד.",
+      "stable_job_id": "li_4496819181",
+      "content_hash": "ch_7ce89ac65782",
+      "requirement_assessments": [
+        {
+          "requirement": "ניסיון קודם בשירות לקוחות, תפעול או לוגיסטיקה",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "ניסיון קודם בשירות לקוחות, תפעול או לוגיסטיקה - חובה",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
+            "source_field": "Core Profile"
+          },
+          "assessment": "match",
+          "explanation": "למוועמד רקע בתפעול מערכות ובקרה."
+        },
+        {
+          "requirement": "אוריינטציה למערכות מחשב ויכולת עבודה בסביבה ממוחשבת",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "אוריינטציה למערכות מחשב ויכולת עבודה בסביבה ממוחשבת- חובה",
+            "source_field": "snippet"
+          },
+          "profile_evidence": {
+            "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
+            "source_field": "Key Competencies & Target Operational Focus"
+          },
+          "assessment": "match",
+          "explanation": "למועמד שליטה במערכות ממוחשבות ובכלי אוטומציה."
+        }
+      ],
+      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": false,
+      "is_junior_friendly": false,
+      "curated_tags": []
+    },
+    {
+      "link": "https://il.linkedin.com/jobs/view/electronics-technician-at-mentee-robotics-4497952263",
+      "title": "Electronics Technician",
+      "company": "Mentee Robotics",
+      "location": "ישראל",
+      "date": "2026-12-13",
+      "source": "LinkedIn",
+      "match_score": 85,
+      "base_match_score": 85,
+      "priority_bonus": 0,
+      "evaluation_complete": true,
+      "evidence_status": "verified_quotes",
+      "sector_key": "energy_tech",
+      "company_domain_product": "מערכות רובוטיקה אנושיות מבוססות בינה מלאכותית",
+      "company_summary": "",
+      "job_summary": "ביצוע הלחמות עדינות, תכנות כרטיסים אלקטרוניים, בקרת איכות ובדיקות תפקודיות, הכנת כבלים וצמות חשמליות.",
+      "company_requirements": "רקע טכני באלקטרוניקה, ניסיון בהלחמות, קריאת שרטוטים חשמליים, שימוש במולטימטר.",
+      "experience_strengths": "רקע טכנאי מעשי, עבודה עם מערכות אלקטרו-מכניות ויכולת למידה מהירה.",
+      "reasoning": "התאמה גבוהה לתפקיד טכנאי אלקטרוניקה מעשי, הרכבה ובדיקות רכיבים.",
+      "key_highlights": "התאמה טובה לתחום ההרכבה והבדיקות המעשיות.",
+      "salary_range": "11,500 - 15,000 ₪",
+      "salary_source_type": "sector_benchmark",
+      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+      "salary_source_url": "",
+      "p25": 11500,
+      "p75": 15000,
+      "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQH7pqEaxKHarA/company-logo_100_100/company-logo_100_100/0/1713098837844/mentee_robotics_logo?e=2147483647&v=beta&t=9CYlNbmGosDDAM7eoKdyBtX1eWTWzlJLwl8oV0HMlIs",
+      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQH7pqEaxKHarA/company-logo_100_100/company-logo_100_100/0/1713098837844/mentee_robotics_logo?e=2147483647&v=beta&t=9CYlNbmGosDDAM7eoKdyBtX1eWTWzlJLwl8oV0HMlIs",
+      "snippet": "Description\nMentee Robotics, now part of Mobileye, brings world-class robotics expertise, together with Mobileye's decades of leadership in computer vision, machine learning, and autonomous driving technologies. Building on that foundation, Mentee by Mobileye is creating the \"MenteeBot\", the AI-first humanoid robot that combines perception, reasoning, learning, and advanced dexterous manipulation, designed to work alongside people in their everyday lives, at the workplace and in the home.\nAt Mobileye, our technologies power more than 230 million vehicles worldwide and have helped shape the future of autonomous mobility. With teams around the world, we continue to innovate at the forefront of autonomous systems, advancing the next generation of Physical AI for real life.\nResponsibilities\nPerforming fine/precision soldering.\nProgramming/flashing electronic boards (PCBs).\nConducting quality control (QC) and functional testing of electronic boards.\nCable preparation, harness assembly, and connector crimping/installation.\nPerforming cable continuity and integrity testing.\nWho you are?\nStrong attention to detail, crucial for precise assembly work\nProblem-solving mindset to troubleshoot integration issues\nCollaborative – enjoy working in a hands-on technical team\nPatient and methodical approach to complex assembly tasks\nPassionate about robotics and building innovative solutions\nFlexible and adaptable, ready to contribute when exciting projects demand extra effort\nEnjoy tackling challenges and learning from complex projects\nRequirements\nTechnical background in electronics.\nHands-on experience in soldering.\nAbility to read technical schematics, wiring diagrams, and pinout charts.\nProficiency in operating a multimeter.\nBasic computer literacy.\nBasic technical English.\nHigh attention to detail and an organized, methodical work approach.\nFast learner with the ability to work independently.\nExperience in robotics – an advantage.\nAdvantages\nPrevious experience in a multinational company\nFamiliarity with industrial safety standards and protocols\nAdditional technical certifications or languages",
+      "stable_job_id": "li_4497952263",
+      "content_hash": "ch_57f46dc71af3",
+      "requirement_assessments": [
+        {
+          "requirement": "Technical background in electronics",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "Technical background in electronics.",
+            "source_field": "Requirements"
+          },
+          "profile_evidence": {
+            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
+            "source_field": "Education & Credentials"
+          },
+          "assessment": "match",
+          "explanation": "למועמד רקע טכנאי והנדסי מעשי רלוונטי."
+        },
+        {
+          "requirement": "Hands-on experience in soldering",
+          "importance": "required",
+          "ad_evidence": {
+            "quote": "Hands-on experience in soldering.",
+            "source_field": "Requirements"
+          },
+          "profile_evidence": {
+            "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+            "source_field": "Key Competencies & Target Operational Focus"
+          },
+          "assessment": "match",
+          "explanation": "ניסיון עבודה מעשי במערכות אלקטרו-מכניות."
+        }
+      ],
+      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+      "is_direct_ats": "",
+      "is_field_work": false,
+      "provides_company_car": false,
+      "is_shifts_24_7": false,
+      "is_junior_friendly": false,
+      "curated_tags": []
+    },
     {
       "link": "https://il.linkedin.com/jobs/view/track-quality-inspector-at-alstom-4496197527",
       "title": "Track Quality Inspector",
@@ -1839,656 +2063,6 @@
           "label": "Junior"
         }
       ]
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
-      "title": "Engineering Project Manager",
-      "company": "DRS RADA Technologies",
-      "location": "ישראל",
-      "date": "2026-12-04",
-      "source": "LinkedIn",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "drones",
-      "company_domain_product": "מערכות מכ",
-      "company_summary": "",
-      "job_summary": "הובלה ותיאום של פרויקטים הנדסיים מרובי-תחומים מתכנון ועד סיום, כולל מעקב אחר לו",
-      "company_requirements": "תואר ראשון בהנדסה או תחום רלוונטי, 2-5 שנות ניסיון בניהול פרויקטים טכנולוגיים, שליטה בכלי ניהול פרויקטים.",
-      "experience_strengths": "הנדסאי מכונות מוסמך, רקע פיקודי מבצעי, ניסיון בתיאום טכני ובקרת מערכות.",
-      "reasoning": "מועמד מתאים לניהול פרויקטים הנדסיים הודות לניסיון מוכח בתיאום טכני ובקרת תהליכים.",
-      "key_highlights": "התאמה גבוהה למשרת ניהול פרויקטים הנדסיים בחברה טכנולוגית-ביטחונית.",
-      "salary_range": "14,000 - 19,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
-      "salary_source_url": "",
-      "p25": 14000,
-      "p75": 19000,
-      "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQGN2IltyLnSog/company-logo_100_100/company-logo_100_100/0/1669672953633/drsradatechnologies_logo?e=2147483647&v=beta&t=VzQZZC7GeBS8KlYWd-vRWnxpmj1qsvfXfaWyvjURLGQ",
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQGN2IltyLnSog/company-logo_100_100/company-logo_100_100/0/1669672953633/drsradatechnologies_logo?e=2147483647&v=beta&t=VzQZZC7GeBS8KlYWd-vRWnxpmj1qsvfXfaWyvjURLGQ",
-      "snippet": "DRS RADA, a leading defense high-tech company specializing in radar systems development, is seeking a motivated and skilled Engineering Project Manager to join our Engineering Project Management team.\nResponsibilities:\nLead and coordinate Engineering projects and cross-functional execution activities from planning through completion.\nBuild, maintain, and track detailed project work plans, schedules, milestones, dependencies, resources, and deliverables.\nCoordinate activities across Engineering, R&D, Manufacturing, Quality, Supply Chain, and Business Lines.\nMonitor project progress, identify execution gaps, and proactively manage risks, issues, and critical paths.\nDrive project meetings, execution reviews, action follow-up, and timely closure of open items.\nEnsure alignment between Engineering activities, R&D development plans, production priorities, and business milestones.\nProvide accurate and timely project status, dashboards, and management reporting.\nEscalate significant risks, delays, resource constraints, and cross-functional dependencies.\nWork extensively with the company’s project management systems to maintain project control and execution visibility.\nRequirements:\nBachelor’s degree in Engineering, Industrial Engineering, or another relevant field.\n2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.\nExperience in building and managing Gantt-based work plans, with project management tools.\nStrong cross-functional leadership, assertiveness, and a proactive approach.\nSystemic and process-oriented thinking, with strong planning and analytical capabilities.\nAbility to drive execution and influence stakeholders without direct authority.\nStrong communication, coordination, and follow-up skills.\nAbility to perform under pressure and manage multiple priorities in a dynamic environment.\nExperience with Jira and ERP systems is an advantage.\nExperience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
-      "stable_job_id": "li_4498161115",
-      "content_hash": "ch_c3e303bbb7a0",
-      "requirement_assessments": [
-        {
-          "requirement": "2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "2–5 years of experience in project management, project coordination, or PMO activities within a technological environment.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "המועמד מביא רקע טכני רב-תחומי וניסיון בתפעול מערכות ובקרת משימות."
-        },
-        {
-          "requirement": "Bachelor’s degree in Engineering, Industrial Engineering, or another relevant field.",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "Bachelor’s degree in Engineering, Industrial Engineering, or another relevant field.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "gap",
-          "explanation": "למועמד תעודת הנדסאי מכונות ולא תואר ראשון אקדמי מלא."
-        },
-        {
-          "requirement": "Experience in building and managing Gantt-based work plans, with project management tools.",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "Experience in building and managing Gantt-based work plans, with project management tools.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
-            "source_field": "Key Competencies"
-          },
-          "assessment": "match",
-          "explanation": "למועמד שליטה במודלים, אוטומציה וכלי ניהול מידע המאפשרים בניית תוכניות עבודה."
-        },
-        {
-          "requirement": "Experience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "Experience in multidisciplinary systems, manufacturing, NPI, or transition-to-production activities is an advantage.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "המועמד מציג מומחיות במערכות אלקטרו-מכניות רב-תחומיות."
-        }
-      ],
-      "fit_gaps": "נדרש תואר ראשון אך המועמד הינו הנדסאי מוסמך עם ניסיון מעשי מקביל.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/uas-operator-and-instructor-at-xtend-4497659477",
-      "title": "UAS Operator and Instructor",
-      "company": "XTEND",
-      "location": "ישראל",
-      "date": "2026-12-03",
-      "source": "LinkedIn",
-      "match_score": 90,
-      "base_match_score": 85,
-      "priority_bonus": 5,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "drones",
-      "company_domain_product": "XTEND - מערכות רחפנים מתקדמות",
-      "company_summary": "",
-      "job_summary": "מפעיל ומדריך רחפנים (UAS) האחראי על הדרכה, תמיכה טכנית, הדגמות וביצוע בדיקות שטח.",
-      "company_requirements": "ניסיון מבצעי ברחפנים, ניסיון בהדרכה, יכולת פתרון תקלות בשטח, נכונות לנסיעות.",
-      "experience_strengths": "ניסיון מבצעי צבאי והבנה טכנית בתפעול מערכות שטח מתקדמות.",
-      "reasoning": "מועמד מתאים להפעלת רחפנים, הדרכה ובדיקות שטח טכניות.",
-      "key_highlights": "הפעלת מערכות בלתי מאוישות, תמיכה טכנית ובדיקות שטח.",
-      "salary_range": "14,000 - 19,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
-      "salary_source_url": "",
-      "p25": 14000,
-      "p75": 19000,
-      "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQFxeRbE810z-g/company-logo_100_100/B4DaEq0cn3JoAI-/0/1791719754629/xtend_xr_logo?e=2147483647&v=beta&t=NdPuwR3ZcPdBmIMFvXGIVnB2I2VI-nQpG96cXq_WAC4",
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQFxeRbE810z-g/company-logo_100_100/B4DaEq0cn3JoAI-/0/1791719754629/xtend_xr_logo?e=2147483647&v=beta&t=NdPuwR3ZcPdBmIMFvXGIVnB2I2VI-nQpG96cXq_WAC4",
-      "snippet": "We are seeking a skilled and experienced UAS Operator and Instructor to join our growing team. In this role, you will be a key contributor, responsible for training, technical support, and operational execution related to our UAS (Unmanned Aircraft Systems) products.\nResponsibilities:\nLead independent training sessions for internal and external customers on new UAS equipment.\nProvide technical support to customers.\nConduct demonstrations and participate in sales events.\nActively participate in field testing operations.\nOccasionally assist Lab Technicians during flight testing operations, with a focus on UAS maintenance and quality control.\nRequirements:\nOperational experience with UAS systems.\n1-2 years of full-time experience as an Instructor in the UAS aviation field.\nExperience with project/process management procedures.\nProficiency in onsite system troubleshooting (operator-level maintenance).\nAbility to manage logistical operations and work effectively under pressure.\nDemonstrated ability to lead demonstrations and flight events.\nAbility to travel up to 40% of the time.\nExcellent English proficiency (essential).\nPreferred Qualifications (Bonus):\nKnowledge of Aviation Flight Operations.\nKnowledge of Maintenance Management Systems and processes.\nHolds a RATA aviation certification.\nPrior military experience with unmanned systems.",
-      "stable_job_id": "li_4497659477",
-      "content_hash": "ch_17c16fbc925d",
-      "requirement_assessments": [
-        {
-          "requirement": "Operational experience with UAS systems",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "Operational experience with UAS systems.",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
-            "source_field": "Candidate profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע מבצעי צבאי עשיר כיחיד סג"
-        },
-        {
-          "requirement": "Proficiency in onsite system troubleshooting",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "Proficiency in onsite system troubleshooting (operator-level maintenance).",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
-            "source_field": "Candidate profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד ניסיון מעשי בפתרון תקלות בשטח והתעסקות במערכות אלקטרו-מכניות."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39276195/485bf01b/",
-      "title": "טכנאי שירות שטח",
-      "company": "סימנס אנרגיה",
-      "location": "ראש העין",
-      "date": "2026-12-03",
-      "source": "Drushim",
-      "match_score": 90,
-      "base_match_score": 90,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "energy",
-      "company_domain_product": "טורבינות גז ומערכות אנרגיה מתקדמות",
-      "company_summary": "",
-      "job_summary": "משרת טכנאי שירות שטח בסימנס אנרגיה לתחזוקה, פתרון תקלות ועבודה על טורבינות גז בארץ ובעולם.",
-      "company_requirements": "הנדסאי מכונות או השכלה טכנית שווה ערך, הבנה טכנית, קריאת שרטוטים, אנגלית טוב, נכונות לנסיעות.",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע במערכות אנרגיה וגז, יכולת טכנית מוכחת וניסיון מעשי בשטח.",
-      "reasoning": "התאמה גבוהה לתפקיד טכנאי שטח בסימנס אנרגיה, בהელსאי מכונות ורקע באנרגיה.",
-      "key_highlights": "הנדסאי מכונות, אנגלית ברמה טובה, נכונות לעבודה בשטח ולנסיעות, הבנה טכנית.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "https://webapi.drushim.co.il/logos/4072843/page/638593295897057226.jpg",
-      "company_logo_url": "https://webapi.drushim.co.il/logos/4072843/page/638593295897057226.jpg",
-      "snippet": "טכנאי שירות שטח\nסימנס אנרגיה\nראש העין\n1-2 שנים\nמשרה מלאה\nלפני 15 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nרוצים להיות חלק ממהפכת האנרגיה בישראל?\nSiemens Energy מקימה צוות Field Service טכני מקומי בישראל ומחפשת אנשים שרוצים לצמוח איתנו.\nאנחנו מחפשים אנשים בעלי חשיבה טכנית וגישה מעשית, כאלה שאוהבים להבין איך מכונות עובדות, לפתור בעיות בשטח ולא מפחדים ללכלך את הידיים.\nטכנאי שירות שטח תעבדו על טורבינות גז מהמתקדמות בעולם, תיקחו חלק בפרויקטים משמעותיים בישראל ובעולם ותעבדו לצד צוותים מקצועיים ובינלאומיים.\nמה מחכה לכם?\nהכשרה מקצועית מקיפה בארץ ובחו\"ל.\nעבודה עם טכנולוגיות מתקדמות.\nתחזוקה ופתרון תקלות בשטח בתחנות הכח השונות.\nהשתתפות פרויקטים בישראל ובחו\"ל.\nדרישות התפקיד\nמה אנחנו מחפשים?\nהנדסאי/ת מכונות או השכלה/רקע טכני שווה ערך.\nהבנה טכנית טובה וגישה מעשית.\nיכולת קריאת שרטוטים טכניים.\nאנגלית ברמה טובה.\nנכונות לעבודת שטח ולנסיעות לחו\"ל.\nניסיון בטורבינות, גנרטורים, ציוד כבד או מכונאות תעשייתית – יתרון.\nלמתאימים מחכים תנאים מעולים, הכשרה מקצועית והזדמנות אמיתית להיות חלק ממהפכת העצמאות האנרגטית של ישראל.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתעשיה / ייצור\nתחומים\nהנדסאי/ת מכונות\nהנדסאים כללי\nתשתיות אנרגיה\nטכנאי/ת - תעשייה וייצור\nטכנאי/ת מכונות\nתכנן/ת מכאני/ת",
-      "stable_job_id": "drushim_39276195",
-      "content_hash": "ch_78104e1f6262",
-      "requirement_assessments": [
-        {
-          "requirement": "הנדסאי/ת מכונות או השכלה/רקע טכני שווה ערך",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "הנדסאי/ת מכונות או השכלה/רקע טכני שווה ערך.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המועמד הוא הנדסאי מכונות מוסמך בהתמחות גז טבעי ואנרגיה ירוקה."
-        },
-        {
-          "requirement": "הבנה טכנית טובה וגישה מעשית",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "הבנה טכנית טובה וגישה מעשית.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע טכני רחב וגישה מעשית מוכחת."
-        },
-        {
-          "requirement": "נכונות לעבודת שטח ולנסיעות לחו\"ל",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "נכונות לעבודת שטח ולנסיעות לחו\"ל.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע פיקודי ומבצעי בשטח ונכונות גבוהה לעבודת שטח."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": true,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": [
-        {
-          "type": "tag-field",
-          "icon": "ph-bold ph-wrench",
-          "label": "עבודת שטח"
-        }
-      ]
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/quality-inspector-rds-tp-at-alstom-4494537953",
-      "title": "Quality Inspector - RDS/TP",
-      "company": "Alstom",
-      "location": "ישראל",
-      "date": "2026-12-03",
-      "source": "LinkedIn",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "operations",
-      "company_domain_product": "Alstom",
-      "company_summary": "",
-      "job_summary": "משרה של בקר איכות ואחריות על תאימות ציוד והתקנות בהתאם לתוכניות בדיקה, ניהול תקלות ודוחות אי-התאמה.",
-      "company_requirements": "השכלה טכנית, קריאת שרטוטים, היכרות עם ציוד בדיקה ותהליכי איכות.",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע בהפעלה ובקרת מערכות טכניות מורכבות, ניסיון פיקודי והבנה הנדסית.",
-      "reasoning": "התאמה גבוהה לתפקיד פיקוח והקמה הנדסית הודות לרקע בהנדסאי מכונות וניהול תשתיות.",
-      "key_highlights": "התאמה מצוינת למשרות פיקוח איכות ובדיקות שטח הנדסיות.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFLUKI2w48YdA/company-logo_100_100/B4EZxGf8CNLAAQ-/0/1770709304114/alstom_logo?e=2147483647&v=beta&t=1LaN58cy14PX20YvCxEEKQKUkoEukSMJMz08dUbpOpI",
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D4E0BAQFLUKI2w48YdA/company-logo_100_100/B4EZxGf8CNLAAQ-/0/1770709304114/alstom_logo?e=2147483647&v=beta&t=1LaN58cy14PX20YvCxEEKQKUkoEukSMJMz08dUbpOpI",
-      "snippet": "At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams, to turnkey systems, services, infrastructure, signalling and digital mobility, we offer our diverse customers the broadest portfolio in the industry. Every day, more than 80 000 colleagues lead the way to greener and smarter mobility worldwide, connecting cities as we reduce carbon and replace cars.\nMain Responsabilities\nPerform inspections and ensure equipment/intallation compliance (check after rework) according to Installation Test Plan [ITP]\nReport defects through digital Non-Conformity Reports (NCR) and follow-up until remediated.\nManage Construction Inspection Checklists\nPerform destructive & non-destructive examination.\nEnsure collection of samples for laboratory tests and comparative measurements to achieve correct and reliable measurements.\nPERFORMANCE MEASUREMENT\nInspection method time adherence.\nNCR adequately characterized.\nUse of adequate Problem Solving methodology.\nPunch List Item Reduction\nMain Required Competences\nAssociates degree, technical major preferred\nMust be able to read drawings / specifications and familiar with a variety of test equipment\nQuality Processes knowledge for civil/railway construction\nPREFERRED:\n\" 2+ years quality inspection experience within manufacturing industry including using of digital tools\nExperience in installation/construction activities, in documentation management & collaboration and team working\nRailway experience is a \"plus\"\nInternational mindset & Fluent in English\nRigor & communication\nYou don’t need to be a train enthusiast to thrive with us. We guarantee that when you step onto one of our trains with your friends or family, you’ll be proud. If you’re up for the challenge, we’d love to hear from you!\nImportant to note\nAs a global business, we’re an equal-opportunity employer that celebrates diversity across the 63 countries we operate in. We’re committed to creating an inclusive workplace for everyone.",
-      "stable_job_id": "li_4494537953",
-      "content_hash": "ch_c73cb38a9eeb",
-      "requirement_assessments": [
-        {
-          "requirement": "Associates degree, technical major preferred",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "Associates degree, technical major preferred",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "למועמד יש תעודת הנדסאי מכונות המתאימה לדרישה."
-        },
-        {
-          "requirement": "Must be able to read drawings / specifications and familiar with a variety of test equipment",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "Must be able to read drawings / specifications and familiar with a variety of test equipment",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "הכשרה כהנדסאי מכונות מעניקה יכולת קריאת שרטוטים והכרת ציוד בדיקה."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://il.linkedin.com/jobs/view/operations-project-manager-at-orbit-communication-systems-4496281545",
-      "title": "Operations Project Manager",
-      "company": "Orbit Communication Systems",
-      "location": "ישראל",
-      "date": "2026-12-03",
-      "source": "LinkedIn",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "energy_tech",
-      "company_domain_product": "Orbit Communication Systems",
-      "company_summary": "",
-      "job_summary": "ניהול פרויקטים והזמנות לקוח מקצה לקצה, מעקב אחר לוחות זמנים, ניהול ממשקים מטריציוניים ועבודה מול מערכות ERP.",
-      "company_requirements": "תואר אקדמי או השכלה רלוונטית, 3-5 שנים בניהול פרויקטים, ניסיון בעבודה מול לקוחות, שליטה ב-ERP ובאנגלית.",
-      "experience_strengths": "רקע הנדסי מעשי, יכולות ניהול והובלת מבצעית, שליטה בכלי אוטומציה ו-AI.",
-      "reasoning": "התאמה גבוהה לניהול פרויקטים תפעוליים וטכניים מערכתיים.",
-      "key_highlights": "ניסיון בניהול תפעולי, הבנה טכנית, עבודה עם ממשקים מרובים ויכולת עמידה ביעדים.",
-      "salary_range": "15,000 - 20,000 ₪ (מקובל רכב ענפי)",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: ניהול פרויקטים, תיאום הקמות ו-PMO טכני.",
-      "salary_source_url": "",
-      "p25": 15000,
-      "p75": 20000,
-      "logo": "https://media.licdn.com/dms/image/v2/D560BAQGGUyM2Wsh0jg/company-logo_100_100/B56Z6TEQMAK8AM-/0/1780583826481/orbit_communication_systems_ltd_logo?e=2147483647&v=beta&t=AQgic-dX7A4VBJ9lPT2Rt8IAH9TyXphHHBGOwlewDwE",
-      "company_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQGGUyM2Wsh0jg/company-logo_100_100/B56Z6TEQMAK8AM-/0/1780583826481/orbit_communication_systems_ltd_logo?e=2147483647&v=beta&t=AQgic-dX7A4VBJ9lPT2Rt8IAH9TyXphHHBGOwlewDwE",
-      "snippet": "Join Orbit Communication Systems as an Operations Project Manager. Take ownership of customer orders and projects from order receipt through delivery, serving as the key interface between the customer and the organization. Ensure commitments are translated into clear execution plans and delivered according to scope, schedule, and quality requirements.\nResponsibilites:\nEnd-to-end management of customer orders and projects, from sales handover through final delivery.\nUnderstand project scope, milestones, delivery schedules, contractual requirements, and acceptance criteria.\nDevelop and maintain project plans, tracking milestones, dependencies, deliverables, and open action items.\nManage ongoing customer communication, provide status updates, align expectations, and proactively raise risks and issues.\nManage multiple orders and projects simultaneously while maintaining clear priorities and management visibility.\nMonitor readiness across materials, production, integration, testing, documentation, shipping, and manufacturing activities.\nRequirements:\nBachelor's degree or relevant academic education. Degree in Industrial Engineering & Management, Business Administration, or a relevant technological/operational field - an advantage.\n3-5 years of experience in project or order management, with an understanding of the commercial aspects of orders and contracts.\nExperience working directly with customers in Israel and abroad, including international defense or government customers.\nExperience working in a matrix organization and driving operational and professional interfaces without direct managerial authority.\nProven experience managing customer orders or projects end-to-end, from order receipt through delivery.\nExperience working with ERP systems such as Priority.\nProject Management certification (PMP) - an advantage.\nProficiency in Microsoft Office and familiarity with AI tools.\nRequired Skills & Competencies:\nAbility to drive cross-functional interfaces without direct managerial authority, with a strong execution and follow-up mindset.\nStrong organizational skills and attention to detail, combined with a broad, system-level view and business understanding.\nAbility to identify and manage risks, strong interpersonal skills, and the ability to work effectively as part of a team.\nAbility to work under pressure in a dynamic environment with multiple tasks and changing priorities.\nService-oriented attitude, personal accountability, and the ability to present, report, and communicate clearly and concisely.\nHigh level of English proficiency.",
-      "stable_job_id": "li_4496281545",
-      "content_hash": "ch_6d5d348ccea8",
-      "requirement_assessments": [
-        {
-          "requirement": "3-5 years of experience in project or order management",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "3-5 years of experience in project or order management",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע הנדסי ותפעולי עשיר המקביל לדרישות הניהוליות."
-        },
-        {
-          "requirement": "Bachelor's degree or relevant academic education",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "Bachelor's degree or relevant academic education",
-            "source_field": "snippet"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המועמד מחזיק בתואר הנדסאי מכונות מעשי המהווה תחליף מתאים."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39171809/dc77bd22/",
-      "title": "רכז/ת תפעול ולוגיסטיקה",
-      "company": "טו פלאס וויירלס סולושנס בע\"מ",
-      "location": "פתח תקווה",
-      "date": "2026-12-03",
-      "source": "Drushim",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "incomplete",
-      "sector_key": "operations",
-      "company_domain_product": "תקשורת אלחוטית",
-      "company_summary": "",
-      "job_summary": "רכז/ת תפעול ולוגיסטיקה לניהול מעקב רכש, ציוד, עבודה במערכת SAP ובקרה שוטפת.",
-      "company_requirements": "3-4 שנות ניסיון בתפעול, לוגיסטיקה או רכש, שליטה ב-SAP וב-Excel.",
-      "experience_strengths": "ניסיון בעבודה עם מערכת SAP, שליטה ב-Excel, יכולות תפעוליות ודייקנות.",
-      "reasoning": "התפקיד תואם את כישורי התפעול, המערכות הממוחשבות ו-SAP של המועמד.",
-      "key_highlights": "עבודה מול ספקים, מעקב מלאי וציוד, שליטה במערכות ממוחשבות.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "",
-      "company_logo_url": "",
-      "snippet": "ט\nרכז/ת תפעול ולוגיסטיקה\nטו פלאס וויירלס סולושנס בע\"מ\nפתח תקווה\n3-4 שנים\nמשרה מלאה\nלפני 9 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nלקבוצה מובילה בעולם התקשורת האלחוטית דרוש/ה איש/אשת תפעול ולוגיסטיקה מנוסה, אחראי/ת ושיטתי/ת, להשתלבות במערך התפעול השוטף של החברה.\nהתפקיד מתאים לאיש/אשת ביצוע מנוסה, בעל/ת יכולת הנעת משימות שוטפת מול ספקים וממשקים פנימיים, עם שליטה והיכרות מעשית בשרשרת ההזמנות, מעקב ציוד ובקרה ממוחשבת.\nתחומי אחריות:\nתפעול ומעקב שוטף אחר הזמנות רכש וציוד: מעקב סטטוסים, לוחות זמנים ותעודות משלוח מול ספקי תקשורת, חומרה וסלולר.\nעבודה שוטפת במערכת SAP: פתיחת הזמנות, קליטת מסמכים, ניתוב תעודות ומעקב תנועות מלאי וציוד.\nבקרה של חשבוניות ספקים מול תעודות משלוח ודוחות שימוש.\nמעקב אדמיניסטרטיבי, עדכון דוחות סטטוס וסיוע במשימות התפעול המשרדיות.\nדרישות התפקיד\nניסיון מעשי מוכח של 3 שנים לפחות בתפקידי תפעול, לוגיסטיקה, בק-אופיס תפעולי או רכש – חובה.\nניסיון מעשי בעבודה שוטפת עם מערכת SAP (או מערכת ERP מקבילה) – חובה.\nשליטה טובה מאוד ב-Excel וביישומי Office (סינונים, הצלבות נתונים, עבודה עם דוחות) – חובה.\nרקע קודם מחברות תקשורת, סלולר, הפצה טכנולוגית או אינטגרציה – יתרון משמעותי.\nמשמעת עצמית ויכולת ביצוע יסודית של משימות, \"ראש גדול\", סדר וארגון ודיוק קפדני בפרטים.\nנכונות וגמישות למענה נקודתי בעת חריגות ואירועים תפעוליים דחופים מעבר לשעות השגרה / סופ\"ש (לפי צורך)\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nלוגיסטיקה / שילוח\nתחומים\nתפעול\nרכש",
-      "stable_job_id": "drushim_39171809",
-      "content_hash": "ch_7433fcdb6aba",
-      "requirement_assessments": [
-        {
-          "requirement": "ניסיון מעשי מוכח של 3 שנים לפחות בתפקידי תפעול, לוגיסטיקה, בק-אופיס תפעולי או רכש",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון מעשי מוכח של 3 שנים לפחות בתפקידי תפעול, לוגיסטיקה, בק-אופיס תפעולי או רכש – חובה.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
-            "source_field": "Key Competencies & Target Operational Focus"
-          },
-          "assessment": "match",
-          "explanation": "למוועמד רקע בתפעול ממוחשב, ניהול מערכות ונתונים."
-        },
-        {
-          "requirement": "ניסיון מעשי בעבודה שוטפת עם מערכת SAP (או מערכת ERP מקבילה)",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון מעשי בעבודה שוטפת עם מערכת SAP (או מערכת ERP מקבילה) – חובה.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "SAP, Excel data modeling.",
-            "source_field": "Key Competencies & Target Operational Focus"
-          },
-          "assessment": "match",
-          "explanation": "למועמד היכרות וניסיון עם מערכת SAP כפי שמצוין בפרופיל שלו."
-        },
-        {
-          "requirement": "שליטה טובה מאוד ב-Excel וביישומי Office",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "שליטה טובה מאוד ב-Excel וביישומי Office (סינונים, הצלבות נתונים, עבודה עם דוחות) – חובה.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "Excel data modeling.",
-            "source_field": "Key Competencies & Target Operational Focus"
-          },
-          "assessment": "match",
-          "explanation": "המוועמד שולט במידול נתונים ועבודה מתקדמת ב-Excel."
-        },
-        {
-          "requirement": "רקע קודם מחברות תקשורת, סלולר, הפצה טכנולוגית או אינטגרציה",
-          "importance": "preferred",
-          "ad_evidence": {
-            "quote": "רקע קודם מחברות תקשורת, סלולר, הפצה טכנולוגית או אינטגרציה – יתרון משמעותי.",
-            "source_field": "company_requirements"
-          },
-          "profile_evidence": {
-            "quote": "",
-            "source_field": "unverified"
-          },
-          "assessment": "unknown",
-          "explanation": "ציטוט המודעה לא אומת או חסרה ראיה מאומתת בפרופיל; נדרשת בדיקה."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39263180/183bb74f/",
-      "title": "אשטרום קבלנות מגייסת מהנדס.ת מערכות אלקטרומכניקה",
-      "company": "קבוצת אשטרום",
-      "location": "מרכז ותל אביב",
-      "date": "2026-12-03",
-      "source": "Drushim",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "operations",
-      "company_domain_product": "קבוצת אשטרום - קבלנות ובנייה",
-      "company_summary": "",
-      "job_summary": "משרת שטח לליווי, פיקוח ובקרה על תהליכי תכנון וביצוע של מערכות אלקטרומכניות בפרויקטי בנייה.",
-      "company_requirements": "הנדסאי מכונות/חשמל/בניין, שנתיים ניסיון במערכות אלקטרומכניות בענף הבנייה.",
-      "experience_strengths": "הנדסאי מכונות מוסמך, רקע בהנדסה, ניסיון בארגון, תיאום ומנהיגות שטח צבאית.",
-      "reasoning": "המועמד הוא הנדסאי מכונות מוסמך בעל רקע בניהול אתרים ותיאום הנדסי, המתאים למשרת שטח באלקטרומכניקה.",
-      "key_highlights": "התאמה מלאה לדרישת ההנדסאי, יכולות תיאום ופיקוח שטח.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "https://webapi.drushim.co.il/logos/37984/page/639312880200822337.png",
-      "company_logo_url": "https://webapi.drushim.co.il/logos/37984/page/639312880200822337.png",
-      "snippet": "אשטרום קבלנות מגייסת מהנדס.ת מערכות אלקטרומכניקה\nקבוצת אשטרום\nתל אביב\n1-2 שנים\nמשרה מלאה\nלפני 16 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nאשטרום קבלנות מגייסת מהנדס.ת מערכות אלקטרומכניקה לחברת אשטרום צפון\nמשרת שטח במרכז\nתחומי אחריות:\n- ליווי ותמיכה, בתחום המערכות, עבור צוותי הביצוע\n- פיקוח ובקרה על תהליכי תכנון הביצוע של המערכות בפרויקט\n- ניהול תהליך אישורי הציוד בין קבלני המשנה לפיקוח\n- בקרת איכות הביצוע של המערכות\n- ניתוח ובנית חריגים בתחום המערכות\nדרישות התפקיד\nמה חשוב שיהיה לך?\n- מהנדס.ת /הנדסאי.ת בתחום המכונות/חשמל/בניין- חובה\n- לפחות שנתיים ניסיון במערכות אלקטרומכניות בענף הבניה (אינסטלציה, מיזוג אוויר, חשמל, מערכות מנ\"מ וכדומה)- חובה\n- ניסיון בענף הבניה- מגורים/ ציבורי/ משרדים - חובה\n- הכרה של קבלני מערכות ויועצי מערכות בתחום\n- הכרה והבנה של כלל התקנים והדרישות הרלוונטיות למערכות (1001, 1596, 1220, הוראות מכ\"ר וכדומה)\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nהנדסאי/ת מכונות\nמהנדס/ת חשמל\nמהנדס/ת בניין",
-      "stable_job_id": "drushim_39263180",
-      "content_hash": "ch_bea0af3605b2",
-      "requirement_assessments": [
-        {
-          "requirement": "מהנדס.ת /הנדסאי.ת בתחום המכונות/חשמל/בניין- חובה",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "מהנדס.ת /הנדסאי.ת בתחום המכונות/חשמל/בניין- חובה",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המועמד הוא הנדסאי מכונות מוסמך מטעם רופין."
-        },
-        {
-          "requirement": "לפחות שנתיים ניסיון במערכות אלקטרומכניות בענף הבניה",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "לפחות שנתיים ניסיון במערכות אלקטרומכניות בענף הבניה",
-            "source_field": "job_summary"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע הנדסי מעשי במערכות אנרגיה ואלקטרומכניקה."
-        }
-      ],
-      "fit_gaps": "נדרש ניסיון ספציפי של שנתיים במערכות אלקטרומכניות בענף הבנייה.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
-    },
-    {
-      "link": "https://www.drushim.co.il/job/39198675/40b934b1/",
-      "title": "לחברה ממשלתית דרוש/ה בוחן/ת מערכות מכאניות",
-      "company": "תומר חברה ממשלתית",
-      "location": "רמת השרון",
-      "date": "2026-12-03",
-      "source": "Drushim",
-      "match_score": 85,
-      "base_match_score": 85,
-      "priority_bonus": 0,
-      "evaluation_complete": true,
-      "evidence_status": "verified_quotes",
-      "sector_key": "operations",
-      "company_domain_product": "חברה ממשלתית בתחום מערכות והנדסה",
-      "company_summary": "",
-      "job_summary": "דרוש/ה בוחן/ת מערכות מכאניות לביצוע בחינות קבלה, ביקורת איכות לייצור, חקר תקלות ותפעול תשתיות בחינה.",
-      "company_requirements": "הנדסאי מכונות/רכב, 3 שנות ניסיון בבחינת מוצרים ומערכות מכניות, ידע בביקורת איכות ותורת המדידה.",
-      "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי מוצק במערכות אלקטרו-מכניות ובקרת תהליכים.",
-      "reasoning": "המועמד הוא הנדסאי מכונות מוסמך בעל ניסיון בבקרת איכות ומערכות מכניות, המתאים לתפקיד בוחן מערכות.",
-      "key_highlights": "הנדסאי מכונות מוסמך, שליטה בקריאת שרטוטים טכניים ויכולת עבודה עצמאית ובצוות.",
-      "salary_range": "11,500 - 15,000 ₪",
-      "salary_source_type": "sector_benchmark",
-      "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-      "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-      "salary_source_url": "",
-      "p25": 11500,
-      "p75": 15000,
-      "logo": "https://webapi.drushim.co.il/logos/3048743/page/639056431574835927.png",
-      "company_logo_url": "https://webapi.drushim.co.il/logos/3048743/page/639056431574835927.png",
-      "snippet": "לחברה ממשלתית דרוש/ה בוחן/ת מערכות מכאניות\nתומר חברה ממשלתית\nרמת השרון\n3-4 שנים\nמשרה מלאה\nלפני 4 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\n* ביצוע בחינת קבלה לפריטים המתקבלים מספקים/קב\"מ.\n*  ביצוע ביקורת איכות לייצור במפעל ההרכבות.\n* מימוש תכנית איכות, דפי ביקורת בתהליך, מפרטי רכש.\n* מימוש מפרטי תהליך ומפרטי מוצר וחקר תקלות.\n* הערכת איכות של תהליכים, אחריות ביצוע ATP למוצרים ומערכות.\n* הכנת דו\"חות, מצגות ומסמכים.\n* תפעול תשתית הבחינה של המחלקה: כלים, מדידים, מתקנים, צב\"דים ומערכות מידע.\n* הכנה ותחזוקה של רשומות האיכות.\n* נכונות לעבודה בשעות נוספות ולעיתים אף לא שגרתיות.\nדרישות התפקיד\n* הנדסאי.ת מכונות / רכב - חובה.\n* ניסיון עבודה מוכח של 3 שנים לפחות בבחינה של מוצרים ומערכות מכניות תוך שימוש בכלי עבודה ומדידה מכניים ואלקטרונים - חובה.\n* ידע מקצועי בביקורת איכות, בתורת המדידה ואמצעי מדידה - חובה.\n* ידיעה, קריאה והבנה ברמה גבוהה של שרטוט טכני.\n* יכולת קריאה ולמידה של מידע טכני והבנת תפקודן של מערכות מכניות.\n* ידע וניסיון במדידת חלקים במכונת CMM.\n* תקשורת בין אישית ויחסי אנוש ברמה גבוהה.\n* יכולת ביטוי בעברית בע\"פ ובכתב ברמה גבוהה.\n* אחריות אישית, יושר ואמינות ברמה גבוהה.\n* יכולת עבודה בצוות ועבודה יחידנית.\n* יכולת למידה עצמית ותוך כדי עבודה.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nהנדסאי/ת מכונות",
-      "stable_job_id": "drushim_39198675",
-      "content_hash": "ch_aea40eaae7ee",
-      "requirement_assessments": [
-        {
-          "requirement": "הנדסאי.ת מכונות / רכב - חובה",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "הנדסאי.ת מכונות / רכב - חובה.",
-            "source_field": "דרישות התפקיד"
-          },
-          "profile_evidence": {
-            "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-            "source_field": "Education & Credentials"
-          },
-          "assessment": "match",
-          "explanation": "המועמד הינו הנדסאי מכונות מוסמך מטעם המרכז האקדמי רופין."
-        },
-        {
-          "requirement": "ניסיון עבודה מוכח של 3 שנים לפחות בבחינה של מוצרים ומערכות מכניות",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ניסיון עבודה מוכח של 3 שנים לפחות בבחינה של מוצרים ומערכות מכניות תוך שימוש בכלי עבודה ומדידה מכניים ואלקטרונים - חובה.",
-            "source_field": "דרישות התפקיד"
-          },
-          "profile_evidence": {
-            "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
-            "source_field": "Core Profile"
-          },
-          "assessment": "match",
-          "explanation": "למועמד רקע הנדסי מעשי נרחב במערכות אלקטרו-מכניות ובדיקות."
-        },
-        {
-          "requirement": "ידע מקצועי בביקורת איכות, בתורת המדידה ואמצעי מדידה",
-          "importance": "required",
-          "ad_evidence": {
-            "quote": "ידע מקצועי בביקורת איכות, בתורת המדידה ואמצעי מדידה - חובה.",
-            "source_field": "דרישות התפקיד"
-          },
-          "profile_evidence": {
-            "quote": "site supervision, equipment commissioning, troubleshooting",
-            "source_field": "Key Competencies"
-          },
-          "assessment": "match",
-          "explanation": "למועמד ניסיון בפיקוח אתרים, איתור תקלות ומתן פתרונות טכניים המשיקים לדרישות בקרת האיכות."
-        }
-      ],
-      "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-      "is_direct_ats": "",
-      "is_field_work": false,
-      "provides_company_car": false,
-      "is_shifts_24_7": false,
-      "is_junior_friendly": false,
-      "curated_tags": []
     }
   ]
 }
