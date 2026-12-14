@@ -2557,5 +2557,245 @@
     "p25": 11500,
     "p50": 13250,
     "p75": 15000
+  },
+  {
+    "link": "https://il.linkedin.com/jobs/view/electronics-project-manager-at-logica-it-4499942641",
+    "title": "Electronics Project Manager",
+    "company": "Logica-IT",
+    "snippet": "Electronics Project Manager for a Hi-Tech Company | Tel Aviv\n📍 Tel Aviv, close to a train station.\nAre you a practical engineer with a passion for hardware and electronics? Join our Hardware Development team and take products from prototype to mass production!\nWhat you'll do\nManage BOMs, item data and engineering changes (ECO/ECR) in PLM/ERP systems\nSupport prototype builds: assembly, testing and first runs\nDefine new parts and products in the engineering systems\nWrite technical documentation: SOPs, production processes and test procedures\nTroubleshoot early production issues and support the production floor\nTrain production staff and hand products over to mass production\nWhat we're looking for\nPractical Engineer in Electronics, Mechanics or Industrial Engineering & Management\nAt least 1 year of experience at a hi-tech or hardware company (NPI, validation, testing, project coordination or logistics)\nFamiliarity with BOMs, electronics terminology and basic schematics\nStrong Excel and ERP skills\nOrganized, precise, and able to work with multiple stakeholders\nNice to have:\nexperience in the medical or defense industries\n📩 Send me a private message or apply here.",
+    "query": "Junior Project Manager",
+    "source": "LinkedIn",
+    "location": "Tel Aviv",
+    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQFSgkIfsBmkuQ/company-logo_100_100/B4DZ09hq8aI0AQ-/0/1774853730505/logica_it_logo?e=2147483647&v=beta&t=oowITd4ajCwtn5jPtOgKPgYspDC9jx100EkwZM9GFyI",
+    "date": "2026-12-14",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "Electronics Project Manager for a Hi-Tech Company | Tel Aviv\n📍 Tel Aviv, close to a train station.\nAre you a practical engineer with a passion for hardware and electronics? Join our Hardware Development team and take products from prototype to mass production!\nWhat you'll do\nManage BOMs, item data and engineering changes (ECO/ECR) in PLM/ERP systems\nSupport prototype builds: assembly, testing and first runs\nDefine new parts and products in the engineering systems\nWrite technical documentation: SOPs, production processes and test procedures\nTroubleshoot early production issues and support the production floor\nTrain production staff and hand products over to mass production\nWhat we're looking for\nPractical Engineer in Electronics, Mechanics or Industrial Engineering & Management\nAt least 1 year of experience at a hi-tech or hardware company (NPI, validation, testing, project coordination or logistics)\nFamiliarity with BOMs, electronics terminology and basic schematics\nStrong Excel and ERP skills\nOrganized, precise, and able to work with multiple stakeholders\nNice to have:\nexperience in the medical or defense industries\n📩 Send me a private message or apply here.",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "התאמה גבוהה לתפקיד מנהל פרויקטים טכני הודות להכשרתו כמהנדס מכונות מעשי ויכולות ניהול מערכות אלקטרו-מכניות.",
+    "sector_key": "energy_tech",
+    "sector": "Hi-Tech / Hardware Development",
+    "company_domain_product": "Hi-Tech Hardware Development",
+    "job_summary": "ניהול פרויקטי אלקטרוניקה וחומרה מהאב-טיפוס ועד לייצור המוני, כולל ניהול BOM, כתיבת תיעוד טכני ותמיכה בייצור.",
+    "experience_strengths": "רקע חזק בהנדסה מעשית, ניסיון בארגון ותפעול מערכות טכניות, יכולות מחשוב מתקדמות ואוריינטציה הנדסית.",
+    "key_highlights": "התפקיד דורש הנדסאי מכונות או אלקטרוניקה, ניהול BOM, כתיבת תהליכים ועבודה עם מערכות ERP.",
+    "company_size": "לא צוין",
+    "junior_openness": "נדרשת לפחות שנת ניסיון אחת בחברת היי-טק או חומרת מחשב.",
+    "work_model": "היברידי / פרונטלי בתל אביב",
+    "company_requirements": "הנדסאי מכונות/אלקטרוניקה, ניסיון של שנה לפחות, שליטה ב-BOM ובמערכות ERP/Excel.",
+    "fit_gaps": "למועמד אין ניסיון קודם ספציפי בפיתוח חומרת אלקטרוניקה בהיי-טק, אלא רקע במערכות אנרגיה ומכונות.",
+    "requirement_assessments": [
+      {
+        "requirement": "Practical Engineer in Electronics, Mechanics or Industrial Engineering & Management",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Practical Engineer in Electronics, Mechanics or Industrial Engineering & Management",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד הוא הנדסאי מכונות מוסמך בהתאם לדרישת הסף."
+      },
+      {
+        "requirement": "Manage BOMs, item data and engineering changes (ECO/ECR) in PLM/ERP systems",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Manage BOMs, item data and engineering changes (ECO/ECR) in PLM/ERP systems",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "SAP, Excel data modeling.",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע בעבודה עם נתונים, מערכות ERP כגון SAP ויכולות אנליטיות."
+      },
+      {
+        "requirement": "At least 1 year of experience at a hi-tech or hardware company",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "At least 1 year of experience at a hi-tech or hardware company (NPI, validation, testing, project coordination or logistics)",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer with Deep Specialization in Energy Systems",
+          "source_field": "Core Profile"
+        },
+        "assessment": "gap",
+        "explanation": "למועמד רקע בתחום האנרגיה והתפעול ופחות בניסיון ספציפי בחומרת היי-טק קלאסית."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "15,000 - 20,000 ₪ (מקובל רכב ענפי)",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: ניהול פרויקטים, תיאום הקמות ו-PMO טכני.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: ניהול פרויקטים, תיאום הקמות ו-PMO טכני"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": true,
+    "has_on_call": false,
+    "p25": 15000,
+    "p50": 17500,
+    "p75": 20000
+  },
+  {
+    "link": "https://il.linkedin.com/jobs/view/field-service-technician-at-omterra-4501262347",
+    "title": "Field Service Technician",
+    "company": "Omterra",
+    "snippet": "How to contribute to our vision\nAs a Field Service Technician, you will work hands-on at customer sites, executing mechanical installation, maintenance, and repair activities on gas turbines, steam turbines, and generators. You will be part of an international field service team, ensuring safe execution, high-quality workmanship, and reliable operation of large rotating equipment. Each assignment brings new technical challenges, close collaboration with colleagues and customers, and the opportunity to contribute directly to the performance and availability of critical power generation assets. How You’ll Make an Impact Perform onsite mechanical installation, maintenance, and overhaul activities on gas turbines, steam turbines, and generators Diagnose and resolve mechanical issues using technical documentation, drawings, and service procedures Execute preventive maintenance and inspections to ensure equipment reliability and performance Work in strict compliance with EHS, quality standards, and site-specific safety procedures Document work performed and support accurate reporting during service activities Collaborate effectively within a multinational field service team and support knowledge sharing on site What You Bring Hands-on experience as a mechanical technician or fitter in an industrial or heavy equipment environment Experience with gas turbines, steam turbines, or generators is an advantage Ability to read, understand, and work with technical drawings and service documentation Working knowledge of English sufficient for technical communication and documentation Willingness to travel worldwide and work for extended periods away from home Strong commitment to Health, Safety, Quality, and teamwork in a multicultural environment\nWhat You Need To Make a Difference\n50% On-Site Technical Service & Maintenance\nDiagnose, troubleshoot, and resolve difficult and non-routine malfunctions in electromechanical systems and products at customer field locations.\nPerform scheduled preventive maintenance, system calibrations, and configurations on installed equipment to ensure operational reliability.\nInstall and commission new technical products and systems, interpreting engineering drawings and specifications to ensure proper setup.\nAssess equipment conditions to determine when products or components should be upgraded or replaced and execute the necessary work.\n30% Operational Support & Leadership\nProvide on-site training to customer support personnel on product operation, basic maintenance, and troubleshooting procedures.\nLead daily on-site operations in non-routine situations, delegating tasks and reviewing the work of lower-level employees or contractors.\nEnsure all field service activities adhere to company quality control standards, process improvement initiatives, and safety protocols.\n20% Documentation & Customer Management\nMaintain strong customer relationships by providing effective technical support and clear communication throughout the service lifecycle.\nCreate detailed and accurate service reports, investigation findings, and equipment maintenance logs for all completed field activities.\nCertifications\n10-Hour OSHA General Industry Card\nEducation\nVocational training or an Associate's degree in Electromechanics, Electronics, or a related technical field.\nExtensive work experience as a Field Service Technician, demonstrating advanced knowledge of operational procedures and tools.\nProven experience working with limited supervision on difficult and non-routine technical problems.\nExperience in training or delegating work to junior team members is highly desirable.\nSkills\nTechnical Expertise\nElectromechanics\nMechanics\nEngineering Drawings\nHand Tools\nPower Tool Operation\nRepair, Maintenance & Diagnostics\nEquipment Repair\nPreventive Maintenance\nTroubleshooting (Problem Solving)\nInvestigation\nTest Equipment\nService & Administration\nCustomer Support\nReport Writing\nQuality Control",
+    "query": "Gas Transmission Technician",
+    "source": "LinkedIn",
+    "location": "אתרי לקוחות / נסיעות",
+    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEfCv2xmSyXjQ/company-logo_100_100/B4DaHUOGS4JMAI-/0/1794561829070/omterraofficial_logo?e=2147483647&v=beta&t=l_nM3nSmttg4m9mjGtxl6gry5-nt8z68N6M4oKkmcOE",
+    "date": "2026-12-14",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "How to contribute to our vision\nAs a Field Service Technician, you will work hands-on at customer sites, executing mechanical installation, maintenance, and repair activities on gas turbines, steam turbines, and generators. You will be part of an international field service team, ensuring safe execution, high-quality workmanship, and reliable operation of large rotating equipment. Each assignment brings new technical challenges, close collaboration with colleagues and customers, and the opportunity to contribute directly to the performance and availability of critical power generation assets. How You’ll Make an Impact Perform onsite mechanical installation, maintenance, and overhaul activities on gas turbines, steam turbines, and generators Diagnose and resolve mechanical issues using technical documentation, drawings, and service procedures Execute preventive maintenance and inspections to ensure equipment reliability and performance Work in strict compliance with EHS, quality standards, and site-specific safety procedures Document work performed and support accurate reporting during service activities Collaborate effectively within a multinational field service team and support knowledge sharing on site What You Bring Hands-on experience as a mechanical technician or fitter in an industrial or heavy equipment environment Experience with gas turbines, steam turbines, or generators is an advantage Ability to read, understand, and work with technical drawings and service documentation Working knowledge of English sufficient for technical communication and documentation Willingness to travel worldwide and work for extended periods away from home Strong commitment to Health, Safety, Quality, and teamwork in a multicultural environment\nWhat You Need To Make a Difference\n50% On-Site Technical Service & Maintenance\nDiagnose, troubleshoot, and resolve difficult and non-routine malfunctions in electromechanical systems and products at customer field locations.\nPerform scheduled preventive maintenance, system calibrations, and configurations on installed equipment to ensure operational reliability.\nInstall and commission new technical products and systems, interpreting engineering drawings and specifications to ensure proper setup.\nAssess equipment conditions to determine when products or components should be upgraded or replaced and execute the necessary work.\n30% Operational Support & Leadership\nProvide on-site training to customer support personnel on product operation, basic maintenance, and troubleshooting procedures.\nLead daily on-site operations in non-routine situations, delegating tasks and reviewing the work of lower-level employees or contractors.\nEnsure all field service activities adhere to company quality control standards, process improvement initiatives, and safety protocols.\n20% Documentation & Customer Management\nMaintain strong customer relationships by providing effective technical support and clear communication throughout the service lifecycle.\nCreate detailed and accurate service reports, investigation findings, and equipment maintenance logs for all completed field activities.\nCertifications\n10-Hour OSHA General Industry Card\nEducation\nVocational training or an Associate's degree in Electromechanics, Electronics, or a related technical field.\nExtensive work experience as a Field Service Technician, demonstrating advanced knowledge of operational procedures and tools.\nProven experience working with limited supervision on difficult and non-routine technical problems.\nExperience in training or delegating work to junior team members is highly desirable.\nSkills\nTechnical Expertise\nElectromechanics\nMechanics\nEngineering Drawings\nHand Tools\nPower Tool Operation\nRepair, Maintenance & Diagnostics\nEquipment Repair\nPreventive Maintenance\nTroubleshooting (Problem Solving)\nInvestigation\nTest Equipment\nService & Administration\nCustomer Support\nReport Writing\nQuality Control",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 5,
+    "reasoning": "התאמה גבוהה לתפקיד טכני שטח באנרגיה והתקנות אלקטרו-מכניות.",
+    "sector_key": "energy",
+    "sector": "אנרגיה וטורבינות",
+    "company_domain_product": "Omterra",
+    "job_summary": "ביצוע התקנות, תחזוקה ותיקונים מכניים באתר לקוחות עבור טורבינות גז, טורבינות קיטור וגנרטורים.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע במערכות אנרגיה, מכניקה ועבודה טכנית שטחית.",
+    "key_highlights": "התקנה מכנית, תחזוקה מונעת, איתור תקלות וקריאת שרטוטים הנדסיים.",
+    "company_size": "בינוני-גדול",
+    "junior_openness": "פתוח למועמדים עם רקע טכני מתאים",
+    "work_model": "עבודת שטח",
+    "company_requirements": "ניסיון טכני מעשי, קריאת שרטוטים הנדסיים, אנגלית טכנית ונכונות לעבודה באתרים.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "Hands-on experience as a mechanical technician or fitter in an industrial or heavy equipment environment",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Hands-on experience as a mechanical technician or fitter in an industrial or heavy equipment environment",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המוועמד הוא הנדסאי מכונות מוסמך עם רקע מעשי במערכות אלקטרו-מכניות."
+      },
+      {
+        "requirement": "Ability to read, understand, and work with technical drawings and service documentation",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Ability to read, understand, and work with technical drawings and service documentation",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Practical Mechanical Engineer",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "לימודי ההנדסאי כוללים קריאת שרטוטים הנדסיים ותיעוד טכני."
+      },
+      {
+        "requirement": "Troubleshooting (Problem Solving)",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Troubleshooting (Problem Solving)",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "troubleshooting, drone/UAV integration and flight operations",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון באיתור תקלות ותמיכה טכנית במערכות מורכבות."
+      },
+      {
+        "requirement": "Working knowledge of English sufficient for technical communication",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Working knowledge of English sufficient for technical communication and documentation",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "יכולת עבודה עם מערכות טכניות דורשת שליטה במונחים באנגלית."
+      },
+      {
+        "requirement": "Vocational training or an Associate's degree in Electromechanics, Electronics, or a related technical field",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "Vocational training or an Associate's degree in Electromechanics, Electronics, or a related technical field",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד מחזיק בדיפלומה של הנדסאי מכונות מתחום האנרגיה."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 11500,
+    "p50": 13250,
+    "p75": 15000
   }
 ]
