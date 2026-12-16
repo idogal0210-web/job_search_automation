@@ -5,7 +5,7 @@ description: "Ensures unattended automations (cron jobs, scrapers, GeminiPool LL
 
 # Resilient Automation Patterns (`job_search_automation`)
 
-Make every unattended run (`main.py`, `src/pipeline.py`, `scripts/scan_inactive_jobs.py`, `.github/workflows/daily_job_search.yml`) **observable, credit-safe, recoverable, and idempotent**. Assume every external dependency (LinkedIn, Drushim, Comeet, Greenhouse, Lever, Gemini API, Parallel, Tavily, Firecrawl, Supabase, SMTP) will eventually fail or rate-limit.
+Extends the global `engineering-build-standards` skill with project-specific module anchors. Make every unattended run (`main.py`, `src/pipeline.py`, `scripts/scan_inactive_jobs.py`, `.github/workflows/daily_job_search.yml`) **observable, credit-safe, recoverable, and idempotent**. Assume every external dependency (LinkedIn, Drushim, Comeet, Greenhouse, Lever, Gemini API, Parallel, Tavily, Firecrawl, Supabase, SMTP) will eventually fail or rate-limit.
 
 ## 1. Multi-Model Gemini Fallback Pool (`src/gemini_runtime.py`)
 - **Ordered Model Rotation (`GeminiPool`):** Execute structured evaluations using the configured fallback chain:
