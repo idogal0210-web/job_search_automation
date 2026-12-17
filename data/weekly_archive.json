@@ -1,472 +1,5 @@
 [
   {
-    "link": "https://il.linkedin.com/jobs/view/integration-and-testing-engineer-at-elbit-systems-israel-4496480278",
-    "title": "Integration and Testing Engineer",
-    "company": "Elbit Systems Israel",
-    "snippet": "The Land and Division is seeking an Integration Technician / Practical Engineer to support laboratory integration activities and system trials in Israel and abroad.\nResponsibilities\nPerform system integration activities in company laboratories and at customer sites in Israel and internationally.\nSupport and participate in system testing and field trials.\nProvide technical support during system integration, troubleshooting, and validation activities.\nWork closely with multidisciplinary engineering teams to ensure successful system deployment and operation.\nThe role includes travel and occasional overnight stays during trials and testing activities in Israel and abroad.\nRequirements\nPractical Engineer / Technician diploma in Electronics, Electrical Engineering, or Mechanical Engineering – preferred.\nFull military service with relevance to the position requirements.\nExperience in maintenance, troubleshooting, repair, or integration of complex systems, either in military or civilian environments.\nHands-on technical capabilities and willingness to work in field environments.\nAbility to work independently and as part of a team.\n*This position is open to all qualified candidates.\n**Only suitable applicants will be contacted.\n#Ramat HaSharon",
-    "query": "Junior Commissioning Engineer",
-    "source": "LinkedIn",
-    "location": "רמת השרון",
-    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
-    "date": "2026-12-08",
-    "source_id": "",
-    "is_direct_ats": "",
-    "description": "The Land and Division is seeking an Integration Technician / Practical Engineer to support laboratory integration activities and system trials in Israel and abroad.\nResponsibilities\nPerform system integration activities in company laboratories and at customer sites in Israel and internationally.\nSupport and participate in system testing and field trials.\nProvide technical support during system integration, troubleshooting, and validation activities.\nWork closely with multidisciplinary engineering teams to ensure successful system deployment and operation.\nThe role includes travel and occasional overnight stays during trials and testing activities in Israel and abroad.\nRequirements\nPractical Engineer / Technician diploma in Electronics, Electrical Engineering, or Mechanical Engineering – preferred.\nFull military service with relevance to the position requirements.\nExperience in maintenance, troubleshooting, repair, or integration of complex systems, either in military or civilian environments.\nHands-on technical capabilities and willingness to work in field environments.\nAbility to work independently and as part of a team.\n*This position is open to all qualified candidates.\n**Only suitable applicants will be contacted.\n#Ramat HaSharon",
-    "description_complete": true,
-    "status": "QUALIFIED",
-    "technical_role": true,
-    "match_score": 93,
-    "concrete_matches_count": 5,
-    "reasoning": "התאמה מצוינת כהנדסאי מכונות בעל רקע צבאי לאינטגרציה, בדיקות מעבדה וניסויי שטח.",
-    "sector_key": "operations",
-    "sector": "אינטגרציה ובדיקות מערכות",
-    "company_domain_product": "מערכות ביטחוניות וטכנולוגיות יבשתיות",
-    "job_summary": "דרוש הנדסאי / טכנאי אינטגרציה ובדיקות לתמיכה בפעילויות אינטגרציית מעבדה, ניסויי מערכת ובדיקות שטח בארץ ובחו\"ל.",
-    "experience_strengths": "דיפלומה כהנדסאי מכונות, רקע צבאי פיקודי/טכני בשטח, ניסיון במערכות אלקטרו-מכאניות ואיתור תקלות.",
-    "key_highlights": "התפקיד פתוח ומיועד להנדסאים, משלב עבודת מעבדה ושטח, כולל נסיעות וניסויים.",
-    "company_size": "חברה גדולה / תאגיד",
-    "junior_openness": "פתוח להנדסאים בעלי כושר למידה ורקע טכני/צבאי מתאים",
-    "work_model": "עבודת מעבדה ושטח, כולל נסיעות בארץ ובחו\"ל",
-    "company_requirements": "דיפלומת הנדסאי/טכנאי מכונות/חשמל/אלקטרוניקה (יתרון), שירות צבאי מלא, ניסיון בתחזוקה/אינטגרציה/איתור תקלות ונכונות לעבודת שטח.",
-    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-    "requirement_assessments": [
-      {
-        "requirement": "דיפלומת הנדסאי מכונות / חשמל / אלקטרוניקה",
-        "importance": "preferred",
-        "ad_evidence": {
-          "quote": "Practical Engineer / Technician diploma in Electronics, Electrical Engineering, or Mechanical Engineering – preferred.",
-          "source_field": "Requirements"
-        },
-        "profile_evidence": {
-          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "למועמד דיפלומת הנדסאי מכונות רשמית הפוגעת בדיוק בדרישת היתרון של המשרה."
-      },
-      {
-        "requirement": "שירות צבאי מלא עם זיקה לדרישות התפקיד",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "Full military service with relevance to the position requirements.",
-          "source_field": "Requirements"
-        },
-        "profile_evidence": {
-          "quote": "Military: Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance (סיירת נח\"ל).",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "למועמד שירות צבאי מלא כמפקד צוות בסיירת נח\"ל / הנדסה קרבית עם ניסיון מבצעי וטכני בשטח."
-      },
-      {
-        "requirement": "יכולות טכניות מעשיות ונכונות לעבודת שטח וניסויים",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "Hands-on technical capabilities and willingness to work in field environments.",
-          "source_field": "Requirements"
-        },
-        "profile_evidence": {
-          "quote": "Field, Integration & Hands-on: Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
-          "source_field": "Key Competencies & Target Operational Focus"
-        },
-        "assessment": "match",
-        "explanation": "למועמד ניסיון מעשי רב בעבודת שטח, איתור תקלות ומערכות אלקטרו-מכאניות."
-      }
-    ],
-    "evaluation_model": "gemini-3.5-flash",
-    "evaluation_source": "gemini",
-    "evaluation_complete": true,
-    "base_match_score": 88,
-    "priority_bonus": 5,
-    "is_target_company": true,
-    "disqualification_reason": "",
-    "target_category": "drones_uav_and_defense",
-    "target_tier": 2,
-    "evidence_status": "verified_quotes",
-    "salary_range": "11,500 - 15,000 ₪",
-    "salary_source_type": "sector_benchmark",
-    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-    "salary_source_url": "",
-    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-    "salary_confidence": "low",
-    "quality_level": "medium",
-    "quality_reasons": [
-      "טבלת עזר פנימית ללא אימות מול סקר מקור",
-      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
-    ],
-    "estimate_type": "market_estimate",
-    "compensation_basis": "gross_base",
-    "pay_period": "month",
-    "has_shifts": false,
-    "has_company_car": false,
-    "is_normative_vehicle": false,
-    "has_on_call": false,
-    "p25": 11500,
-    "p50": 13250,
-    "p75": 15000
-  },
-  {
-    "link": "https://il.linkedin.com/jobs/view/field-engineering-and-integration-at-elbit-systems-israel-4496484180",
-    "title": "Field Engineering and Integration",
-    "company": "Elbit Systems Israel",
-    "snippet": "לאתר החברה באלביט יוקנעם, דרוש.ה הנדסאי.ת או מהנדס.ת אלקטרוניקה\nמכונות לתפקיד בתחום הנדסת שדה ואינטגרציה\nבמסגרת התפקיד:\nהשתלבות בצוות פיתוח ומעבר להובלה וביצוע ליווי ותמיכת המערכת אצל הלקוחות בהיבטי הנדסת המשך והטמעת אחזקה\nהתפקיד כרוך בפעילות הנדסית כתמיכה וליווי פיתוח, אינטגרציה וניסויים במערכות אבי טיפוס באתר החברה ביוקנעם ובשטחי ניסויים בארץ ובחו\"ל ותמיכה וליווי הלקוחות בהתאם\nפעילות הנדסת השדה מתבצעת במתקני החברה (יוקנעם, רמה\"ש ושטחי הניסויים בדרום הארץ) ובאתרי הלקוח בארץ ובעולם\nדרישות:\nהנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם\nניסיון בטיפול במערכת בק\"ש (בקרת אש) או מערכות דומות- יתרון\nהכרות עם ציוד רק\"מ של צה\"ל (תותחים, טנקים ו/או ציוד דומה)- יתרון\nשליטה טובה באנגלית – דיבור, קריאה, כתיבה\nיכולת עבודה בצוות, ויחסי אנוש טובים\nעבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך\nיכולת למידה מהירה\nראייה מערכתית רחבה\n*הפניה מיועדת לנשים וגברים כאחד\n**רק פניות מתאימות יענו\n#Yokneam Illit",
-    "query": "Junior Commissioning Engineer",
-    "source": "LinkedIn",
-    "location": "יוקנעם",
-    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFVu8fgvCZMcw/company-logo_100_100/company-logo_100_100/0/1656575042637/elbit_systems_ltd_logo?e=2147483647&v=beta&t=thhyWI1tpwu0e_2FMadmEpucjwav6dZallxGqfVRa-Q",
-    "date": "2026-12-08",
-    "source_id": "",
-    "is_direct_ats": "",
-    "description": "לאתר החברה באלביט יוקנעם, דרוש.ה הנדסאי.ת או מהנדס.ת אלקטרוניקה\nמכונות לתפקיד בתחום הנדסת שדה ואינטגרציה\nבמסגרת התפקיד:\nהשתלבות בצוות פיתוח ומעבר להובלה וביצוע ליווי ותמיכת המערכת אצל הלקוחות בהיבטי הנדסת המשך והטמעת אחזקה\nהתפקיד כרוך בפעילות הנדסית כתמיכה וליווי פיתוח, אינטגרציה וניסויים במערכות אבי טיפוס באתר החברה ביוקנעם ובשטחי ניסויים בארץ ובחו\"ל ותמיכה וליווי הלקוחות בהתאם\nפעילות הנדסת השדה מתבצעת במתקני החברה (יוקנעם, רמה\"ש ושטחי הניסויים בדרום הארץ) ובאתרי הלקוח בארץ ובעולם\nדרישות:\nהנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם\nניסיון בטיפול במערכת בק\"ש (בקרת אש) או מערכות דומות- יתרון\nהכרות עם ציוד רק\"מ של צה\"ל (תותחים, טנקים ו/או ציוד דומה)- יתרון\nשליטה טובה באנגלית – דיבור, קריאה, כתיבה\nיכולת עבודה בצוות, ויחסי אנוש טובים\nעבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך\nיכולת למידה מהירה\nראייה מערכתית רחבה\n*הפניה מיועדת לנשים וגברים כאחד\n**רק פניות מתאימות יענו\n#Yokneam Illit",
-    "description_complete": true,
-    "status": "QUALIFIED",
-    "technical_role": true,
-    "match_score": 90,
-    "concrete_matches_count": 4,
-    "reasoning": "התאמה טובה מאוד לתפקיד הנדסת שדה ואינטגרציה המבוסס על רקע הנדסאי מכונות.",
-    "sector_key": "other",
-    "sector": "ביטחוני והנדסי",
-    "company_domain_product": "מערכות הגנה וטכנולוגיה צבאית",
-    "job_summary": "הנדסת שדה ואינטגרציה, ליווי ותמיכת מערכות אצל לקוחות, עבודה עם אבי טיפוס וניסויים.",
-    "experience_strengths": "הנדסאי מכונות מוסמך, רקע פיקודי מבצעי, יכולת למידה מהירה וראייה מערכתית.",
-    "key_highlights": "הנדסאי מכונות מדופלם, ניסיון מעשי, יכולת עבודה תחת לחץ.",
-    "company_size": "גדול",
-    "junior_openness": "פתוח להנדסאים",
-    "work_model": "היברידי/שטח",
-    "company_requirements": "הנדסאי/מהנדס אלקטרוניקה/חשמל/מכונות, אנגלית טובה, נכונות לנסיעות.",
-    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-    "requirement_assessments": [
-      {
-        "requirement": "הנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "הנדסאי.ת/מהנדס.ת אלקטרוניקה/ חשמל/ מכניקה/ מכונות, מדופלם",
-          "source_field": "job_summary"
-        },
-        "profile_evidence": {
-          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "המועמד הוא הנדסאי מכונות מדופלם מטעם רופין."
-      },
-      {
-        "requirement": "שליטה טובה באנגלית – דיבור, קריאה, כתיבה",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "שליטה טובה באנגלית – דיבור, קריאה, כתיבה",
-          "source_field": "job_summary"
-        },
-        "profile_evidence": {
-          "quote": "Python automation, Gemini/Copilot AI workflows, SAP, Excel data modeling.",
-          "source_field": "Key Competencies"
-        },
-        "assessment": "match",
-        "explanation": "למועמד רקע טכנולוגי מתקדם המעיד על שליטה באנגלית טכנית."
-      },
-      {
-        "requirement": "עבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך",
-        "importance": "preferred",
-        "ad_evidence": {
-          "quote": "עבודה באתרי הלקוח בארץ ובחו\"ל בהתאם לצורך",
-          "source_field": "job_summary"
-        },
-        "profile_evidence": {
-          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance (סיירת נח\"ל).",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "ניסיון קרבי מבטיח הסתגלות מצוינת לעבודה בשטח ותנאי לחץ."
-      }
-    ],
-    "evaluation_model": "gemini-flash-lite-latest",
-    "evaluation_source": "gemini",
-    "evaluation_complete": true,
-    "base_match_score": 85,
-    "priority_bonus": 5,
-    "is_target_company": true,
-    "disqualification_reason": "",
-    "target_category": "drones_uav_and_defense",
-    "target_tier": 2,
-    "evidence_status": "verified_quotes",
-    "salary_range": "11,500 - 15,000 ₪",
-    "salary_source_type": "sector_benchmark",
-    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-    "salary_source_url": "",
-    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-    "salary_confidence": "low",
-    "quality_level": "medium",
-    "quality_reasons": [
-      "טבלת עזר פנימית ללא אימות מול סקר מקור",
-      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
-    ],
-    "estimate_type": "market_estimate",
-    "compensation_basis": "gross_base",
-    "pay_period": "month",
-    "has_shifts": false,
-    "has_company_car": false,
-    "is_normative_vehicle": false,
-    "has_on_call": false,
-    "p25": 11500,
-    "p50": 13250,
-    "p75": 15000
-  },
-  {
-    "link": "https://il.linkedin.com/jobs/view/%D7%9E%D7%AA%D7%90%D7%9D-%D7%AA-%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99-%D7%AA-at-degel-ps-4494287134",
-    "title": "מתאם/ת לוגיסטי/ת",
-    "company": "Degel PS",
-    "snippet": "לחברה בטחונית באיזור הקריות דרוש/ה מתאם/ת לוגיסטי/ת לתפקיד מגוון ודינמי, המשלב עבודה לוגיסטית ותפעולית, ניהול ציוד ומלאי, שינוע רכיבים ותמיכה שוטפת בצוותי הפיתוח ובפעילות ניסויים במעבדות ובשטח.\nתחומי אחראיות:\nניהול, ארגון וסידור ציוד ורכיבים במחסנים, כולל מעקב אחר מלאי, מיקומים וזמינות.\nשינוע ציוד, צמות, כבלים ורכיבים בין אתרים באמצעות רכב תפעולי.\nניהול מעקבים, תיעוד ובקרה באמצעות Excel.\nמתן תמיכה לוגיסטית שוטפת לצוותי הפיתוח.\nסיוע בהכנות לניסויים ובפעילות במעבדות ובשטח.\nעבודה פיזית הכוללת נשיאה ושינוע ציוד.\nשליטה באקסל\nרישיון נהיגה בתוקף – חובה\nסדר וארגון, דיוק, אחריות ויכולת עבודה עצמאית\nתודעת שירות גבוהה ויחסי אנוש מצוינים\nיכולת פיזית לנשיאה ולשינוע ציוד\nניסיון קודם בלוגיסטיקה, ניהול מחסנים או עבודה בסביבה טכנולוגית – יתרון\nיכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים – יתרון",
-    "query": "Payload Technician",
-    "source": "LinkedIn",
-    "location": "איזור הקריות",
-    "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQHGHdiE1_LGTA/company-logo_100_100/company-logo_100_100/0/1661979164020/degel_ps_logo?e=2147483647&v=beta&t=7VxlA6AunxS_ML2XiguM_TS_kWY1d5zUkt_8y13gkEU",
-    "date": "2026-12-08",
-    "source_id": "",
-    "is_direct_ats": "",
-    "description": "לחברה בטחונית באיזור הקריות דרוש/ה מתאם/ת לוגיסטי/ת לתפקיד מגוון ודינמי, המשלב עבודה לוגיסטית ותפעולית, ניהול ציוד ומלאי, שינוע רכיבים ותמיכה שוטפת בצוותי הפיתוח ובפעילות ניסויים במעבדות ובשטח.\nתחומי אחראיות:\nניהול, ארגון וסידור ציוד ורכיבים במחסנים, כולל מעקב אחר מלאי, מיקומים וזמינות.\nשינוע ציוד, צמות, כבלים ורכיבים בין אתרים באמצעות רכב תפעולי.\nניהול מעקבים, תיעוד ובקרה באמצעות Excel.\nמתן תמיכה לוגיסטית שוטפת לצוותי הפיתוח.\nסיוע בהכנות לניסויים ובפעילות במעבדות ובשטח.\nעבודה פיזית הכוללת נשיאה ושינוע ציוד.\nשליטה באקסל\nרישיון נהיגה בתוקף – חובה\nסדר וארגון, דיוק, אחריות ויכולת עבודה עצמאית\nתודעת שירות גבוהה ויחסי אנוש מצוינים\nיכולת פיזית לנשיאה ולשינוע ציוד\nניסיון קודם בלוגיסטיקה, ניהול מחסנים או עבודה בסביבה טכנולוגית – יתרון\nיכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים – יתרון",
-    "description_complete": true,
-    "status": "QUALIFIED",
-    "technical_role": true,
-    "match_score": 82,
-    "concrete_matches_count": 5,
-    "reasoning": "התאמה גבוהה לתפקיד לוגיסטי ותפעולי המשלב תמיכה בניסויים ובשטח.",
-    "sector_key": "drones",
-    "sector": "בטחוני",
-    "company_domain_product": "חברה בטחונית",
-    "job_summary": "מתאם/ת לוגיסטי/ת לתפקיד מגוון ודינמי המשלב עבודה לוגיסטית, ניהול מלאי ותמיכה בצוותי פיתוח וניסויים במעבדות ובשטח.",
-    "experience_strengths": "רקע מעשי בהנדסת מכונות, שליטה באקסל, ורישיון נהיגה בתוקף.",
-    "key_highlights": "תמיכה בניסויים בשטח, ניהול מלאי, עבודה בסביבה טכנולוגית.",
-    "company_size": "unknown",
-    "junior_openness": "פתוח למועמדים עם ניסיון קודם בלוגיסטיקה או עבודה בסביבה טכנולוגית.",
-    "work_model": "unknown",
-    "company_requirements": "רישיון נהיגה בתוקף, שליטה באקסל, יכולת פיזית, יתרון לניסיון טכנולוגי או קריאת שרטוטים.",
-    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-    "requirement_assessments": [
-      {
-        "requirement": "רישיון נהיגה בתוקף",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "רישיון נהיגה בתוקף – חובה",
-          "source_field": "snippet"
-        },
-        "profile_evidence": {
-          "quote": "Valid Driver's License (רישיון נהיגה דרגה B בתוקף).",
-          "source_field": "Licensing & Mobility"
-        },
-        "assessment": "match",
-        "explanation": "למועמד יש רישיון נהיגה תקף כנדרש."
-      },
-      {
-        "requirement": "שליטה באקסל",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "שליטה באקסל",
-          "source_field": "snippet"
-        },
-        "profile_evidence": {
-          "quote": "SAP, Excel data modeling.",
-          "source_field": "Tech & AI"
-        },
-        "assessment": "match",
-        "explanation": "למועמד יש היכרות ושליטה בכלי נתונים ואקסל."
-      },
-      {
-        "requirement": "סיוע בהכנות לניסויים ובפעילות במעבדות ובשטח",
-        "importance": "preferred",
-        "ad_evidence": {
-          "quote": "סיוע בהכנות לניסויים ובפעילות במעבדות ובשטח.",
-          "source_field": "snippet"
-        },
-        "profile_evidence": {
-          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "למועמד רקע שטח מבצעי וטכני המסייע בהכנות לניסויים ופעילות."
-      },
-      {
-        "requirement": "יכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים",
-        "importance": "preferred",
-        "ad_evidence": {
-          "quote": "יכולת קריאה והבנה של שרטוטים טכניים מכניים או חשמליים – יתרון",
-          "source_field": "snippet"
-        },
-        "profile_evidence": {
-          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות)",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "כהנדסאי מכונות מוסמך, למועמד יש רקע בקריאת שרטוטים טכניים."
-      }
-    ],
-    "evaluation_model": "gemini-3.5-flash-lite",
-    "evaluation_source": "gemini",
-    "evaluation_complete": true,
-    "base_match_score": 82,
-    "priority_bonus": 0,
-    "is_target_company": false,
-    "disqualification_reason": "",
-    "target_category": "",
-    "target_tier": 0,
-    "evidence_status": "verified_quotes",
-    "salary_range": "14,000 - 19,000 ₪",
-    "salary_source_type": "sector_benchmark",
-    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
-    "salary_source_url": "",
-    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: רחפנים, כטב״ם ומערכות C-UAS.",
-    "salary_confidence": "low",
-    "quality_level": "medium",
-    "quality_reasons": [
-      "טבלת עזר פנימית ללא אימות מול סקר מקור",
-      "התאמה למגזר: רחפנים, כטב״ם ומערכות C-UAS"
-    ],
-    "estimate_type": "market_estimate",
-    "compensation_basis": "gross_base",
-    "pay_period": "month",
-    "has_shifts": false,
-    "has_company_car": false,
-    "is_normative_vehicle": false,
-    "has_on_call": false,
-    "p25": 14000,
-    "p50": 16500,
-    "p75": 19000
-  },
-  {
-    "title": "דרוש/ה אינטגרטור/ית לחברת הייטק במגדל העמק",
-    "company": "לוינדה פרסונל בע\"מ",
-    "link": "https://www.drushim.co.il/job/39179903/70695627/",
-    "snippet": "ל\nדרוש/ה אינטגרטור/ית לחברת הייטק במגדל העמק\nלוינדה פרסונל בע\"מ\nמגדל העמק\n1-2 שנים\nמשרה מלאה\n23/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nדרוש/ה אינטגרטור/ית – לחברת הייטק במגדל העמק\nלחברת הייטק מובילה בתחום הסמיקונדקטור (תעשיית השבבים), הממוקמת במגדל העמק, דרוש/ה אינטגרטור/ית לצוות האינטגרציה במחלקת הייצור.\nתיאור התפקיד:\nביצוע אינטגרציה לתתי-מכלולים במכונות מתקדמות.\nעבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.\nביצוע בדיקות סופיות למכונה ברמת המערכת.\nעבודה בחדר נקי (סביבה ממוזגת, לבישת סרבל, ערדליים וכובע).\nדרישות התפקיד\nהנדסאי/ת – חובה.\nאנגלית טובה – קריאה, כתיבה ודיבור.\nנכונות לעבודה במשמרות ושעות נוספות.\nנכונות לעבודה בימי שישי לפי הצורך.\nנכונות לטיסות לחו\"ל בהמשך, בהתאם לצורך.\nשעות העבודה:\nמשמרת בוקר: 08:30–17:30.\nשעות נוספות לפי הצורך, עד 19:30.\nמשמרת שנייה: שבוע אחד בחודש, 17:00–00:00, לעיתים עד 02:00.\nימי שישי לפי הצורך, עד שעות הצהריים.\nהסעות: חיפה, קריות, נשר, עפולה, נוף הגליל ומגדל העמק.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהייטק-כללי\nתחומים\nאינטגרטור/ית\nכתב/ת טכני/ת\nמשרות הייטק כללי",
-    "logo": "",
-    "company_logo_url": null,
-    "query": "אינטגרטור תפעול ואוטומציה",
-    "source": "Drushim",
-    "location": "מגדל העמק",
-    "date": "2026-12-08",
-    "source_id": "",
-    "is_direct_ats": "",
-    "description": "ל\nדרוש/ה אינטגרטור/ית לחברת הייטק במגדל העמק\nלוינדה פרסונל בע\"מ\nמגדל העמק\n1-2 שנים\nמשרה מלאה\n23/11/2026\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nדרוש/ה אינטגרטור/ית – לחברת הייטק במגדל העמק\nלחברת הייטק מובילה בתחום הסמיקונדקטור (תעשיית השבבים), הממוקמת במגדל העמק, דרוש/ה אינטגרטור/ית לצוות האינטגרציה במחלקת הייצור.\nתיאור התפקיד:\nביצוע אינטגרציה לתתי-מכלולים במכונות מתקדמות.\nעבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.\nביצוע בדיקות סופיות למכונה ברמת המערכת.\nעבודה בחדר נקי (סביבה ממוזגת, לבישת סרבל, ערדליים וכובע).\nדרישות התפקיד\nהנדסאי/ת – חובה.\nאנגלית טובה – קריאה, כתיבה ודיבור.\nנכונות לעבודה במשמרות ושעות נוספות.\nנכונות לעבודה בימי שישי לפי הצורך.\nנכונות לטיסות לחו\"ל בהמשך, בהתאם לצורך.\nשעות העבודה:\nמשמרת בוקר: 08:30–17:30.\nשעות נוספות לפי הצורך, עד 19:30.\nמשמרת שנייה: שבוע אחד בחודש, 17:00–00:00, לעיתים עד 02:00.\nימי שישי לפי הצורך, עד שעות הצהריים.\nהסעות: חיפה, קריות, נשר, עפולה, נוף הגליל ומגדל העמק.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהייטק-כללי\nתחומים\nאינטגרטור/ית\nכתב/ת טכני/ת\nמשרות הייטק כללי",
-    "description_complete": true,
-    "status": "QUALIFIED",
-    "technical_role": true,
-    "match_score": 82,
-    "concrete_matches_count": 5,
-    "reasoning": "המועמד הנדסאי מכונות עם ניסיון באינטגרציה, מתאים לתפקיד אינטגרטור בחברת סמיקונדקטור.",
-    "sector_key": "energy_tech",
-    "sector": "תעשיית השבבים והייטק",
-    "company_domain_product": "מכונות מתקדמות לתעשיית השבבים",
-    "job_summary": "דרוש/ה אינטגרטור/ית לביצוע אינטגרציה לתתי-מכלולים מכניים, אופטיים ואלקטרוניים במכונות מתקדמות בחברת הייטק במגדל העמק.",
-    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי במערכות אלקטרו-מכניות ויכולת טכנית גבוהה.",
-    "key_highlights": "הנדסאי מכונות חובה, עבודה עם מכלולים מכניים ואלקטרוניים, הסעות מאזור חיפה והעמקים.",
-    "company_size": "חברת הייטק מובילה",
-    "junior_openness": "דורש 1-2 שנות ניסיון, מתאים למתחילים בתחום.",
-    "work_model": "משרה מלאה, משמרות לפי הצורך",
-    "company_requirements": "הנדסאי/ת חובה, אנגלית טובה, נכונות לעבודה במשמרות",
-    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
-    "requirement_assessments": [
-      {
-        "requirement": "הנדסאי/ת – חובה.",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "הנדסאי/ת – חובה.",
-          "source_field": "company_requirements"
-        },
-        "profile_evidence": {
-          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
-          "source_field": "Education & Credentials"
-        },
-        "assessment": "match",
-        "explanation": "המועמד מחזיק בתעודת הנדסאי מכונות המבוקשת בתפקיד."
-      },
-      {
-        "requirement": "עבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "עבודה עם מכלולים מכאניים, אופטיים ואלקטרוניים.",
-          "source_field": "job_summary"
-        },
-        "profile_evidence": {
-          "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
-          "source_field": "Key Competencies"
-        },
-        "assessment": "match",
-        "explanation": "למועמד רקע מוצק במערכות אלקטרו-מכניות ואינטגרציה מעשית."
-      },
-      {
-        "requirement": "אנגלית טובה – קריאה, כתיבה ודיבור.",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "אנגלית טובה – קריאה, כתיבה ודיבור.",
-          "source_field": "company_requirements"
-        },
-        "profile_evidence": {
-          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
-          "source_field": "Core Profile"
-        },
-        "assessment": "match",
-        "explanation": "למועמד רקע מקצועי המאפשר שליטה טכנית במינוחים באנגלית."
-      },
-      {
-        "requirement": "נכונות לעבודה במשמרות ושעות נוספות.",
-        "importance": "required",
-        "ad_evidence": {
-          "quote": "נכונות לעבודה במשמרות ושעות נוספות.",
-          "source_field": "company_requirements"
-        },
-        "profile_evidence": {
-          "quote": "24/7 mission-critical control room operations, crisis response",
-          "source_field": "Key Competencies"
-        },
-        "assessment": "match",
-        "explanation": "למועמד ניסיון בעבודה במתכונת מבצעית ושעות גמישות."
-      },
-      {
-        "requirement": "1-2 שנות ניסיון",
-        "importance": "preferred",
-        "ad_evidence": {
-          "quote": "1-2 שנים",
-          "source_field": "snippet"
-        },
-        "profile_evidence": {
-          "quote": "",
-          "source_field": "unverified"
-        },
-        "assessment": "unknown",
-        "explanation": "ציטוט המודעה לא אומת או חסרה ראיה מאומתת בפרופיל; נדרשת בדיקה."
-      }
-    ],
-    "evaluation_model": "gemini-3.5-flash-lite",
-    "evaluation_source": "gemini",
-    "evaluation_complete": true,
-    "base_match_score": 82,
-    "priority_bonus": 0,
-    "is_target_company": false,
-    "disqualification_reason": "",
-    "target_category": "",
-    "target_tier": 0,
-    "evidence_status": "incomplete",
-    "salary_range": "13,500 - 17,500 ₪",
-    "salary_source_type": "sector_benchmark",
-    "salary_source_label": "טווח ענפי • כולל משמרות",
-    "salary_source_url": "",
-    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
-    "salary_confidence": "low",
-    "quality_level": "medium",
-    "quality_reasons": [
-      "טבלת עזר פנימית ללא אימות מול סקר מקור",
-      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
-    ],
-    "estimate_type": "market_estimate",
-    "compensation_basis": "gross_base",
-    "pay_period": "month",
-    "has_shifts": true,
-    "has_company_car": false,
-    "is_normative_vehicle": false,
-    "has_on_call": false,
-    "p25": 13500,
-    "p50": 15500,
-    "p75": 17500
-  },
-  {
     "link": "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500",
     "title": "NOC Shift Lead - Data Center",
     "company": "Octally Integration",
@@ -2262,6 +1795,218 @@
         },
         "assessment": "match",
         "explanation": "למועמד יש רישיון נהיגה דרגה B בתוקף."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 85,
+    "priority_bonus": 0,
+    "is_target_company": false,
+    "disqualification_reason": "",
+    "target_category": "",
+    "target_tier": 0,
+    "evidence_status": "verified_quotes",
+    "salary_range": "11,500 - 15,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • הנדסאי 2-4 שנים",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: תפעול, אחזקה ומכונות תעשייתיות.",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: תפעול, אחזקה ומכונות תעשייתיות"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 11500,
+    "p50": 13250,
+    "p75": 15000
+  },
+  {
+    "link": "https://www.drushim.co.il/job/39338876/f7c05ff5/",
+    "title": "דרוש/ה מפעיל/ת שירות בקרת מבנה BMS",
+    "company": "קבוצת שיכון ובינוי",
+    "snippet": "דרוש/ה מפעיל/ת שירות בקרת מבנה BMS\nקבוצת שיכון ובינוי\nמספר מקומות\nראשון לציון\nאיירפורט סיטי\n1-2 שנים\nמשרה מלאה\nלפני 3 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nלתחום בקרת המבנה דרוש/ה הנדסאי/ת שירות לתפקיד שטח הכולל מתן שירות, תחזוקה, איתור וטיפול בתקלות במערכות BMS ובמערכות אלקטרומכניות במבנים ובמתקנים.\nתיאור התפקיד:\n•\tמתן שירות ותחזוקה שוטפת למערכות בקרת מבנה (BMS) קיימות.\n•\tניטור מערכות הבקרה, זיהוי תקלות וחריגות וביצוע אבחון ראשוני.\n•\tאיתור וטיפול בתקלות במערכות בקרה, תקשורת, בקרים וציוד קצה.\n•\tביצוע פעולות הפעלה, כיבוי, איפוס, שינוי פרמטרים וכיול בהתאם לצורך.\n•\tעבודה מול מערכות HVAC, מיזוג אוויר, אוורור, חשמל ומערכות אלקטרומכניות.\n•\tניתוח נתונים, מגמות והתראות ממערכות הבקרה לצורך איתור תקלות ושיפור תפקוד המערכות.\n•\tביצוע בדיקות תקינות ותחזוקה מונעת וטיפול בתקלות בשטח.\n•\tקריאת שרטוטים, סכמות חשמל, תרשימי בקרה לצורך איתור תקלות וטיפול במערכות.\n•\tעבודה מול לקוחות, אנשי אחזקה, קבלנים וממשקים מקצועיים באתר.\n•\tתיעוד פעולות השירות, תקלות והטיפול בהן במערכות החברה.\n•\tמתן מענה מקצועי ומהיר לקריאות שירות באתרי הלקוחות.\nדרישות התפקיד\n•\tהנדסאי/ת בקרה, חשמל, מכשור ובקרה או תחום רלוונטי.\n•\tניסיון בתחום בקרת מבנה / BMS – יתרון משמעותי.\n•\tהיכרות עם מערכות HVAC, מיזוג אוויר ואוורור.\n•\tידע והבנה במערכות חשמל ולוחות חשמל.\n•\tניסיון באיתור תקלות במערכות בקרה וציוד אלקטרומכני – יתרון.\n•\tהיכרות עם בקרים, תקשורת ומערכות שליטה ובקרה.\n•\tידע וניסיון בעבודה עם בקרים מתוצרת ABB – יתרון משמעותי.\n•\tהיכרות עם תוכנת ZENON – יתרון.\n•\tיכולת קריאה והבנה של שרטוטים טכניים, סכמות בקרה ותרשימי P&ID.\n•\tשליטה טובה בסביבה ממוחשבת.\n•\tיכולת עבודה עצמאית בשטח ומתן שירות ללקוחות.\n•\tאחריות, שירותיות, סדר ויכולת פתרון בעיות.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nבעלי מקצוע\nהנדסה\nתחומים\nמהנדס/ת בקרה\nהנדסאי/ת חשמל\nהנדסאים כללי\nטכנאי/ת\nטכנאי/ת מיזוג אוויר\nטכנאי/ת מתח נמוך",
+    "query": "מפעיל מערכות SCADA",
+    "source": "Drushim",
+    "location": "ראשון לציון, איירפורט סיטי",
+    "logo": "https://webapi.drushim.co.il/logos/2786885/page/637902121672050050.png",
+    "date": "2026-12-17",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "דרוש/ה מפעיל/ת שירות בקרת מבנה BMS\nקבוצת שיכון ובינוי\nמספר מקומות\nראשון לציון\nאיירפורט סיטי\n1-2 שנים\nמשרה מלאה\nלפני 3 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nלתחום בקרת המבנה דרוש/ה הנדסאי/ת שירות לתפקיד שטח הכולל מתן שירות, תחזוקה, איתור וטיפול בתקלות במערכות BMS ובמערכות אלקטרומכניות במבנים ובמתקנים.\nתיאור התפקיד:\n•\tמתן שירות ותחזוקה שוטפת למערכות בקרת מבנה (BMS) קיימות.\n•\tניטור מערכות הבקרה, זיהוי תקלות וחריגות וביצוע אבחון ראשוני.\n•\tאיתור וטיפול בתקלות במערכות בקרה, תקשורת, בקרים וציוד קצה.\n•\tביצוע פעולות הפעלה, כיבוי, איפוס, שינוי פרמטרים וכיול בהתאם לצורך.\n•\tעבודה מול מערכות HVAC, מיזוג אוויר, אוורור, חשמל ומערכות אלקטרומכניות.\n•\tניתוח נתונים, מגמות והתראות ממערכות הבקרה לצורך איתור תקלות ושיפור תפקוד המערכות.\n•\tביצוע בדיקות תקינות ותחזוקה מונעת וטיפול בתקלות בשטח.\n•\tקריאת שרטוטים, סכמות חשמל, תרשימי בקרה לצורך איתור תקלות וטיפול במערכות.\n•\tעבודה מול לקוחות, אנשי אחזקה, קבלנים וממשקים מקצועיים באתר.\n•\tתיעוד פעולות השירות, תקלות והטיפול בהן במערכות החברה.\n•\tמתן מענה מקצועי ומהיר לקריאות שירות באתרי הלקוחות.\nדרישות התפקיד\n•\tהנדסאי/ת בקרה, חשמל, מכשור ובקרה או תחום רלוונטי.\n•\tניסיון בתחום בקרת מבנה / BMS – יתרון משמעותי.\n•\tהיכרות עם מערכות HVAC, מיזוג אוויר ואוורור.\n•\tידע והבנה במערכות חשמל ולוחות חשמל.\n•\tניסיון באיתור תקלות במערכות בקרה וציוד אלקטרומכני – יתרון.\n•\tהיכרות עם בקרים, תקשורת ומערכות שליטה ובקרה.\n•\tידע וניסיון בעבודה עם בקרים מתוצרת ABB – יתרון משמעותי.\n•\tהיכרות עם תוכנת ZENON – יתרון.\n•\tיכולת קריאה והבנה של שרטוטים טכניים, סכמות בקרה ותרשימי P&ID.\n•\tשליטה טובה בסביבה ממוחשבת.\n•\tיכולת עבודה עצמאית בשטח ומתן שירות ללקוחות.\n•\tאחריות, שירותיות, סדר ויכולת פתרון בעיות.\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nבעלי מקצוע\nהנדסה\nתחומים\nמהנדס/ת בקרה\nהנדסאי/ת חשמל\nהנדסאים כללי\nטכנאי/ת\nטכנאי/ת מיזוג אוויר\nטכנאי/ת מתח נמוך",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 98,
+    "concrete_matches_count": 5,
+    "reasoning": "התאמה מצוינת לתפקיד הנדסאי שטח, בקרת מבנה ואלקטרומכניקה על בסיס הכשרת הנדסאי מכונות.",
+    "sector_key": "operations",
+    "sector": "בקרת מבנה ומערכות אלקטרומכניות",
+    "company_domain_product": "קבוצת שיכון ובינוי",
+    "job_summary": "משרה מלאה להנדסאי/ת שירות למתן שירות, תחזוקה, איתור וטיפול בתקלות במערכות BMS ובמערכות אלקטרומכניות.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעמיק במערכות שליטה ובקרה, תפעול, איתור תקלות וממשקים אלקטרומכניים.",
+    "key_highlights": "התאמה מלאה לדרישת השכלה של הנדסאי, רקע בבקרת תהליכים ומערכות, ויכולת קריאת שרטוטים טכניים.",
+    "company_size": "גודל חברה בינוני-גדול",
+    "junior_openness": "מתאים למועמדים בעלי 1-2 שנות ניסיון או רקע רלוונטי",
+    "work_model": "משרה מלאה בשטח",
+    "company_requirements": "הנדסאי/ת בקרה, חשמל, מכשור ובקרה או תחום רלוונטי, ניסיון באיתור תקלות וקריאת שרטוטים טכניים.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "הנדסאי/ת בקרה, חשמל, מכשור ובקרה או תחום רלוונטי",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "הנדסאי/ת בקרה, חשמל, מכשור ובקרה או תחום רלוונטי.",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המועמד הינו הנדסאי מכונות מוסמך המתאים לתחום הרלוונטי."
+      },
+      {
+        "requirement": "יכולת קריאה והבנה של שרטוטים טכניים, סכמות בקרה ותרשימי P&ID",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "יכולת קריאה והבנה של שרטוטים טכניים, סכמות בקרה ותרשימי P&ID.",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Natural gas transmission/distribution control, nomination and re-nomination allocations, gas metering, settlement and billing coordination, PRMS and high-pressure gas facilities",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד ניסיון מעשי בקריאת תוכניות ומערכות גז ופמ\"ס הכוללות תרשימי P&ID ושרטוטים טכניים."
+      },
+      {
+        "requirement": "ניסיון באיתור תקלות במערכות בקרה וציוד אלקטרומכני",
+        "importance": "preferred",
+        "ad_evidence": {
+          "quote": "ניסיון באיתור תקלות במערכות בקרה וציוד אלקטרומכני – יתרון.",
+          "source_field": "company_requirements"
+        },
+        "profile_evidence": {
+          "quote": "Electro-mechanical systems, site supervision, equipment commissioning, troubleshooting",
+          "source_field": "Key Competencies & Target Operational Focus"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע מוכח בפתרון תקלות ותפעול מערכות אלקטרומכניות."
+      }
+    ],
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "evaluation_source": "gemini",
+    "evaluation_complete": true,
+    "base_match_score": 88,
+    "priority_bonus": 10,
+    "is_target_company": true,
+    "disqualification_reason": "",
+    "target_category": "solar_and_bess",
+    "target_tier": 1,
+    "evidence_status": "verified_quotes",
+    "salary_range": "16,000 - 21,000 ₪",
+    "salary_source_type": "sector_benchmark",
+    "salary_source_label": "טווח ענפי • כולל משמרות 24/7",
+    "salary_source_url": "",
+    "salary_evidence": "טווח שכר ענפי לפי סיווג תפקיד: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות).",
+    "salary_confidence": "low",
+    "quality_level": "medium",
+    "quality_reasons": [
+      "טבלת עזר פנימית ללא אימות מול סקר מקור",
+      "התאמה למגזר: חדר בקרה ו-SCADA (אנרגיה ותשתיות קריטיות)"
+    ],
+    "estimate_type": "market_estimate",
+    "compensation_basis": "gross_base",
+    "pay_period": "month",
+    "has_shifts": false,
+    "has_company_car": false,
+    "is_normative_vehicle": false,
+    "has_on_call": false,
+    "p25": 16000,
+    "p50": 18500,
+    "p75": 21000
+  },
+  {
+    "link": "https://www.drushim.co.il/job/39399353/e50a7cdd/",
+    "title": "הנדסאי/ת / מהנדס/ת לתחום הריתוך והלייזר 1760",
+    "company": "מוסד הטכניון",
+    "snippet": "הנדסאי/ת / מהנדס/ת לתחום הריתוך והלייזר 1760\nמוסד הטכניון\nחיפה\n1-2 שנים\nמשרה מלאה\nלפני 5 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nהשתלבות בפרויקטים ובמחקרים בתחום הריתוך, בדגש על ריתוך בלייזר.\nביצוע ניתוחים מטלורגיים של תהליכי עיבוד חומרים ושל אינטראקציית לייזר-חומר, לרבות בדיקות ואפיון של דגמים וחלקים.\nניטור תהליכי ייצור, הטמעת בקרת תהליכים וביצוע סימולציות של תהליכים וחומרים.\nעבודה שוטפת מול לקוחות, לרבות כתיבת דוחות והכנת הצעות מחיר.\nעבודה מעשית (Hands-on) כחלק מהפעילות השוטפת במעבדה, לרבות תפעול וטיפול בציוד מעבדה מתקדם, ביצוע רכש ועבודה מול ספקים.\nדרישות התפקיד\nהנדסאי/ת או מהנדס/ת בתחום רלוונטי, כגון הנדסת חומרים או הנדסת מכונות – חובה.\nיכולת טכנית גבוהה, יצירתיות, יכולת ארגון, עבודה עצמאית ולמידה עצמית.\nנכונות לעבודה מעשית (Hands-on), לרבות עבודה הכרוכה במאמץ פיזי, הרמת משקלים ותפעול מערכות לאורך זמן.\nידע וניסיון בתחום הריתוך ובהפעלת מערכות לייזר, וכן היכרות עם תקנים והסמכות בתחום הריתוך – יתרון.\nידע וניסיון באפיון תהליכים מטלורגיים – יתרון.\nניסיון בעבודת מחקר ופיתוח בתעשייה ו/או בשיתוף עם התעשייה – יתרון.\nניסיון בכתיבת דוחות מחקר – יתרון.\nאנגלית ברמה גבוהה – חובה.\nהערות:\nהמשרה בהיקף 100%.\nנכונות לביצוע שעות נוספות לפי הצורך\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nמהנדסים כללי\nהנדסאים כללי\nהנדסאי/ת מכונות",
+    "query": "הנדסאי תפעול ואחזקת מתקני לחץ וגז",
+    "source": "Drushim",
+    "location": "חיפה",
+    "logo": "https://webapi.drushim.co.il/logos/1282066/page/637767349681061070.png",
+    "date": "2026-12-17",
+    "source_id": "",
+    "is_direct_ats": "",
+    "description": "הנדסאי/ת / מהנדס/ת לתחום הריתוך והלייזר 1760\nמוסד הטכניון\nחיפה\n1-2 שנים\nמשרה מלאה\nלפני 5 שעות\nהגשה\nרוצה להבין מה במשרה יכול להתאים לך?\nהניסיון שלך בעבודה עם אנשים ובמתן שירות יכול להשתלב היטב בדרישות התפקיד.\nתיאור משרה\nהשתלבות בפרויקטים ובמחקרים בתחום הריתוך, בדגש על ריתוך בלייזר.\nביצוע ניתוחים מטלורגיים של תהליכי עיבוד חומרים ושל אינטראקציית לייזר-חומר, לרבות בדיקות ואפיון של דגמים וחלקים.\nניטור תהליכי ייצור, הטמעת בקרת תהליכים וביצוע סימולציות של תהליכים וחומרים.\nעבודה שוטפת מול לקוחות, לרבות כתיבת דוחות והכנת הצעות מחיר.\nעבודה מעשית (Hands-on) כחלק מהפעילות השוטפת במעבדה, לרבות תפעול וטיפול בציוד מעבדה מתקדם, ביצוע רכש ועבודה מול ספקים.\nדרישות התפקיד\nהנדסאי/ת או מהנדס/ת בתחום רלוונטי, כגון הנדסת חומרים או הנדסת מכונות – חובה.\nיכולת טכנית גבוהה, יצירתיות, יכולת ארגון, עבודה עצמאית ולמידה עצמית.\nנכונות לעבודה מעשית (Hands-on), לרבות עבודה הכרוכה במאמץ פיזי, הרמת משקלים ותפעול מערכות לאורך זמן.\nידע וניסיון בתחום הריתוך ובהפעלת מערכות לייזר, וכן היכרות עם תקנים והסמכות בתחום הריתוך – יתרון.\nידע וניסיון באפיון תהליכים מטלורגיים – יתרון.\nניסיון בעבודת מחקר ופיתוח בתעשייה ו/או בשיתוף עם התעשייה – יתרון.\nניסיון בכתיבת דוחות מחקר – יתרון.\nאנגלית ברמה גבוהה – חובה.\nהערות:\nהמשרה בהיקף 100%.\nנכונות לביצוע שעות נוספות לפי הצורך\n* משרה זו פונה לנשים וגברים כאחד.\nקטגוריה\nהנדסה\nתחומים\nמהנדסים כללי\nהנדסאים כללי\nהנדסאי/ת מכונות",
+    "description_complete": true,
+    "status": "QUALIFIED",
+    "technical_role": true,
+    "match_score": 85,
+    "concrete_matches_count": 4,
+    "reasoning": "התאמה טובה להנדסאי מכונות לעבודה מעשית במעבדה הנדסית.",
+    "sector_key": "energy_tech",
+    "sector": "טכנולוגיה והנדסה",
+    "company_domain_product": "מוסד הטכניון - מחקר ופיתוח הנדסי",
+    "job_summary": "השתלבות בפרויקטים ובמחקרים בתחום הריתוך והלייזר, ביצוע בדיקות ואפיון, ניטור תהליכי ייצור ועבודה מעשית במעבדה.",
+    "experience_strengths": "הנדסאי מכונות מוסמך עם רקע מעשי ויכולת טכנית גבוהה.",
+    "key_highlights": "הנדסאי מכונות, עבודה מעשית Hands-on, תפעול ציוד מעבדה מתקדם.",
+    "company_size": "לא ידוע",
+    "junior_openness": "נדרש ניסיון של 1-2 שנים, מתאים להנדסאים בתחילת דרכם.",
+    "work_model": "משרה מלאה",
+    "company_requirements": "הנדסאי/ת או מהנדס/ת במכונות/חומרים, יכולת טכנית גבוהה, אנגלית ברמה גבוהה.",
+    "fit_gaps": "אין פערי סף מהותיים; המועמד עונה על דרישות התפקיד.",
+    "requirement_assessments": [
+      {
+        "requirement": "הנדסאי/ת או מהנדס/ת בתחום רלוונטי, כגון הנדסת חומרים או הנדסת מכונות",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "הנדסאי/ת או מהנדס/ת בתחום רלוונטי, כגון הנדסת חומרים או הנדסת מכונות – חובה.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Certified Practical Mechanical Engineer (הנדסאי מכונות), Natural Gas & Green Energy Specialization, Ruppin Academic Center (2022).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "המוועמד הינו הנדסאי מכונות מוסמך בהתאם לדרישה."
+      },
+      {
+        "requirement": "יכולת טכנית גבוהה, יצירתיות, יכולת ארגון, עבודה עצמאית ולמידה עצמית",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "יכולת טכנית גבוהה, יצירתיות, יכולת ארגון, עבודה עצמאית ולמידה עצמית.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Multidisciplinary Technical Professional & Practical Mechanical Engineer",
+          "source_field": "Core Profile"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע טכני רב ויכולת למידה עצמית גבוהה."
+      },
+      {
+        "requirement": "נכונות לעבודה מעשית (Hands-on), לרבות עבודה הכרוכה במאמץ פיזי",
+        "importance": "required",
+        "ad_evidence": {
+          "quote": "נכונות לעבודה מעשית (Hands-on), לרבות עבודה הכרוכה במאמץ פיזי, הרמת משקלים ותפעול מערכות לאורך זמן.",
+          "source_field": "snippet"
+        },
+        "profile_evidence": {
+          "quote": "Combat Engineering / Demolitions & Breaching Team Leader, Nahal Reconnaissance (סיירת נח\"ל).",
+          "source_field": "Education & Credentials"
+        },
+        "assessment": "match",
+        "explanation": "למועמד רקע קרבי ויכולת ביצוע עבודה פיזית ומעשית."
       }
     ],
     "evaluation_model": "gemini-3.5-flash-lite",
