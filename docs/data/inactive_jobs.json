@@ -1,8 +1,8 @@
 {
-  "scanned_at": "2026-12-17T12:15:57.591404+00:00",
-  "total_scanned": 19,
+  "scanned_at": "2026-12-18T11:51:35.040150+00:00",
+  "total_scanned": 18,
   "inactive_count": 2,
-  "unknown_count": 5,
+  "unknown_count": 0,
   "inactive_jobs": [
     {
       "link": "https://il.linkedin.com/jobs/view/electronics-project-manager-at-logica-it-4499942641",
@@ -10,15 +10,15 @@
       "company": "Logica-IT",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-17T12:15:54.471735+00:00"
+      "detected_at": "2026-12-18T11:51:31.902189+00:00"
     },
     {
-      "link": "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500",
-      "title": "NOC Shift Lead - Data Center",
-      "company": "Octally Integration",
+      "link": "https://il.linkedin.com/jobs/view/integration-engineer-at-scopio-labs-4499881717",
+      "title": "Integration Engineer",
+      "company": "Scopio Labs",
       "reason": "דף המשרה הוסר (HTTP 404)",
       "status_code": 404,
-      "detected_at": "2026-12-17T12:15:55.627933+00:00"
+      "detected_at": "2026-12-18T11:51:32.554688+00:00"
     }
   ],
   "verified_links": [
@@ -26,22 +26,20 @@
     "https://il.linkedin.com/jobs/view/service-coordinator-%E2%80%93-petah-tikva-israele-graduate-program-at-sungrow-europe-4502661958",
     "https://il.linkedin.com/jobs/view/supervisor-for-the-delivery-team-at-waxman-group-4502230777",
     "https://www.drushim.co.il/job/39338876/f7c05ff5/",
-    "https://il.linkedin.com/jobs/view/field-service-technician-at-omterra-4501262347",
     "https://www.drushim.co.il/job/39399353/e50a7cdd/",
-    "https://il.linkedin.com/jobs/view/construction-project-manager-at-bagira-4500463729",
-    "https://il.linkedin.com/jobs/view/electronics-technician-at-mentee-robotics-4497952263",
-    "https://il.linkedin.com/jobs/view/electronics-project-manager-at-logica-it-4499942641",
-    "https://www.drushim.co.il/job/39354513/9cc7b927/",
-    "https://il.linkedin.com/jobs/view/pmo-at-solaredge-technologies-4500800812",
-    "https://il.linkedin.com/jobs/view/noc-shift-lead-data-center-at-octally-integration-4497979500",
-    "https://il.linkedin.com/jobs/view/%D7%91%D7%95%D7%97%D7%A0-%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-at-elbit-systems-israel-4496482245",
-    "https://il.linkedin.com/jobs/view/%D7%9E%D7%91%D7%A7%D7%A8-%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-at-indus3design-4496450543"
-  ],
-  "unknown_links": [
     "https://il.linkedin.com/jobs/view/data-center-engineering-operations-technician-2027-internship-dceo-at-amazon-web-services-aws-4502726999",
     "https://il.linkedin.com/jobs/view/quality-inspector-at-smart-qa-4499984617",
+    "https://il.linkedin.com/jobs/view/electronics-project-manager-at-logica-it-4499942641",
+    "https://il.linkedin.com/jobs/view/field-service-technician-at-omterra-4501262347",
+    "https://il.linkedin.com/jobs/view/integration-engineer-at-scopio-labs-4499881717",
+    "https://www.drushim.co.il/job/39354513/9cc7b927/",
+    "https://il.linkedin.com/jobs/view/pmo-at-solaredge-technologies-4500800812",
+    "https://il.linkedin.com/jobs/view/construction-project-manager-at-bagira-4500463729",
     "https://il.linkedin.com/jobs/view/%D7%A0%D7%A6%D7%99%D7%92-%D7%AA-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%95%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%9C%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D-at-hilti-israel-4496819181",
+    "https://il.linkedin.com/jobs/view/%D7%91%D7%95%D7%97%D7%A0-%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-at-elbit-systems-israel-4496482245",
     "https://il.linkedin.com/jobs/view/track-quality-inspector-at-alstom-4496197527",
-    "https://il.linkedin.com/jobs/view/integration-engineer-at-scopio-labs-4499881717"
-  ]
+    "https://il.linkedin.com/jobs/view/electronics-technician-at-mentee-robotics-4497952263",
+    "https://il.linkedin.com/jobs/view/%D7%9E%D7%91%D7%A7%D7%A8-%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-at-indus3design-4496450543"
+  ],
+  "unknown_links": []
 }
